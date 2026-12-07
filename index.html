@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>GYANU AI by Rishi Sir | RBSE कक्षा 10 विज्ञान — डेमो स्टडी पोर्टल</title>
+  <title>GYANU AI by Rishi Sir | RBSE कक्षा 10 विज्ञान — फ्री डेमो पोर्टल (अध्याय 1–5)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -38,6 +38,7 @@
       --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
     }
 
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
     * {
       box-sizing: border-box;
       margin: 0;
@@ -50,7 +51,9 @@
       user-select: none;
     }
 
-    @media print { body { display: none !important; } }
+    @media print {
+      body { display: none !important; }
+    }
 
     input {
       -webkit-user-select: text;
@@ -59,7 +62,9 @@
       user-select: text;
     }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       background-color: var(--bg-main);
@@ -75,7 +80,7 @@
       padding: 12px 14px;
     }
 
-    /* ================= HEADER ================= */
+    /* ================= HEADER (CLEAN 4-BUTTON STANDARD) ================= */
     .top-header {
       background: var(--header-grad);
       color: #ffffff;
@@ -87,321 +92,1044 @@
       justify-content: space-between;
       gap: 14px;
       flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
     }
 
-    .brand-left { display: flex; align-items: center; gap: 14px; }
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
 
     .owl-logo {
-      width: 66px; height: 66px;
-      background: #ffffff; border-radius: 50%; padding: 3px;
-      display: flex; align-items: center; justify-content: center;
+      width: 66px;
+      height: 66px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
-      border: 3px solid #fde047; flex-shrink: 0; overflow: hidden;
+      border: 3px solid #fde047;
+      flex-shrink: 0;
+      overflow: hidden;
     }
 
-    .owl-logo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
 
     .brand-titles h1 {
-      font-size: 1.46rem; font-weight: 800; line-height: 1.24;
+      font-size: 1.46rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      line-height: 1.24;
       text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
     }
 
-    .brand-titles p { font-size: 0.88rem; opacity: 0.96; font-weight: 500; margin-top: 2px; }
+    .brand-titles p {
+      font-size: 0.88rem;
+      opacity: 0.96;
+      font-weight: 500;
+      margin-top: 2px;
+    }
 
     .greeting-pill {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(6px);
-      padding: 3px 12px; border-radius: 999px; font-size: 0.77rem; font-weight: 700;
-      margin-top: 6px; border: 1px solid rgba(255, 255, 255, 0.36); cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(6px);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      margin-top: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      cursor: pointer;
     }
 
-    .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
     .action-btn {
-      background: rgba(255, 255, 255, 0.18); color: #ffffff;
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.36);
-      padding: 9px 14px; border-radius: 12px; font-size: 0.83rem; font-weight: 700;
-      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
-      text-decoration: none; transition: all 0.2s ease;
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s ease;
     }
-    .action-btn:hover { background: rgba(255, 255, 255, 0.3); transform: translateY(-1px); }
-    .intro-trigger-btn { background: linear-gradient(135deg, #f59e0b, #ea580c); border: none; }
-    .share-top-btn { background: rgba(255, 255, 255, 0.95); color: #1e3a8a; border: none; }
-    .feedback-btn { background: linear-gradient(135deg, #25D366, #16a34a); border: none; }
 
-    /* ================= HERO ================= */
-    .hero-card {
-      margin-top: 16px; background: var(--hero-grad); color: #ffffff;
-      border-radius: 22px; padding: 22px 24px; box-shadow: var(--shadow-lg);
-      display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; align-items: center;
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
     }
-    @media (max-width: 820px) { .hero-card { grid-template-columns: 1fr; padding: 18px; } }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .share-top-btn {
+      background: rgba(255, 255, 255, 0.95);
+      color: #1e3a8a;
+      border: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+    }
+
+    .share-top-btn:hover {
+      background: #ffffff;
+      color: #1d4ed8;
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= HERO WELCOME BANNER ================= */
+    .hero-card {
+      margin-top: 16px;
+      background: var(--hero-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 18px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (max-width: 820px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+      }
+    }
 
     .hero-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(249, 115, 22, 0.25); border: 1px solid #f97316; color: #fed7aa;
-      padding: 4px 12px; border-radius: 999px; font-size: 0.77rem; font-weight: 800; margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(249, 115, 22, 0.25);
+      border: 1px solid #f97316;
+      color: #fed7aa;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      margin-bottom: 10px;
     }
-    .hero-left h2 { font-size: 1.55rem; font-weight: 800; line-height: 1.32; margin-bottom: 8px; }
-    .hero-left p { font-size: 0.92rem; color: #dbeafe; line-height: 1.62; }
-    .hero-highlights { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+
+    .hero-left h2 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.32;
+      margin-bottom: 8px;
+    }
+
+    .hero-left p {
+      font-size: 0.92rem;
+      color: #dbeafe;
+      line-height: 1.62;
+    }
+
+    .hero-highlights {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
     .hero-chip {
-      background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.26);
-      padding: 5px 12px; border-radius: 999px; font-size: 0.79rem; font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: #ffffff;
     }
 
     .hero-right {
-      background: rgba(255, 255, 255, 0.1); border: 1.5px solid rgba(255, 255, 255, 0.22);
-      border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1.5px solid rgba(255, 255, 255, 0.22);
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
-    .hero-right-title { font-size: 0.88rem; font-weight: 800; color: #fde047; }
-    .daily-tip-text { font-size: 0.86rem; color: #f1f5f9; line-height: 1.55; }
-    .hero-cta-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+
+    .hero-right-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #fde047;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .daily-tip-text {
+      font-size: 0.86rem;
+      color: #f1f5f9;
+      line-height: 1.55;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
     .hero-cta {
-      flex: 1; min-width: 120px; min-height: 42px; padding: 9px 12px; border-radius: 11px;
-      font-size: 0.82rem; font-weight: 800; border: none; cursor: pointer; text-decoration: none;
-      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      flex: 1;
+      min-width: 120px;
+      min-height: 42px;
+      padding: 9px 12px;
+      border-radius: 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.2s ease;
     }
-    .cta-orange { background: linear-gradient(135deg, #f97316, #ea580c); color: #ffffff; }
-    .cta-glass { background: rgba(255, 255, 255, 0.18); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.34); }
 
-    /* ================= SECTIONS & STUDIOS ================= */
+    .hero-cta:hover {
+      transform: translateY(-2px);
+    }
+
+    .cta-orange {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #ffffff;
+    }
+
+    .cta-glass {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+    }
+
+    /* ================= SECTION HEADINGS ================= */
     .section-head {
-      margin-top: 24px; margin-bottom: 14px;
-      display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; flex-wrap: wrap;
+      margin-top: 24px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
     }
-    .section-head h2 { font-size: 1.28rem; font-weight: 800; color: var(--primary); }
-    body.dark-mode .section-head h2 { color: #60a5fa; }
-    .section-head p { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
 
-    .studios-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    @media (max-width: 960px) { .studios-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 620px) { .studios-grid { grid-template-columns: 1fr; } }
+    .section-head h2 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    body.dark-mode .section-head h2 {
+      color: #60a5fa;
+    }
+
+    .section-head p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* ================= 6 INTERACTIVE LEARNING STUDIOS GRID ================= */
+    .studios-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .studios-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 620px) {
+      .studios-grid { grid-template-columns: 1fr; }
+    }
 
     .studio-card {
-      background: var(--card-bg); border-radius: 20px; padding: 20px;
-      border: 2px solid var(--border-color); box-shadow: var(--shadow-md);
-      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-      position: relative; overflow: hidden; transition: transform 0.22s ease, border-color 0.22s ease;
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 20px;
+      border: 2px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      position: relative;
+      overflow: hidden;
     }
+
     .studio-card::before {
-      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
       background: var(--card-accent, var(--primary-mid));
     }
-    .studio-card:hover { transform: translateY(-4px); border-color: var(--card-accent, var(--primary-light)); }
-    .studio-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+
+    .studio-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--card-accent, var(--primary-light));
+    }
+
+    .studio-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
     .studio-icon-box {
-      width: 54px; height: 54px; border-radius: 15px;
+      width: 54px;
+      height: 54px;
+      border-radius: 15px;
       background: var(--icon-bg, rgba(37, 99, 235, 0.12));
-      display: flex; align-items: center; justify-content: center; font-size: 1.7rem; flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+      flex-shrink: 0;
     }
+
     .studio-live-pill {
-      font-size: 0.72rem; font-weight: 800; padding: 4px 10px; border-radius: 999px;
-      background: rgba(22, 163, 74, 0.14); color: #15803d; border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(22, 163, 74, 0.14);
+      color: #15803d;
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      white-space: nowrap;
     }
-    body.dark-mode .studio-live-pill { color: #4ade80; }
-    .studio-title { font-size: 1.14rem; font-weight: 800; margin-top: 4px; }
-    .studio-desc { font-size: 0.87rem; color: var(--text-muted); margin-top: 6px; }
-    .studio-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+    body.dark-mode .studio-live-pill {
+      color: #4ade80;
+    }
+
+    .studio-title {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.32;
+      margin-top: 4px;
+    }
+
+    .studio-desc {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-top: 6px;
+    }
+
+    .studio-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
     .studio-tag {
-      font-size: 0.74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-      background: var(--bg-main); border: 1px solid var(--border-color);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-main);
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
     }
+
     .studio-open-btn {
-      width: 100%; min-height: 44px; padding: 10px 14px; border-radius: 12px;
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 12px;
       background: var(--btn-grad, linear-gradient(135deg, #1e3a8a, #2563eb));
-      color: #ffffff; text-decoration: none; font-size: 0.88rem; font-weight: 800;
-      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 5px 14px rgba(15, 23, 42, 0.16);
+      transition: transform 0.18s ease, opacity 0.18s ease;
     }
 
-    /* ================= ROUTINE ================= */
-    .routine-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-    @media (max-width: 880px) { .routine-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 500px) { .routine-grid { grid-template-columns: 1fr; } }
+    .studio-open-btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+
+    /* ================= 4-STEP DAILY SMART STUDY FORMULA ================= */
+    .routine-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 880px) {
+      .routine-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 500px) {
+      .routine-grid { grid-template-columns: 1fr; }
+    }
+
     .routine-card {
-      background: var(--card-bg); border: 1.8px solid var(--border-color);
-      border-radius: 16px; padding: 15px; box-shadow: var(--shadow-md);
-      display: flex; flex-direction: column; gap: 6px;
+      background: var(--card-bg);
+      border: 1.8px solid var(--border-color);
+      border-radius: 16px;
+      padding: 15px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
-    .routine-step {
-      font-size: 0.74rem; font-weight: 800; color: var(--accent-dark);
-      background: rgba(249, 115, 22, 0.14); padding: 3px 10px; border-radius: 999px; width: fit-content;
-    }
-    .routine-card h3 { font-size: 0.98rem; font-weight: 800; }
-    .routine-card p { font-size: 0.82rem; color: var(--text-muted); }
 
-    /* ================= CLEAN 13 CHAPTERS SYLLABUS (NO 6 REDUNDANT BUTTONS) ================= */
+    .routine-step {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      background: rgba(249, 115, 22, 0.14);
+      padding: 3px 10px;
+      border-radius: 999px;
+      width: fit-content;
+    }
+
+    body.dark-mode .routine-step {
+      color: #fdba74;
+    }
+
+    .routine-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .routine-card p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ================= 13 CHAPTERS RBSE SYLLABUS EXPLORER ================= */
     .syllabus-panel {
-      background: var(--card-bg); border: 1.8px solid var(--border-color);
-      border-radius: 20px; padding: 18px; box-shadow: var(--shadow-md);
+      background: var(--card-bg);
+      border: 1.8px solid var(--border-color);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
     }
+
     .syllabus-filter-bar {
-      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
     }
-    .filter-tabs { display: flex; gap: 7px; flex-wrap: wrap; }
+
+    .filter-tabs {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
     .filter-tab {
-      background: var(--bg-main); color: var(--text-main); border: 1.5px solid var(--border-color);
-      padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; cursor: pointer;
+      background: var(--bg-main);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
     }
-    .filter-tab.active { background: var(--primary-mid); color: #ffffff; border-color: var(--primary-mid); }
+
+    .filter-tab.active {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border-color: var(--primary-mid);
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.28);
+    }
+
     .search-input {
-      padding: 9px 14px; border-radius: 999px; border: 1.5px solid var(--border-color);
-      background: var(--bg-main); color: var(--text-main); font-size: 0.85rem; min-width: 220px; outline: none;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.85rem;
+      min-width: 220px;
+      outline: none;
     }
+
+    .search-input:focus {
+      border-color: var(--primary-light);
+    }
+
     @media (max-width: 640px) {
       .search-input { width: 100%; min-width: 0; }
       .brand-titles h1 { font-size: 1.24rem; }
       .owl-logo { width: 54px; height: 54px; }
+      .hero-left h2 { font-size: 1.28rem; }
     }
 
-    .chapters-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 12px;
+    }
 
     .ch-item-card {
-      background: var(--bg-main); border: 1.5px solid var(--border-color);
-      border-radius: 15px; padding: 14px; display: flex; flex-direction: column;
-      justify-content: space-between; gap: 10px; cursor: pointer; transition: all 0.2s ease;
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      border-radius: 15px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
     }
-    .ch-item-card:hover { border-color: var(--primary-light); transform: translateY(-2px); }
-    .ch-item-card.locked-ch { border-style: dashed; border-color: rgba(249, 115, 22, 0.65); }
 
-    .ch-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
-    .ch-num-pill { font-size: 0.72rem; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: var(--primary); color: #ffffff; }
-    .ch-cat-pill { font-size: 0.72rem; font-weight: 800; padding: 2px 9px; border-radius: 999px; }
+    .ch-item-card:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-2px);
+    }
+
+    .ch-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ch-num-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .ch-cat-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
     .cat-chem { background: #dbeafe; color: #1e40af; }
     .cat-bio { background: #dcfce7; color: #166534; }
     .cat-phy { background: #fef3c7; color: #92400e; }
-    .ch-title { font-size: 0.96rem; font-weight: 800; line-height: 1.35; }
 
-    .ch-status-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      font-size: 0.78rem; font-weight: 800; padding: 7px 10px; border-radius: 10px;
+    .ch-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
     }
-    .ch-status-open { background: rgba(22, 163, 74, 0.14); color: #15803d; border: 1px solid rgba(22, 163, 74, 0.3); }
-    body.dark-mode .ch-status-open { color: #4ade80; }
-    .ch-status-lock { background: rgba(249, 115, 22, 0.14); color: #c2410c; border: 1px solid rgba(249, 115, 22, 0.35); }
-    body.dark-mode .ch-status-lock { color: #fdba74; }
 
-    /* ================= FOOTER & COLLAB ================= */
+    .ch-quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .ch-qlink {
+      flex: 1;
+      min-width: 72px;
+      padding: 5px 7px;
+      border-radius: 8px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .ch-qlink:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    body.dark-mode .ch-qlink:hover {
+      color: #fdba74;
+    }
+
+    /* ================= TEACHER / REQUEST BANNER & FOOTER ================= */
     .collab-card {
-      margin-top: 22px; background: var(--card-bg); border: 2px solid rgba(249, 115, 22, 0.4);
-      border-radius: 20px; padding: 20px 22px; box-shadow: var(--shadow-md);
-      display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+      margin-top: 22px;
+      background: var(--card-bg);
+      border: 2px solid rgba(249, 115, 22, 0.4);
+      border-radius: 20px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .collab-text h3 { font-size: 1.08rem; font-weight: 800; color: var(--primary); }
-    body.dark-mode .collab-text h3 { color: #60a5fa; }
-    .collab-text p { font-size: 0.86rem; color: var(--text-muted); margin-top: 4px; max-width: 680px; }
+
+    .collab-text h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    body.dark-mode .collab-text h3 {
+      color: #60a5fa;
+    }
+
+    .collab-text p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      max-width: 680px;
+    }
 
     .footer-card {
-      margin-top: 20px; background: var(--header-grad); color: #ffffff; border-radius: 20px;
-      padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
-    }
-    .wa-btn {
-      background: #25D366; color: #ffffff; text-decoration: none; padding: 10px 18px;
-      border-radius: 999px; font-weight: 800; font-size: 0.88rem; display: inline-flex; align-items: center; gap: 8px;
-    }
-    .copyright-strip {
-      margin-top: 16px; text-align: center; font-size: 0.84rem; font-weight: 700;
-      color: var(--text-muted); padding: 10px; border-top: 1.5px solid var(--border-color);
+      margin-top: 20px;
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
     }
 
-    /* ================= MODALS & 3-FIELD DEMO GATE ================= */
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.82); backdrop-filter: blur(6px);
-      display: none; align-items: center; justify-content: center; z-index: 9998; padding: 16px;
+    .wa-btn {
+      background: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      white-space: nowrap;
     }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+
+    /* ================= DEMO GATE & LOCKED CHAPTERS ================= */
+    .ch-item-card.ch-free {
+      cursor: pointer;
+    }
+    .ch-item-card.ch-locked {
+      background: var(--bg-main);
+      border: 1.5px dashed rgba(249, 115, 22, 0.55);
+      opacity: 0.92;
+      cursor: pointer;
+    }
+    .ch-item-card.ch-locked:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .ch-status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-color);
+    }
+    .ch-free-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: #15803d;
+      background: rgba(22, 163, 74, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    body.dark-mode .ch-free-badge {
+      color: #4ade80;
+    }
+    .ch-lock-badge {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: #c2410c;
+      background: rgba(249, 115, 22, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    body.dark-mode .ch-lock-badge {
+      color: #fdba74;
+    }
+    .ch-action-pill {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+    }
+    .ch-action-pill.unlock-pill {
+      background: linear-gradient(135deg, #ea580c, #f97316);
+    }
+
+    /* Full-Screen 3-Field Demo Login Overlay */
+    .demo-gate-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10000;
+      padding: 16px;
+    }
+    .demo-gate-overlay.open {
+      display: flex;
+    }
+    .demo-gate-card {
+      background: var(--card-bg);
+      color: var(--text-main);
+      width: 100%;
+      max-width: 420px;
+      border-radius: 22px;
+      padding: 24px 22px;
+      border-top: 6px solid var(--accent);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      text-align: center;
+    }
+    .demo-gate-card h2 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    body.dark-mode .demo-gate-card h2 {
+      color: #60a5fa;
+    }
+    .demo-gate-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .demo-gate-card input {
+      width: 100%;
+      padding: 11px 14px;
+      margin-bottom: 10px;
+      border-radius: 12px;
+      border: 1.8px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 600;
+      outline: none;
+    }
+    .demo-gate-card input:focus {
+      border-color: var(--primary-light);
+    }
+    .demo-gate-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+    .demo-gate-btn:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+    .demo-gate-msg {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      min-height: 20px;
+    }
+    .unlock-feature-list {
+      text-align: left;
+      background: var(--bg-main);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin: 12px 0 14px;
+      font-size: 0.85rem;
+      border-left: 4px solid var(--accent);
+    }
+    .unlock-feature-list li {
+      margin: 5px 0 5px 18px;
+    }
+
+    /* ================= MODALS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
     .modal-backdrop.open { display: flex; }
 
     .modal-box {
-      background: var(--card-bg); color: var(--text-main); border-radius: 22px; padding: 22px;
-      width: 100%; max-width: 540px; border: 2.5px solid var(--primary-mid);
-      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.45); max-height: 90vh; overflow-y: auto;
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-radius: 22px;
+      padding: 22px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary-mid);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.45);
+      max-height: 88vh;
+      overflow-y: auto;
     }
-    .modal-box.compact-box { max-width: 420px; text-align: center; border-top: 6px solid #f97316; }
+
+    .modal-box.compact-box {
+      max-width: 400px;
+      text-align: center;
+    }
 
     .modal-header {
-      display: flex; justify-content: space-between; align-items: center;
-      margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1.5px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
     }
-    .modal-header h2 { font-size: 1.12rem; font-weight: 800; color: var(--primary-mid); }
-    body.dark-mode .modal-header h2 { color: #60a5fa; }
+
+    .modal-header h2 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+    }
+
+    body.dark-mode .modal-header h2 {
+      color: #60a5fa;
+    }
+
     .close-x {
-      background: var(--bg-main); border: 1.5px solid var(--border-color); color: var(--text-main);
-      width: 34px; height: 34px; border-radius: 50%; font-weight: 800; cursor: pointer;
-    }
-
-    .modal-input {
-      width: 100%; padding: 11px 14px; border-radius: 12px; border: 1.8px solid var(--border-color);
-      background: var(--bg-main); color: var(--text-main); font-size: 0.94rem; font-weight: 600;
-      margin-bottom: 10px; outline: none;
-    }
-    .modal-input:focus { border-color: var(--primary-light); }
-
-    .audio-cta {
-      width: 100%; padding: 12px 16px; border-radius: 12px; border: none;
-      font-size: 0.92rem; font-weight: 800; cursor: pointer; color: #ffffff;
-      background: linear-gradient(135deg, #1d4ed8, #f97316); text-decoration: none;
-      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    }
-    .audio-cta.stop { background: #ef4444; flex: 0.5; }
-    .cancel-btn {
-      padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--border-color);
-      background: var(--bg-main); color: var(--text-main); font-size: 0.86rem; font-weight: 800; cursor: pointer;
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
     }
 
     .intro-script-box {
-      background: var(--bg-main); border-left: 4px solid var(--accent); border-radius: 14px;
-      padding: 14px 16px; font-size: 0.9rem; margin-bottom: 14px;
+      background: var(--bg-main);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      margin-bottom: 14px;
     }
-    .intro-script-box ol { margin: 8px 0 8px 20px; }
-    .modal-audio-controls { display: flex; gap: 10px; flex-wrap: wrap; }
 
-    .lock-screen {
-      min-height: 100vh; display: flex; align-items: center; justify-content: center;
-      background: #0f172a; color: #ffffff; padding: 24px; text-align: center;
+    .intro-script-box ol { margin: 8px 0 8px 20px; }
+    .intro-script-box li { margin-bottom: 5px; }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.85rem;
+      font-weight: 600;
     }
-    .lock-card { background: #1e293b; border: 2px solid #ef4444; border-radius: 22px; padding: 32px 24px; max-width: 480px; }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #ffffff;
+      background: linear-gradient(135deg, #1d4ed8, #f97316);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin: 12px 0;
+      outline: none;
+    }
+
+    .cancel-btn {
+      flex: 0.8;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
     .lock-card h1 { color: #f87171; font-size: 1.45rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
   </style>
 </head>
 <body>
 
 <div class="app-container" id="mainApp">
-  <!-- HEADER -->
+  <!-- HEADER (Clean 4-Button Standard) -->
   <header class="top-header">
     <div class="brand-left">
       <div class="owl-logo" title="Gyanu AI By Rishi Sir">
         <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%231e3a8a%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%23fde047%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
       </div>
       <div class="brand-titles">
-        <h1>🦉 ज्ञानू AI — RBSE कक्षा 10 विज्ञान (डेमो पोर्टल)</h1>
-        <p>अध्याय 1 से 5 तक निःशुल्क डेमो • संपूर्ण 13 अध्यायों के लिए ऋषि सर से जुड़ें</p>
-        <div class="greeting-pill" onclick="openDemoGate(true)" title="अपनी जानकारी देखने या बदलने के लिए टैप करें">
+        <h1>🦉 ज्ञानू AI — RBSE कक्षा 10 विज्ञान</h1>
+        <p>RBSE कक्षा 10 विज्ञान — निःशुल्क डेमो पोर्टल (अध्याय 1–5) • By Rishi Sir</p>
+        <div class="greeting-pill" onclick="openNameModal()" title="अपना नाम लिखने या बदलने के लिए टैप करें">
           <span>👋</span>
-          <span id="studentGreeting">स्वागत है, विद्यार्थी!</span>
+          <span id="studentGreeting">स्वागत है, चैंपियन! (अपना नाम लिखने के लिए टैप करें)</span>
         </div>
       </div>
     </div>
 
     <div class="header-actions">
       <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ पोर्टल परिचय</button>
-      <a href="https://wa.me/?text=%F0%9F%A6%89%20*GYANU%20AI%20by%20Rishi%20Sir*%20%E2%80%94%20*RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8*%20%E0%A4%A1%E0%A5%87%E0%A4%AE%E0%A5%8B%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%A1%E0%A5%80%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%3A%0Ahttps%3A%2F%2F10thrbsesciencedemo.vercel.app" target="_blank" rel="noopener noreferrer" class="action-btn share-top-btn">📲 शेयर करें</a>
-      <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%95%E0%A4%BE%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%AE%E0%A5%8B%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 फीडबैक</a>
+      <a href="https://wa.me/?text=%F0%9F%A6%89%20*GYANU%20AI%20by%20Rishi%20Sir*%20%E2%80%94%20*RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8*%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%A1%E0%A5%80%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2!%0A%0A%E2%9C%85%20%E0%A4%B5%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9A%E0%A4%B0%2C%20%E0%A4%91%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%AA%E0%A5%89%E0%A4%A1%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%2C%20%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%20%E0%A4%A8%E0%A5%8B%E0%A4%9F%E0%A5%8D%E0%A4%B8%2C%20%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1%20PYQs%2C%203D%20%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%B6%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A5%8D%E0%A4%B8%20%E0%A4%B5%20%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%20%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A4%BC%20%E2%80%94%20%E0%A4%B8%E0%A4%AC%20%E0%A4%8F%E0%A4%95%20%E0%A4%B9%E0%A5%80%20%E0%A4%9C%E0%A4%97%E0%A4%B9%3A%0Ahttps%3A%2F%2F10thrbsesciencedemo.vercel.app" target="_blank" rel="noopener noreferrer" class="action-btn share-top-btn">📲 शेयर करें</a>
+      <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%95%E0%A4%BE%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%20%2F%20%E0%A4%B8%E0%A5%81%E0%A4%9D%E0%A4%BE%E0%A4%B5%20%E0%A4%B9%E0%A5%88%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 फीडबैक</a>
       <button class="action-btn" onclick="toggleDarkMode()" id="themeBtn">🌙 नाइट</button>
     </div>
   </header>
 
-  <!-- HERO -->
+  <!-- HERO WELCOME BANNER -->
   <section class="hero-card">
     <div class="hero-left">
-      <span class="hero-badge">🎓 राजस्थान बोर्ड (RBSE) • अध्याय 1–5 फ्री डेमो • 6 इंटरैक्टिव स्टूडियो</span>
+      <span class="hero-badge">🎓 राजस्थान बोर्ड (RBSE) • फ्री डेमो (अध्याय 1–5) • 6 स्मार्ट स्टूडियो</span>
       <h2>अब विज्ञान रटें नहीं — समझें, सुनें और रोज़ 15 मिनट स्मार्ट अभ्यास करें!</h2>
       <p>
-        इस डेमो पोर्टल में <strong>अध्याय 1 से 5</strong> के सभी वीडियो लेक्चर, ऑडियो पॉडकास्ट, रंगीन शॉर्ट नोट्स, बोर्ड PYQ बैंक, 3D फ्लैश कार्ड्स और लाइव क्विज़ निःशुल्क उपलब्ध हैं। <strong>अध्याय 6 से 13</strong> (संपूर्ण कोर्स) का पर्सनल एक्सेस कोड पाने के लिए ऋषि सर से जुड़ें।
+        कक्षा 10 बोर्ड परीक्षा की तनाव-मुक्त और व्यवस्थित तैयारी के लिए <strong>वीडियो लेक्चर, ऑडियो पॉडकास्ट, रंगीन शॉर्ट नोट्स, बोर्ड PYQ बैंक, 3D फ्लैश कार्ड्स और लाइव क्विज़</strong> — सभी 6 स्टडी स्टूडियो एक ही स्थान पर।
       </p>
       <div class="hero-highlights">
-        <span class="hero-chip">🟢 अध्याय 1–5 फ्री डेमो</span>
-        <span class="hero-chip">📱 मोबाइल व स्मार्ट बोर्ड फ्रेंडली</span>
-        <span class="hero-chip">🔐 अध्याय 6–13 फुल एक्सेस</span>
+        <span class="hero-chip">🟢 अध्याय 1–5 फ्री डेमो एक्सेस</span>
+        <span class="hero-chip">📱 मोबाइल, PC व स्मार्ट बोर्ड फ्रेंडली</span>
+        <span class="hero-chip">🏆 RBSE बोर्ड 2024–2026 PYQs</span>
       </div>
     </div>
 
@@ -411,95 +1139,131 @@
         हर दिन एक अध्याय चुनें: पहले 10 मिनट वीडियो या ऑडियो सुनें, फिर नोट्स की चीट-शीट देखें और अंत में 5 मिनट फ्लैश कार्ड्स या क्विज़ से अपनी तैयारी जाँचें।
       </div>
       <div class="hero-cta-row">
-        <a href="#studiosSection" class="hero-cta cta-orange">🚀 6 स्टूडियो खोलें</a>
-        <button onclick="openUnlockModal('संपूर्ण 13 अध्याय')" class="hero-cta cta-glass">🔓 फुल एक्सेस कोड लें</button>
+        <a href="#studiosSection" class="hero-cta cta-orange">🚀 स्टडी स्टूडियो चुनें</a>
+        <a href="#syllabusSection" class="hero-cta cta-glass">📚 13 अध्याय देखें</a>
       </div>
     </div>
   </section>
 
-  <!-- 6 MAIN LEARNING STUDIOS -->
+  <!-- 6 LIVE INTERACTIVE LEARNING STUDIOS -->
   <div class="section-head" id="studiosSection">
     <div>
-      <h2>🚀 आपके 6 स्मार्ट लर्निंग स्टूडियो (अध्याय 1–5 फ्री डेमो)</h2>
+      <h2>🚀 आपके 6 स्मार्ट लर्निंग स्टूडियो</h2>
       <p>नीचे किसी भी स्टूडियो पर टैप करें और अपनी पढ़ाई तुरंत शुरू करें</p>
     </div>
   </div>
 
   <section class="studios-grid">
+    <!-- 1. Video Lectures Hub -->
     <article class="studio-card" style="--card-accent:#2563eb; --icon-bg:rgba(37,99,235,0.12); --btn-grad:linear-gradient(135deg,#1e3a8a,#2563eb);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">🎥</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">स्मार्ट वीडियो क्लासरूम</h3>
         <p class="studio-desc">प्रत्येक अध्याय की सरल, रोचक और बोर्ड-केंद्रित वीडियो व्याख्या — मुख्य बिंदुओं और प्रोग्रेस ट्रैकर के साथ।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">🎬 सिनेमा व्यू</span>
+          <span class="studio-tag">📌 बोर्ड हाइलाइट्स</span>
+          <span class="studio-tag">✅ प्रोग्रेस ट्रैकर</span>
+        </div>
       </div>
-      <a href="https://10thrbsesciencevideo.vercel.app" class="studio-open-btn">▶️ वीडियो क्लासरूम खोलें →</a>
+      <a href="video.html" class="studio-open-btn">▶️ वीडियो क्लासरूम खोलें →</a>
     </article>
 
+    <!-- 2. Audio Podcast Studio -->
     <article class="studio-card" style="--card-accent:#f97316; --icon-bg:rgba(249,115,22,0.14); --btn-grad:linear-gradient(135deg,#ea580c,#f97316);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">🎧</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">ऑडियो पॉडकास्ट स्टूडियो (FM)</h3>
-        <p class="studio-desc">बिना स्क्रीन पर आँखें टिकाए चलते-फिरते विज्ञान का तेज़ रिवीजन — स्पीड कंट्रोल और ऑटो-रिज़्यूम के साथ।</p>
+        <p class="studio-desc">बिना स्क्रीन पर आँखें टिकाए चलते-फिरते विज्ञान का तेज़ रिवीजन — स्पीड कंट्रोल, 10s स्किप और ऑटो-रिज़्यूम के साथ।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">⚡ 0.75x–2x गति</span>
+          <span class="studio-tag">⏱️ स्टडी टाइमर</span>
+          <span class="studio-tag">🔖 ऑटो-रिज़्यूम</span>
+        </div>
       </div>
-      <a href="https://10thrbsescienceaudio.vercel.app" class="studio-open-btn">🎧 ऑडियो स्टूडियो खोलें →</a>
+      <a href="audio.html" class="studio-open-btn">🎧 ऑडियो स्टूडियो खोलें →</a>
     </article>
 
+    <!-- 3. Smart Notes Hub -->
     <article class="studio-card" style="--card-accent:#0284c7; --icon-bg:rgba(2,132,199,0.14); --btn-grad:linear-gradient(135deg,#0369a1,#0284c7);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">📘</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">स्मार्ट नोट्स हब</h3>
-        <p class="studio-desc">रंगीन HD शॉर्ट नोट्स सुरक्षित इन-पेज रीडर में पढ़ें — साथ में 1-मिनट क्विक रिवीजन चीट-शीट।</p>
+        <p class="studio-desc">रंगीन HD शॉर्ट नोट्स सुरक्षित इन-पेज रीडर में पढ़ें — साथ में सभी 13 अध्यायों की 1-मिनट क्विक रिवीजन चीट-शीट।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">⚡ 1-मिनट चीट-शीट</span>
+          <span class="studio-tag">⛶ बड़ी स्क्रीन</span>
+          <span class="studio-tag">🔍 ज़ूम व ऑटो-रिज़्यूम</span>
+        </div>
       </div>
-      <a href="https://10thrbsesciencenotes.vercel.app" class="studio-open-btn">📖 स्मार्ट नोट्स खोलें →</a>
+      <a href="notes.html" class="studio-open-btn">📖 स्मार्ट नोट्स खोलें →</a>
     </article>
 
+    <!-- 4. Q&A and Board PYQ Bank -->
     <article class="studio-card" style="--card-accent:#d97706; --icon-bg:rgba(217,119,6,0.14); --btn-grad:linear-gradient(135deg,#b45309,#f59e0b);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">📝</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">प्रश्नोत्तर एवं बोर्ड PYQ बैंक</h3>
-        <p class="studio-desc">पाठ्यपुस्तक के प्रश्न तथा 2024–2026 के बोर्ड प्रश्न — अंक-वार फ़िल्टर और सेल्फ़-टेस्ट के साथ।</p>
+        <p class="studio-desc">पाठ्यपुस्तक के आंतरिक व अभ्यास प्रश्न तथा 2024–2026 के बोर्ड प्रश्न — अंक-वार फ़िल्टर, सेल्फ़-टेस्ट और विस्तृत PDF सहित।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">🏆 Board 2024–26</span>
+          <span class="studio-tag">🎯 1–4 अंक फ़िल्टर</span>
+          <span class="studio-tag">🙈 सेल्फ़-टेस्ट</span>
+        </div>
       </div>
-      <a href="https://10thrbsesciencepyq.vercel.app" class="studio-open-btn">📝 प्रश्नोत्तर व PYQ खोलें →</a>
+      <a href="pyq.html" class="studio-open-btn">📝 प्रश्नोत्तर व PYQ खोलें →</a>
     </article>
 
+    <!-- 5. Smart 3D Flashcards -->
     <article class="studio-card" style="--card-accent:#7c3aed; --icon-bg:rgba(124,58,237,0.14); --btn-grad:linear-gradient(135deg,#6d28d9,#7c3aed);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">🃏</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">स्मार्ट 3D फ्लैश कार्ड्स</h3>
-        <p class="studio-desc">एक्टिव रिकॉल के साथ रासायनिक सूत्र, परिभाषाएँ और SI मात्रक पक्के करें — हिंट और वॉइस सपोर्ट के साथ।</p>
+        <p class="studio-desc">एक्टिव रिकॉल के साथ रासायनिक सूत्र, परिभाषाएँ और SI मात्रक पक्के करें — ऋषि सर की हिंट और हिंदी वॉइस सपोर्ट के साथ।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">🔄 3D फ्लिप कार्ड</span>
+          <span class="studio-tag">💡 स्मार्ट हिंट</span>
+          <span class="studio-tag">🔊 वॉइस सपोर्ट</span>
+        </div>
       </div>
-      <a href="https://10thrbsesciencefcards.vercel.app" class="studio-open-btn">🃏 3D फ्लैश कार्ड्स खोलें →</a>
+      <a href="fcards.html" class="studio-open-btn">🃏 3D फ्लैश कार्ड्स खोलें →</a>
     </article>
 
+    <!-- 6. Smart Quiz Arena -->
     <article class="studio-card" style="--card-accent:#16a34a; --icon-bg:rgba(22,163,74,0.14); --btn-grad:linear-gradient(135deg,#15803d,#16a34a);">
       <div>
         <div class="studio-top">
           <div class="studio-icon-box">🎯</div>
-          <span class="studio-live-pill">🟢 Ch 1–5 फ्री डेमो</span>
+          <span class="studio-live-pill">🟢 अध्याय 1–5 फ्री डेमो</span>
         </div>
         <h3 class="studio-title">स्मार्ट क्विज़ एरीना</h3>
-        <p class="studio-desc">MCQ और अति लघु प्रश्नों का अभ्यास करें — 50-50 लाइफलाइन और तुरंत रिपोर्ट कार्ड के साथ।</p>
+        <p class="studio-desc">MCQ, रिक्त स्थान और अति लघु प्रश्नों का अभ्यास करें — 1-by-1 फोकस्ड टेस्ट मोड, 50-50 लाइफलाइन और तुरंत रिपोर्ट कार्ड के साथ।</p>
+        <div class="studio-tags">
+          <span class="studio-tag">🛟 50-50 लाइफलाइन</span>
+          <span class="studio-tag">📊 रिपोर्ट कार्ड</span>
+          <span class="studio-tag">❌ गलत प्रश्न रिवीजन</span>
+        </div>
       </div>
-      <a href="https://10thrbsesciencequiz.vercel.app" class="studio-open-btn">🎯 क्विज़ एरीना खोलें →</a>
+      <a href="quiz.html" class="studio-open-btn">🎯 क्विज़ एरीना खोलें →</a>
     </article>
   </section>
 
-  <!-- 4-STEP ROUTINE -->
+  <!-- 4-STEP DAILY SMART STUDY ROUTINE -->
   <div class="section-head">
     <div>
       <h2>⚡ बोर्ड टॉपर 4-स्टेप स्मार्ट स्टडी रूटीन</h2>
@@ -530,11 +1294,11 @@
     </div>
   </section>
 
-  <!-- CLEAN 13 CHAPTERS SYLLABUS OVERVIEW -->
+  <!-- 13 CHAPTERS RBSE SYLLABUS EXPLORER -->
   <div class="section-head" id="syllabusSection">
     <div>
-      <h2>📚 RBSE कक्षा 10 विज्ञान — पाठ्यक्रम स्थिति (अध्याय 1–13)</h2>
-      <p>अध्याय 1 से 5 ऊपर के सभी 6 स्टूडियो में निःशुल्क हैं • अध्याय 6 से 13 के लिए ऋषि सर से एक्सेस कोड लें</p>
+      <h2>📚 RBSE कक्षा 10 विज्ञान — संपूर्ण 13 अध्याय</h2>
+      <p>अध्याय 1 से 5 सभी 6 स्टूडियो में निःशुल्क उपलब्ध हैं • अध्याय 6 से 13 के लिए ऋषि सर से पर्सनल एक्सेस कोड प्राप्त करें</p>
     </div>
   </div>
 
@@ -552,56 +1316,81 @@
     <div class="chapters-grid" id="chaptersGrid"></div>
   </section>
 
-  <!-- COLLAB / FULL ACCESS BANNER -->
+  <!-- FEEDBACK & OTHER SUBJECTS REQUEST CARD -->
   <section class="collab-card">
     <div class="collab-text">
-      <h3>🔓 सभी 13 अध्यायों का पर्सनल एक्सेस कोड प्राप्त करें</h3>
+      <h3>🤝 विद्यार्थी, अभिभावक एवं शिक्षक विशेष अनुरोध</h3>
       <p>
-        अध्याय 6 से 13 तक के संपूर्ण वीडियो, ऑडियो, नोट्स, बोर्ड PYQs, 3D फ्लैश कार्ड्स और टेस्ट सीरीज़ को अनलॉक करने के लिए सीधे <strong>ऋषि सर</strong> से WhatsApp पर जुड़ें।
+        यदि आपको यह डिजिटल पहल उपयोगी लगी हो, या आप <strong>गणित (Maths), सामाजिक विज्ञान (SST), हिंदी</strong> अथवा किसी अन्य कक्षा/विषय के लिए भी ऐसा ही स्मार्ट स्टडी पोर्टल बनवाना या सुझाव देना चाहते हैं, तो सीधे <strong>ऋषि सर</strong> से WhatsApp पर जुड़ें।
       </p>
     </div>
-    <button onclick="openUnlockModal('संपूर्ण 13 अध्याय')" class="wa-btn" style="border:none;cursor:pointer;">
-      💬 ऋषि सर से एक्सेस कोड लें: 9251477188
-    </button>
+    <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%E0%A4%A8%E0%A5%87%20Gyanu%20AI%20%E0%A4%95%E0%A4%BE%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A5%A4%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%B8%E0%A5%81%E0%A4%9D%E0%A4%BE%E0%A4%B5%20%2F%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF%20%E0%A4%95%E0%A5%80%20%E0%A4%AE%E0%A4%BE%E0%A4%81%E0%A4%97%20%E0%A4%B9%E0%A5%88%3A%20" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      💬 ऋषि सर से WhatsApp पर जुड़ें: 9251477188
+    </a>
   </section>
 
   <!-- FOOTER -->
   <footer class="footer-card">
     <div>
       <h3 style="font-size:1.08rem;font-weight:800;">🦉 GYANU AI by Rishi Sir — Study Smart... Score High...</h3>
-      <p style="font-size:0.84rem;opacity:0.94;">राजस्थान बोर्ड (RBSE) कक्षा 10 विज्ञान — डिजिटल शिक्षा अभियान</p>
+      <p style="font-size:0.84rem;opacity:0.94;">राजस्थान बोर्ड (RBSE) कक्षा 10 विज्ञान — सभी विद्यार्थियों के लिए समर्पित निःशुल्क डिजिटल शिक्षा अभियान</p>
     </div>
-    <a href="https://wa.me/?text=%F0%9F%A6%89%20*GYANU%20AI%20by%20Rishi%20Sir*%20%E2%80%94%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%A1%E0%A5%87%E0%A4%AE%E0%A5%8B%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%3A%0Ahttps%3A%2F%2F10thrbsesciencedemo.vercel.app" target="_blank" rel="noopener noreferrer" class="wa-btn">
-      📲 दोस्तों को शेयर करें
+    <a href="https://wa.me/?text=%F0%9F%A6%89%20*GYANU%20AI%20by%20Rishi%20Sir*%20%E2%80%94%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3%20%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%A1%E0%A5%80%20%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B2%20%E0%A4%AF%E0%A4%B9%E0%A4%BE%E0%A4%81%20%E0%A4%96%E0%A5%8B%E0%A4%B2%E0%A5%87%E0%A4%82%3A%0Ahttps%3A%2F%2F10thrbsesciencedemo.vercel.app" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      📲 दोस्तों व क्लासमेट्स को शेयर करें
     </a>
   </footer>
 
-  <div class="copyright-strip">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</div>
-</div>
-
-<!-- 3-FIELD DEMO ENTRY GATE MODAL (NO MOBILE NUMBER) -->
-<div class="modal-backdrop" id="demoGateModal">
-  <div class="modal-box compact-box">
-    <h3 style="font-size:1.22rem;font-weight:800;color:var(--primary-mid);">🦉 ज्ञानू AI — निःशुल्क डेमो प्रवेश</h3>
-    <p style="font-size:0.84rem;color:var(--text-muted);margin:6px 0 14px;">अध्याय 1 से 5 तक निःशुल्क पढ़ाई शुरू करने के लिए केवल अपनी 3 जानकारी भरें:</p>
-    <input type="text" id="demoName" class="modal-input" placeholder="विद्यार्थी का पूरा नाम *" maxlength="30" />
-    <input type="text" id="demoSchool" class="modal-input" placeholder="स्कूल का नाम *" maxlength="45" />
-    <input type="text" id="demoCity" class="modal-input" placeholder="गाँव / शहर का नाम *" maxlength="30" />
-    <button id="demoSubmitBtn" class="audio-cta" onclick="submitDemoEntry()">🚀 निःशुल्क डेमो शुरू करें</button>
-    <div id="demoMsg" style="margin-top:8px;font-size:0.84rem;font-weight:700;min-height:18px;"></div>
+  <!-- MANDATORY COPYRIGHT NOTICE -->
+  <div class="copyright-strip">
+    © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
   </div>
 </div>
 
-<!-- CONNECT TO RISHI SIR (CHAPTER 6–13 UNLOCK POPUP) -->
+<!-- 3-FIELD DEMO LOGIN GATE (NO MOBILE NO., NO ACCESS CODE) -->
+<div class="demo-gate-overlay" id="demoLoginGate">
+  <div class="demo-gate-card">
+    <div style="font-size:2.2rem;margin-bottom:6px;">🦉</div>
+    <h2>निःशुल्क डेमो पोर्टल — प्रवेश</h2>
+    <p>अध्याय 1 से 5 तक के सभी <strong>6 स्मार्ट स्टडी स्टूडियो</strong> देखने के लिए अपनी 3 सामान्य जानकारियाँ भरें:</p>
+    <input type="text" id="demoName" placeholder="विद्यार्थी का पूरा नाम *" maxlength="40" />
+    <input type="text" id="demoSchool" placeholder="स्कूल का नाम *" maxlength="60" />
+    <input type="text" id="demoCity" placeholder="शहर / गाँव का नाम *" maxlength="40" />
+    <button class="demo-gate-btn" id="demoSubmitBtn" onclick="submitDemoLogin()">🚀 फ्री डेमो शुरू करें (अध्याय 1–5)</button>
+    <div class="demo-gate-msg" id="demoStatusMsg"></div>
+    <p style="font-size:0.74rem;margin:8px 0 0;color:var(--text-muted);">🔒 कोई मोबाइल नंबर या पासवर्ड आवश्यक नहीं</p>
+  </div>
+</div>
+
+<!-- LOCKED CHAPTER (CH 6-13) UNLOCK MODAL -->
 <div class="modal-backdrop" id="unlockModal" onclick="if(event.target===this) closeUnlockModal()">
-  <div class="modal-box compact-box">
-    <div style="font-size:2.4rem;margin-bottom:4px;">🔒</div>
-    <h3 style="font-size:1.18rem;font-weight:800;color:var(--primary-mid);">यह अध्याय फुल एक्सेस पोर्टल में उपलब्ध है</h3>
-    <p id="unlockChText" style="font-size:0.88rem;color:var(--text-muted);margin:8px 0 14px;"></p>
-    <a id="unlockWaLink" href="#" target="_blank" rel="noopener noreferrer" class="audio-cta" style="background:linear-gradient(135deg,#16a34a,#25D366);margin-bottom:8px;">
-      💬 ऋषि सर से WhatsApp पर कोड लें
+  <div class="modal-box compact-box" style="max-width:440px;">
+    <div style="font-size:2.3rem;margin-bottom:6px;">🔒</div>
+    <h3 id="unlockModalTitle" style="font-size:1.18rem;font-weight:800;color:var(--primary-mid);">अध्याय 6 से 13 — फुल एक्सेस कोर्स</h3>
+    <p id="unlockModalSub" style="font-size:0.86rem;color:var(--text-muted);margin-top:6px;">
+      आप अभी <strong>फ्री डेमो पोर्टल (अध्याय 1–5)</strong> देख रहे हैं। सभी 13 अध्यायों का संपूर्ण एक्सेस पाने के लिए ऋषि सर से अपना पर्सनल एक्सेस कोड प्राप्त करें।
+    </p>
+    <ul class="unlock-feature-list">
+      <li>✅ सभी <strong>13 अध्यायों</strong> के वीडियो, ऑडियो व HD शॉर्ट नोट्स</li>
+      <li>✅ संपूर्ण <strong>बोर्ड PYQ (2024–2026)</strong>, 3D फ्लैश कार्ड्स व क्विज़</li>
+      <li>✅ आपका <strong>पर्सनल एक्सेस कोड</strong> (केवल आपके लिए सुरक्षित)</li>
+    </ul>
+    <a id="unlockWaLink" href="#" target="_blank" rel="noopener noreferrer" class="wa-btn" style="width:100%;justify-content:center;padding:12px 16px;font-size:0.92rem;">
+      💬 ऋषि सर से WhatsApp पर जुड़ें (फुल एक्सेस)
     </a>
-    <button class="cancel-btn" style="width:100%;" onclick="closeUnlockModal()">बाद में देखें</button>
+    <button class="cancel-btn" onclick="closeUnlockModal()" style="width:100%;margin-top:10px;">वापस डेमो पर जाएँ</button>
+  </div>
+</div>
+
+<!-- STUDENT NAME MODAL -->
+<div class="modal-backdrop" id="nameModal" onclick="if(event.target===this) closeNameModal()">
+  <div class="modal-box compact-box">
+    <h3 style="font-size:1.22rem;font-weight:800;color:var(--primary-mid);">🦉 ज्ञानू AI में आपका स्वागत है!</h3>
+    <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">अपने सभी कक्षा 10 विज्ञान स्टडी स्टूडियो के लिए अपना पहला नाम लिखें:</p>
+    <input type="text" id="studentNameInput" class="modal-input" placeholder="जैसे: आरव, पूजा, राहुल..." maxlength="25" />
+    <div style="display:flex;gap:8px;">
+      <button class="cancel-btn" onclick="closeNameModal()">छोड़ें</button>
+      <button class="audio-cta" onclick="saveStudentName()" style="padding:10px;">नाम सेव करें ✨</button>
+    </div>
   </div>
 </div>
 
@@ -609,30 +1398,38 @@
 <div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
   <div class="modal-box">
     <div class="modal-header">
-      <h2>🎙️ ज्ञानू AI — कक्षा 10 विज्ञान डेमो पोर्टल परिचय</h2>
+      <h2>🎙️ ज्ञानू AI — कक्षा 10 विज्ञान पोर्टल परिचय</h2>
       <button class="close-x" onclick="closeIntroModal()">✕</button>
     </div>
+
     <div class="intro-script-box">
-      <p><strong>नमस्ते विद्यार्थियों!</strong> <strong>GYANU AI by Rishi Sir</strong> के <strong>RBSE कक्षा 10 विज्ञान डेमो पोर्टल</strong> में आपका स्वागत है।</p>
-      <p style="margin-top:8px;">यहाँ आप <strong>अध्याय 1 से 5</strong> के सभी <strong>6 स्मार्ट लर्निंग स्टूडियो</strong> निःशुल्क आज़मा सकते हैं:</p>
+      <p><strong>नमस्ते विद्यार्थियों!</strong> <strong>GYANU AI by Rishi Sir</strong> के <strong>RBSE कक्षा 10 विज्ञान — संपूर्ण डिजिटल स्टडी पोर्टल</strong> में आपका हार्दिक स्वागत है।</p>
+      <p style="margin-top:8px;">यहाँ आपकी बोर्ड परीक्षा की संपूर्ण और तनाव-मुक्त तैयारी के लिए <strong>6 स्मार्ट लर्निंग स्टूडियो</strong> एक ही जगह तैयार किए गए हैं:</p>
       <ol>
-        <li><strong>🎥 स्मार्ट वीडियो क्लासरूम</strong> व <strong>🎧 ऑडियो पॉडकास्ट</strong></li>
-        <li><strong>📘 स्मार्ट नोट्स हब</strong> व <strong>📝 प्रश्नोत्तर एवं बोर्ड PYQ बैंक</strong></li>
-        <li><strong>🃏 स्मार्ट 3D फ्लैश कार्ड्स</strong> व <strong>🎯 स्मार्ट क्विज़ एरीना</strong></li>
+        <li><strong>🎥 स्मार्ट वीडियो क्लासरूम</strong> — अध्याय-वार सरल और स्पष्ट वीडियो व्याख्या।</li>
+        <li><strong>🎧 ऑडियो पॉडकास्ट स्टूडियो</strong> — बिना स्क्रीन देखे चलते-फिरते ऑडियो रिवीजन।</li>
+        <li><strong>📘 स्मार्ट नोट्स हब</strong> — रंगीन HD शॉर्ट नोट्स व 1-मिनट क्विक चीट-शीट।</li>
+        <li><strong>📝 प्रश्नोत्तर एवं बोर्ड PYQ बैंक</strong> — पाठ्यपुस्तक उत्तर व 2024–2026 बोर्ड प्रश्न।</li>
+        <li><strong>🃏 स्मार्ट 3D फ्लैश कार्ड्स</strong> — सूत्र, परिभाषाएँ व मात्रक तुरंत पक्के करने के लिए।</li>
+        <li><strong>🎯 स्मार्ट क्विज़ एरीना</strong> — लाइव टेस्ट, 50-50 लाइफलाइन और तुरंत रिपोर्ट कार्ड।</li>
       </ol>
-      <p style="margin-top:8px;"><strong>अध्याय 6 से 13</strong> (संपूर्ण कोर्स) का पर्सनल एक्सेस कोड प्राप्त करने के लिए किसी भी लॉक अध्याय या हरे फीडबैक बटन से सीधे <strong>ऋषि सर</strong> को WhatsApp करें।</p>
+      <div class="intro-wa-note">
+        💬 <strong>विशेष सूचना:</strong> अगर आप गणित, सामाजिक विज्ञान या किसी अन्य विषय के लिए भी ऐसा ही स्टडी पोर्टल चाहते हैं, या अपना सुझाव साझा करना चाहते हैं, तो ऊपर दिए गए हरे <strong>💬 फीडबैक</strong> बटन से सीधे <strong>ऋषि सर</strong> को WhatsApp पर जुड़ें। <strong>आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!</strong>
+      </div>
     </div>
+
     <div class="modal-audio-controls">
-      <button class="audio-cta" style="flex:1;" onclick="playIntroAudio()">🔊 परिचय सुनें</button>
+      <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 परिचय सुनें (Audio Guide)</button>
       <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ रोकें</button>
     </div>
   </div>
 </div>
 
+<!-- Optional custom MP3 voiceover (place intro_home.mp3 in same folder to override browser TTS) -->
 <audio id="customIntroAudio" src="intro_home.mp3" preload="none"></audio>
 
 <script>
-  /* ================= 1. DOMAIN LOCK ================= */
+  /* ================= 1. DOMAIN LOCK SECURITY ================= */
   (function enforceDomainLock() {
     const allowedDomains = [
       '10thrbsesciencedemo.vercel.app',
@@ -642,24 +1439,32 @@
     ];
     const currentHost = window.location.hostname.toLowerCase();
     if (!allowedDomains.includes(currentHost)) {
-      document.body.innerHTML = `<div class="lock-screen"><div class="lock-card"><h1>🔒 Unauthorized Copy Detected</h1><p>Authorized only on <strong>10thrbsesciencedemo.vercel.app</strong>.</p></div></div>`;
+      document.body.innerHTML = `
+        <div class="lock-screen">
+          <div class="lock-card">
+            <h1>🔒 Unauthorized Copy Detected</h1>
+            <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>10thrbsesciencedemo.vercel.app</strong>).</p>
+            <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+          </div>
+        </div>
+      `;
       throw new Error('Unauthorized Domain');
     }
   })();
 
-  /* ================= 2. ANTI-COPY ================= */
+  /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
   document.addEventListener('contextmenu', e => e.preventDefault());
   document.addEventListener('keydown', e => {
-    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) || (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))) {
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+      (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+    ) {
       e.preventDefault();
     }
   });
 
-  /* ================= 3. CONFIG & DATA ================= */
-  const WEB_APP_URL = "https://script.google.com/macros/s/AKfycby9RovqMdBfgjKy5j62wb5gm9HJnOLsr5iJs_5HI1BykkmR-vg3kkrzxi0hAmuKsN65/exec";
-  const KEY_DARK = 'gyanu_rbse10_dark_v1';
-  const KEY_DEMO_USER = 'gyanu_rbse10_demo_user_2627';
-
+  /* ================= 3. RBSE CLASS 10 SCIENCE 13 CHAPTERS DATA ================= */
   const chaptersData = [
     { ch: 1, cat: 'chem', catLabel: '🧪 रसायन विज्ञान', title: 'रासायनिक अभिक्रियाएँ एवं समीकरण' },
     { ch: 2, cat: 'chem', catLabel: '🧪 रसायन विज्ञान', title: 'अम्ल, क्षारक एवं लवण' },
@@ -673,90 +1478,138 @@
     { ch: 10, cat: 'phy', catLabel: '⚡ भौतिक विज्ञान', title: 'मानव नेत्र तथा रंग-बिरंगा संसार' },
     { ch: 11, cat: 'phy', catLabel: '⚡ भौतिक विज्ञान', title: 'विद्युत' },
     { ch: 12, cat: 'phy', catLabel: '⚡ भौतिक विज्ञान', title: 'विद्युत धारा के चुंबकीय प्रभाव' },
-    { ch: 13, cat: 'bio', catLabel: '🧬 जीव विज्ञान', title: 'हमारा पर्यावरण' }
+    { ch: 13, cat: 'bio', catLabel: '🧬 जीव विज्ञान (पर्यावरण)', title: 'हमारा पर्यावरण' }
   ];
 
-  let currentCatFilter = 'all';
-  let currentUser = null;
+  const DAILY_TIPS = [
+    'हर दिन एक अध्याय चुनें: पहले 10 मिनट वीडियो या ऑडियो सुनें, फिर नोट्स की चीट-शीट देखें और अंत में 5 मिनट फ्लैश कार्ड्स या क्विज़ से अपनी तैयारी जाँचें।',
+    'रासायनिक समीकरण और भौतिकी के सूत्र (दर्पण, लेंस, ओम का नियम) रोज़ 3D फ्लैश कार्ड्स से दोहराएँ — इससे परीक्षा में गणना की गलतियाँ कम होती हैं।',
+    'प्रश्नोत्तर बैंक में सेल्फ़-टेस्ट मोड चालू करके पिछले 3 वर्षों (2024–2026) के बोर्ड प्रश्न पहले खुद सोचें, फिर सही उत्तर से मिलान करें।',
+    'क्विज़ एरीना के फोकस्ड टेस्ट मोड में गलत हुए प्रश्नों को अलग से दोहराने से कमज़ोर टॉपिक तेज़ी से मजबूत बनते हैं।'
+  ];
 
-  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-  function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  const INTRO_SCRIPT_TEXT = "नमस्ते विद्यार्थियों! ज्ञानू एआई बाय ऋषि सर के आरबीएसई कक्षा 10 विज्ञान संपूर्ण डिजिटल स्टडी पोर्टल में आपका हार्दिक स्वागत है। यहाँ आपकी बोर्ड परीक्षा की तनाव-मुक्त और व्यवस्थित तैयारी के लिए छह स्मार्ट लर्निंग स्टूडियो एक ही जगह तैयार किए गए हैं। स्मार्ट वीडियो क्लासरूम में सरल वीडियो व्याख्या देखें, ऑडियो पॉडकास्ट स्टूडियो से चलते-फिरते रिवीजन सुनें, स्मार्ट नोट्स हब में रंगीन शॉर्ट नोट्स और एक मिनट चीट-शीट पढ़ें, प्रश्नोत्तर व बोर्ड पीवाईक्यू बैंक से पिछले तीन वर्षों के बोर्ड प्रश्न हल करें, थ्री-डी फ्लैश कार्ड्स से सूत्र और परिभाषाएँ पक्की करें, और स्मार्ट क्विज़ एरीना में टेस्ट देकर अपना रिपोर्ट कार्ड देखें। किसी भी सुझाव या अन्य विषय के लिए ऊपर दिए गए फीडबैक बटन से सीधे ऋषि सर को व्हाट्सऐप पर जुड़ें। आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!";
+
+  /* ================= DEMO GATE & GOOGLE SHEET CONFIG ================= */
+  // अपनी नई Google Sheet (Gyanu AI RBSE 10th Students 2026-27) के Apps Script का Web App URL यहाँ पेस्ट करें:
+  const WEB_APP_URL = "PASTE_YOUR_WEB_APP_URL_HERE";
+  const DEMO_MAX_CHAPTER = 5;
+
+  const KEY_DARK = 'gyanu_rbse10_dark_v1';
+  const KEY_NAME = 'gyanu_rbse10_student_name_v1';
+  const KEY_DEMO_USER = 'gyanu_rbse10_demo_user_2026_v1';
+
+  let currentCatFilter = 'all';
+
+  function safeSetStorage(key, val) {
+    try { localStorage.setItem(key, val); } catch (e) {}
+  }
+
+  function safeGetStorage(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  function getDemoUser() {
+    try {
+      const raw = safeGetStorage(KEY_DEMO_USER);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  }
 
   function initHome() {
-    if (safeGet(KEY_DARK) === 'true') {
+    if (safeGetStorage(KEY_DARK) === 'true') {
       document.body.classList.add('dark-mode');
       document.getElementById('themeBtn').innerHTML = '☀️ लाइट';
     }
 
-    const saved = safeGet(KEY_DEMO_USER);
-    if (saved) {
-      try {
-        currentUser = JSON.parse(saved);
-        updateGreetingUI();
-      } catch (e) { openDemoGate(false); }
+    const demoUser = getDemoUser();
+    if (demoUser && demoUser.name) {
+      safeSetStorage(KEY_NAME, demoUser.name);
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${demoUser.name} (${demoUser.city})! आज किस स्टूडियो से पढ़ाई करें?`;
     } else {
-      openDemoGate(false);
+      const savedName = safeGetStorage(KEY_NAME);
+      if (savedName) {
+        document.getElementById('demoName').value = savedName;
+        document.getElementById('studentGreeting').textContent = `स्वागत है, ${savedName}! आज किस स्टूडियो से पढ़ाई करें?`;
+      }
+      // Show 3-field Demo Registration Gate on first visit
+      document.getElementById('demoLoginGate').classList.add('open');
     }
+
+    const dayIdx = new Date().getDate() % DAILY_TIPS.length;
+    document.getElementById('dailyTipText').textContent = DAILY_TIPS[dayIdx];
 
     renderChapters();
   }
 
-  function updateGreetingUI() {
-    if (currentUser && currentUser.name) {
-      document.getElementById('studentGreeting').textContent = `स्वागत है, ${currentUser.name} (${currentUser.city})!`;
-    }
-  }
-
-  /* ================= 4. 3-FIELD DEMO GATE ================= */
-  function openDemoGate(prefill) {
-    if (prefill && currentUser) {
-      document.getElementById('demoName').value = currentUser.name || '';
-      document.getElementById('demoSchool').value = currentUser.school || '';
-      document.getElementById('demoCity').value = currentUser.city || '';
-    }
-    document.getElementById('demoGateModal').classList.add('open');
-  }
-
-  async function submitDemoEntry() {
-    const name = document.getElementById('demoName').value.trim();
-    const school = document.getElementById('demoSchool').value.trim();
-    const city = document.getElementById('demoCity').value.trim();
-    const msgEl = document.getElementById('demoMsg');
+  async function submitDemoLogin() {
+    const name = (document.getElementById('demoName').value || '').trim();
+    const school = (document.getElementById('demoSchool').value || '').trim();
+    const city = (document.getElementById('demoCity').value || '').trim();
+    const msgEl = document.getElementById('demoStatusMsg');
     const btn = document.getElementById('demoSubmitBtn');
 
     if (!name || !school || !city) {
       msgEl.style.color = '#dc2626';
-      msgEl.textContent = 'कृपया नाम, स्कूल और गाँव/शहर तीनों भरें।';
+      msgEl.textContent = 'कृपया अपना नाम, स्कूल का नाम और शहर/गाँव तीनों भरें।';
       return;
     }
 
     btn.disabled = true;
-    btn.textContent = '⏳ प्रवेश तैयार हो रहा है...';
+    btn.textContent = '⏳ डेमो पोर्टल खुल रहा है...';
     msgEl.style.color = '#1d4ed8';
-    msgEl.textContent = 'कृपया प्रतीक्षा करें...';
+    msgEl.textContent = 'आपकी जानकारी सुरक्षित की जा रही है...';
 
-    const payload = { type: 'demo', name, school, city, portal: 'RBSE-10-Demo-Home' };
+    const userObj = { name, school, city, portal: 'RBSE-10-Demo-Home' };
 
-    try {
-      if (WEB_APP_URL.startsWith('https://')) {
+    if (WEB_APP_URL && WEB_APP_URL !== 'PASTE_YOUR_WEB_APP_URL_HERE') {
+      try {
         await fetch(WEB_APP_URL, {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-          body: JSON.stringify(payload)
+          body: JSON.stringify({ type: 'demo', name, school, city, portal: 'RBSE-10-Demo-Home' })
         });
+      } catch (err) {
+        // नेटवर्क धीमा होने पर भी छात्र का डेमो अनुभव न रुके
+        console.warn('Demo log fallback:', err);
       }
-    } catch (e) {}
+    }
 
-    currentUser = { name, school, city };
-    safeSet(KEY_DEMO_USER, JSON.stringify(currentUser));
-    updateGreetingUI();
-    document.getElementById('demoGateModal').classList.remove('open');
+    safeSetStorage(KEY_DEMO_USER, JSON.stringify(userObj));
+    safeSetStorage(KEY_NAME, name);
+    document.getElementById('studentGreeting').textContent = `स्वागत है, ${name} (${city})! आज किस स्टूडियो से पढ़ाई करें?`;
+    document.getElementById('demoLoginGate').classList.remove('open');
     btn.disabled = false;
-    btn.textContent = '🚀 निःशुल्क डेमो शुरू करें';
-    msgEl.textContent = '';
+    btn.textContent = '🚀 फ्री डेमो शुरू करें (अध्याय 1–5)';
   }
 
-  /* ================= 5. CLEAN CHAPTERS LIST (CH 1–5 OPEN, CH 6–13 LOCKED) ================= */
+  function openUnlockModal(chNum, chTitle) {
+    const user = getDemoUser();
+    const nm = (user && user.name) ? user.name : (safeGetStorage(KEY_NAME) || 'विद्यार्थी');
+    const sch = (user && user.school) ? user.school : '______';
+    const cty = (user && user.city) ? user.city : '______';
+
+    document.getElementById('unlockModalTitle').textContent = `🔒 अध्याय ${chNum}: ${chTitle}`;
+    const waText = `नमस्ते ऋषि सर! मैंने Gyanu AI का RBSE कक्षा 10 विज्ञान फ्री डेमो पोर्टल (अध्याय 1–5) देखा। मुझे अध्याय ${chNum} सहित सभी 13 अध्यायों के फुल एक्सेस के लिए अपना पर्सनल एक्सेस कोड चाहिए।
+
+नाम: ${nm}
+स्कूल: ${sch}
+शहर/गाँव: ${cty}`;
+    document.getElementById('unlockWaLink').href = `https://wa.me/919251477188?text=${encodeURIComponent(waText)}`;
+    document.getElementById('unlockModal').classList.add('open');
+  }
+
+  function closeUnlockModal() {
+    document.getElementById('unlockModal').classList.remove('open');
+  }
+
+  function goToStudios() {
+    const el = document.getElementById('studiosSection');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+
   function filterChapters(cat, btnEl) {
     currentCatFilter = cat;
     document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
@@ -770,74 +1623,110 @@
 
     const filtered = chaptersData.filter(item => {
       const matchCat = currentCatFilter === 'all' || item.cat === currentCatFilter;
-      const matchSearch = !q || item.title.toLowerCase().includes(q) || String(item.ch).includes(q);
+      const matchSearch = !q || item.title.toLowerCase().includes(q) || String(item.ch).includes(q) || item.catLabel.toLowerCase().includes(q);
       return matchCat && matchSearch;
     });
 
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div class="ch-item-card" style="grid-column:1/-1;text-align:center;"><div class="ch-title">कोई अध्याय नहीं मिला। कृपया फ़िल्टर बदलें या दूसरा शब्द खोजें।</div></div>`;
+      return;
+    }
+
     grid.innerHTML = filtered.map(item => {
       const catClass = item.cat === 'chem' ? 'cat-chem' : (item.cat === 'bio' ? 'cat-bio' : 'cat-phy');
-      const isFree = item.ch <= 5;
-      const onClickAction = isFree
-        ? `document.getElementById('studiosSection').scrollIntoView({behavior:'smooth'})`
-        : `openUnlockModal('अध्याय ${item.ch}: ${item.title}')`;
+      const isFree = item.ch <= DEMO_MAX_CHAPTER;
 
-      return `
-        <article class="ch-item-card ${isFree ? '' : 'locked-ch'}" onclick="${onClickAction}">
-          <div>
-            <div class="ch-top">
-              <span class="ch-num-pill">अध्याय ${item.ch}</span>
-              <span class="ch-cat-pill ${catClass}">${item.catLabel}</span>
+      if (isFree) {
+        return `
+          <article class="ch-item-card ch-free" onclick="goToStudios()">
+            <div>
+              <div class="ch-top">
+                <span class="ch-num-pill">अध्याय ${item.ch}</span>
+                <span class="ch-cat-pill ${catClass}">${item.catLabel}</span>
+              </div>
+              <div class="ch-title" style="margin-top:6px;">${item.title}</div>
             </div>
-            <div class="ch-title" style="margin-top:6px;">${item.title}</div>
-          </div>
-          <div class="ch-status-bar ${isFree ? 'ch-status-open' : 'ch-status-lock'}">
-            <span>${isFree ? '🟢 फ्री डेमो (ऊपर 6 स्टूडियो में पढ़ें)' : '🔒 फुल एक्सेस केवल'}</span>
-            <span>${isFree ? '↑ खोलें' : 'अनलॉक →'}</span>
-          </div>
-        </article>
-      `;
+            <div class="ch-status-row">
+              <span class="ch-free-badge">🟢 फ्री डेमो उपलब्ध</span>
+              <button type="button" class="ch-action-pill">ऊपर स्टूडियो चुनें ↑</button>
+            </div>
+          </article>
+        `;
+      } else {
+        const safeTitle = item.title.replace(/'/g, "\'");
+        return `
+          <article class="ch-item-card ch-locked" onclick="openUnlockModal(${item.ch}, '${safeTitle}')">
+            <div>
+              <div class="ch-top">
+                <span class="ch-num-pill" style="background:#64748b;">🔒 अध्याय ${item.ch}</span>
+                <span class="ch-cat-pill ${catClass}">${item.catLabel}</span>
+              </div>
+              <div class="ch-title" style="margin-top:6px;">${item.title}</div>
+            </div>
+            <div class="ch-status-row">
+              <span class="ch-lock-badge">🔒 Full Access Only</span>
+              <button type="button" class="ch-action-pill unlock-pill">🔓 अनलॉक करें</button>
+            </div>
+          </article>
+        `;
+      }
     }).join('');
   }
 
-  /* ================= 6. UNLOCK POPUP (AUTO-FILLED WHATSAPP) ================= */
-  function openUnlockModal(chLabel) {
-    const uName = currentUser ? currentUser.name : 'विद्यार्थी';
-    const uSchool = currentUser ? currentUser.school : '-';
-    const uCity = currentUser ? currentUser.city : '-';
-
-    document.getElementById('unlockChText').innerHTML =
-      `<strong>${chLabel}</strong> तथा अध्याय 6 से 13 की संपूर्ण सामग्री (वीडियो, ऑडियो, नोट्स, PYQ व क्विज़) का पर्सनल एक्सेस कोड प्राप्त करने के लिए ऋषि सर से जुड़ें।`;
-
-    const waMsg = `नमस्ते ऋषि सर! मैंने Gyanu AI का RBSE कक्षा 10 विज्ञान डेमो पोर्टल (अध्याय 1–5) देखा।\nमुझे सभी 13 अध्यायों का पर्सनल एक्सेस कोड चाहिए।\n\nनाम: ${uName}\nस्कूल: ${uSchool}\nशहर/गाँव: ${uCity}\nअध्याय अनुरोध: ${chLabel}`;
-    document.getElementById('unlockWaLink').href = `https://wa.me/919251477188?text=${encodeURIComponent(waMsg)}`;
-    document.getElementById('unlockModal').classList.add('open');
-  }
-
-  function closeUnlockModal() { document.getElementById('unlockModal').classList.remove('open'); }
-
-  /* ================= 7. THEME & INTRO AUDIO ================= */
+  /* ================= 4. THEME, NAME & INTRO AUDIO MODALS ================= */
   function toggleDarkMode() {
     document.body.classList.toggle('dark-mode');
     const isDark = document.body.classList.contains('dark-mode');
-    safeSet(KEY_DARK, isDark ? 'true' : 'false');
+    safeSetStorage(KEY_DARK, isDark ? 'true' : 'false');
     document.getElementById('themeBtn').innerHTML = isDark ? '☀️ लाइट' : '🌙 नाइट';
   }
 
-  function openIntroModal() { document.getElementById('introModal').classList.add('open'); }
-  function closeIntroModal() { stopIntroAudio(); document.getElementById('introModal').classList.remove('open'); }
+  function openNameModal() {
+    stopIntroAudio();
+    document.getElementById('studentNameInput').value = safeGetStorage(KEY_NAME) || '';
+    document.getElementById('nameModal').classList.add('open');
+  }
+
+  function closeNameModal() {
+    document.getElementById('nameModal').classList.remove('open');
+  }
+
+  function saveStudentName() {
+    const val = (document.getElementById('studentNameInput').value || '').trim();
+    if (val) {
+      safeSetStorage(KEY_NAME, val);
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${val}! आज किस स्टूडियो से पढ़ाई करें?`;
+    }
+    closeNameModal();
+  }
+
+  function openIntroModal() {
+    document.getElementById('introModal').classList.add('open');
+  }
+
+  function closeIntroModal() {
+    stopIntroAudio();
+    document.getElementById('introModal').classList.remove('open');
+  }
 
   function playIntroAudio() {
     stopIntroAudio();
     const mp3 = document.getElementById('customIntroAudio');
-    const p = mp3.play();
-    if (p !== undefined) {
-      p.catch(() => {
-        if (!('speechSynthesis' in window)) return;
-        const u = new SpeechSynthesisUtterance("नमस्ते विद्यार्थियों! ज्ञानू एआई बाय ऋषि सर के कक्षा 10 विज्ञान डेमो पोर्टल में आपका स्वागत है। यहाँ अध्याय 1 से 5 तक सभी 6 स्टूडियो निःशुल्क हैं। संपूर्ण 13 अध्यायों के लिए ऋषि सर से जुड़ें।");
-        u.lang = 'hi-IN'; u.rate = 0.95;
-        window.speechSynthesis.speak(u);
-      });
+    const playPromise = mp3.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => speakIntroFallback());
+    } else {
+      speakIntroFallback();
     }
+  }
+
+  function speakIntroFallback() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+    u.lang = 'hi-IN';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
   }
 
   function stopIntroAudio() {
@@ -845,6 +1734,14 @@
     if (mp3) { mp3.pause(); mp3.currentTime = 0; }
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
   }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeIntroModal();
+      closeNameModal();
+      closeUnlockModal();
+    }
+  });
 
   window.addEventListener('DOMContentLoaded', initHome);
 </script>
