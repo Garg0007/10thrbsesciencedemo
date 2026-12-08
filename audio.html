@@ -1,0 +1,2458 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GYANU AI पॉडकास्ट स्टूडियो (FM) (फ्री डेमो) | RBSE कक्षा 10 विज्ञान — ऋषि सर</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-mid: #1d4ed8;
+      --primary-light: #3b82f6;
+      --accent: #f97316;
+      --accent-dark: #ea580c;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --warning: #eab308;
+      --bg-main: #f0f4f8;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --studio-grad: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1e40af 100%);
+      --header-grad: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #f97316 100%);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 34px rgba(30, 58, 138, 0.18);
+    }
+
+    body.dark-mode {
+      --bg-main: #0b1120;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+      --studio-grad: linear-gradient(135deg, #020617 0%, #0f172a 60%, #1e3a8a 100%);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    @media print {
+      body { display: none !important; }
+    }
+
+    input, select {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 48px;
+    }
+
+    .app-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 14px;
+    }
+
+    /* ================= HEADER (CLEAN 4-BUTTON STANDARD) ================= */
+    .top-header {
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .owl-logo {
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+      border: 3px solid #fde047;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.42rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      line-height: 1.24;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    }
+
+    .brand-titles p {
+      font-size: 0.88rem;
+      opacity: 0.95;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(6px);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      margin-top: 6px;
+      border: 1px solid rgba(255,255,255,0.36);
+      cursor: pointer;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .home-btn {
+      background: rgba(255, 255, 255, 0.96);
+      color: #1e3a8a;
+      border: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+    }
+
+    .home-btn:hover {
+      background: #ffffff;
+      color: #1d4ed8;
+    }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= PROGRESS & TIMER DASHBOARD ================= */
+    .stats-dashboard {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      box-shadow: var(--shadow-md);
+      border: 1.5px solid var(--border-color);
+    }
+
+    .stats-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .stat-badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .stat-chip {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .chip-total { background: rgba(59, 130, 246, 0.12); color: #1d4ed8; }
+    .chip-done { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+    .chip-rem { background: rgba(249, 115, 22, 0.14); color: #c2410c; }
+
+    body.dark-mode .chip-total { color: #60a5fa; }
+    body.dark-mode .chip-done { color: #4ade80; }
+    body.dark-mode .chip-rem { color: #fb923c; }
+
+    .dashboard-right-tools {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .timer-btn {
+      background: var(--bg-main);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .timer-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .reset-sm-btn {
+      background: var(--bg-main);
+      color: var(--text-muted);
+      border: 1.5px solid var(--border-color);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .reset-sm-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--bg-main);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #16a34a, #22c55e, #f97316);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    /* ================= QUICK CHAPTER JUMP ================= */
+    .quick-select-bar {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .chapter-dropdown {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border-color);
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+    }
+
+    .chapter-dropdown:focus {
+      border-color: var(--primary-light);
+    }
+
+    /* ================= STUDIO PLAYER + DUAL CODING HIGHLIGHTS ================= */
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 1.32fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 860px) {
+      .studio-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .now-playing-card {
+      background: var(--studio-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .studio-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .live-badge {
+      background: rgba(249, 115, 22, 0.25);
+      border: 1px solid #f97316;
+      color: #fed7aa;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      background: #94a3b8;
+      border-radius: 50%;
+    }
+
+    .pulse-dot.active {
+      background: #4ade80;
+      animation: pulse 1.3s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+      70% { transform: scale(1.12); box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+    }
+
+    .cat-pill {
+      background: rgba(255,255,255,0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .np-title-area {
+      margin-top: 2px;
+    }
+
+    .np-ch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .np-ch-num {
+      font-size: 0.84rem;
+      color: #93c5fd;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .resume-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: rgba(253, 224, 71, 0.2);
+      border: 1px solid #fde047;
+      color: #fef08a;
+      padding: 2px 9px;
+      border-radius: 999px;
+      display: none;
+    }
+
+    .np-main-title {
+      font-size: 1.32rem;
+      font-weight: 800;
+      margin-top: 4px;
+      line-height: 1.32;
+      color: #ffffff;
+    }
+
+    .np-sub-title {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      margin-top: 3px;
+    }
+
+    /* Real-Sync Animated Equalizer */
+    .soundwave-box {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 5px;
+      height: 44px;
+      padding: 6px 14px;
+      background: rgba(0, 0, 0, 0.28);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .bar {
+      width: 6px;
+      background: linear-gradient(to top, #f97316, #fde047);
+      border-radius: 4px;
+      height: 8px;
+      animation: sound 1.1s linear infinite alternate;
+      transition: height 0.25s ease, opacity 0.25s ease;
+    }
+
+    .soundwave-box.paused .bar {
+      animation-play-state: paused;
+      height: 7px !important;
+      opacity: 0.45;
+    }
+
+    @keyframes sound {
+      0% { height: 6px; opacity: 0.55; }
+      50% { height: 28px; opacity: 0.92; }
+      100% { height: 34px; opacity: 1; }
+    }
+
+    .bar:nth-child(1) { animation-duration: 0.7s; }
+    .bar:nth-child(2) { animation-duration: 0.95s; }
+    .bar:nth-child(3) { animation-duration: 0.6s; }
+    .bar:nth-child(4) { animation-duration: 1.1s; }
+    .bar:nth-child(5) { animation-duration: 0.8s; }
+    .bar:nth-child(6) { animation-duration: 0.65s; }
+    .bar:nth-child(7) { animation-duration: 1.05s; }
+    .bar:nth-child(8) { animation-duration: 0.75s; }
+    .bar:nth-child(9) { animation-duration: 0.9s; }
+    .bar:nth-child(10) { animation-duration: 0.6s; }
+    .bar:nth-child(11) { animation-duration: 1.15s; }
+    .bar:nth-child(12) { animation-duration: 0.85s; }
+    .bar:nth-child(13) { animation-duration: 0.7s; }
+    .bar:nth-child(14) { animation-duration: 0.95s; }
+    .bar:nth-child(15) { animation-duration: 0.65s; }
+    .bar:nth-child(16) { animation-duration: 1.0s; }
+
+    /* Custom Protected Studio Audio Player (Zero Download Button) */
+    .custom-player-box {
+      background: rgba(2, 6, 23, 0.58);
+      border: 1.5px solid rgba(255, 255, 255, 0.18);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .seek-section {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .seek-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      outline: none;
+      cursor: pointer;
+    }
+
+    .seek-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #f97316;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+
+    .seek-slider::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #f97316;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+
+    .time-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #cbd5e1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .player-status-msg {
+      font-size: 0.77rem;
+      color: #fde047;
+      font-weight: 700;
+      text-align: center;
+      min-height: 18px;
+    }
+
+    .transport-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .t-icon-btn {
+      min-width: 48px;
+      height: 46px;
+      padding: 0 12px;
+      border-radius: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 0.84rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: all 0.2s;
+    }
+
+    .t-icon-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.26);
+      transform: translateY(-1px);
+    }
+
+    .t-icon-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .play-main-btn {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 3px solid #fde047;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #ffffff;
+      font-size: 1.65rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(249, 115, 22, 0.48);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .play-main-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .speed-auto-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.18);
+    }
+
+    .speed-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .speed-pill {
+      background: rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .speed-pill.active {
+      background: #f97316;
+      border-color: #f97316;
+      color: #ffffff;
+    }
+
+    .autonext-pill {
+      background: rgba(255, 255, 255, 0.12);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .autonext-pill.on {
+      background: rgba(22, 163, 74, 0.28);
+      border-color: #4ade80;
+      color: #bbf7d0;
+    }
+
+    .studio-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ctrl-btn {
+      flex: 1;
+      min-width: 140px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary-play {
+      background: #f97316;
+      color: #fff;
+    }
+    .btn-primary-play:hover { background: #ea580c; }
+
+    .btn-wa-share {
+      background: #25D366;
+      color: #fff;
+    }
+    .btn-wa-share:hover { background: #16a34a; }
+
+    /* Right Side: Dual Coding Key Takeaways Box */
+    .takeaways-card {
+      background: var(--card-bg);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid rgba(59, 130, 246, 0.25);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .takeaways-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 2px dashed var(--border-color);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .takeaways-header h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    body.dark-mode .takeaways-header h3 { color: #60a5fa; }
+
+    .dual-badge {
+      background: #fef3c7;
+      color: #b45309;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid #fde68a;
+    }
+
+    .points-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .points-list li {
+      font-size: 0.91rem;
+      background: var(--bg-main);
+      padding: 10px 12px;
+      border-radius: 11px;
+      border-left: 4px solid var(--accent);
+      font-weight: 500;
+    }
+
+    .formula-box {
+      margin-top: 14px;
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.12), rgba(249, 115, 22, 0.12));
+      border: 1.5px solid rgba(249, 115, 22, 0.35);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .formula-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    body.dark-mode .formula-title { color: #fdba74; }
+
+    .formula-content {
+      font-size: 0.91rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* ================= FILTER & SEARCH ================= */
+    .playlist-controls {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-tab {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-tab.active {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border-color: var(--primary-mid);
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.3);
+    }
+
+    .search-input {
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-color);
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 0.88rem;
+      min-width: 240px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary-light);
+    }
+
+    @media (max-width: 640px) {
+      .search-input { width: 100%; min-width: 0; }
+      .brand-titles h1 { font-size: 1.24rem; }
+      .owl-logo { width: 54px; height: 54px; }
+    }
+
+    /* ================= EPISODES GRID ================= */
+    .episodes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .ep-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 16px;
+      border: 2px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      transition: all 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .ep-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary-light);
+    }
+
+    .ep-card.playing {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+    }
+
+    .ep-card.completed {
+      border-color: var(--success);
+      background: linear-gradient(to bottom right, var(--card-bg), rgba(22, 163, 74, 0.06));
+    }
+
+    .ep-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .ep-badge {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .cat-chem { background: #dbeafe; color: #1e40af; }
+    .cat-bio { background: #dcfce7; color: #166534; }
+    .cat-phy { background: #fef3c7; color: #92400e; }
+
+    .ep-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.12);
+      color: var(--primary-mid);
+    }
+    body.dark-mode .ep-tag { color: #93c5fd; }
+
+    .ep-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+
+    .ep-subtitle {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .ep-mini-points {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      background: var(--bg-main);
+      padding: 8px 10px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 3px solid var(--primary-light);
+    }
+
+    .ep-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+
+    .ep-btn {
+      flex: 1;
+      min-height: 40px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .ep-btn.play-now {
+      background: var(--primary-mid);
+      color: #fff;
+      border-color: var(--primary-mid);
+      flex: 1.35;
+    }
+
+    .ep-btn.play-now.active-ep {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .ep-btn.done-btn.is-done {
+      background: rgba(22, 163, 74, 0.14);
+      color: #15803d;
+      border-color: var(--success);
+    }
+    body.dark-mode .ep-btn.done-btn.is-done { color: #4ade80; }
+
+
+    /* ================= DEMO LOCKED CARDS & UNLOCK MODAL ================= */
+    .ep-card.locked-ch {
+      border: 1.8px dashed rgba(249, 115, 22, 0.65);
+      opacity: 0.94;
+      background: linear-gradient(to bottom right, var(--card-bg), rgba(249, 115, 22, 0.05));
+      cursor: pointer;
+    }
+    .ep-tag.locked-tag {
+      background: rgba(249, 115, 22, 0.15);
+      color: #c2410c;
+      border: 1px solid rgba(249, 115, 22, 0.45);
+    }
+    body.dark-mode .ep-tag.locked-tag {
+      color: #fdba74;
+    }
+    .ep-btn.btn-unlock {
+      background: linear-gradient(135deg, #ea580c, #f97316);
+      color: #ffffff;
+      border: none;
+      font-weight: 800;
+    }
+    .ep-btn.btn-unlock:hover {
+      opacity: 0.95;
+      transform: translateY(-1px);
+    }
+    .unlock-feature-list {
+      text-align: left;
+      background: var(--bg-main);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin: 12px 0 14px;
+      font-size: 0.85rem;
+      border-left: 4px solid var(--accent);
+    }
+    .unlock-feature-list li {
+      margin: 5px 0 5px 18px;
+    }
+    .cancel-btn {
+      width: 100%;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    /* ================= MODALS (INTRO & NAME) ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card-bg);
+      border-radius: 22px;
+      padding: 24px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary-mid);
+      box-shadow: 0 24px 54px rgba(0,0,0,0.42);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-box.name-box {
+      max-width: 390px;
+      text-align: center;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .modal-header h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+    }
+    body.dark-mode .modal-header h2 { color: #60a5fa; }
+
+    .close-x {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .intro-script-box {
+      background: var(--bg-main);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.91rem;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .intro-script-box ol {
+      margin: 8px 0 8px 20px;
+    }
+
+    .intro-script-box li {
+      margin-bottom: 5px;
+    }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #1d4ed8, #f97316);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin: 12px 0;
+      outline: none;
+    }
+
+    /* ================= IN-PAGE TOAST NOTIFICATION ================= */
+    .toast-box {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid #f97316;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.45);
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .toast-box.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ================= FOOTER & COPYRIGHT ================= */
+    .footer-card {
+      margin-top: 26px;
+      background: var(--header-grad);
+      color: #fff;
+      border-radius: 20px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wa-btn {
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .lock-card h1 { color: #f87171; font-size: 1.45rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
+
+    .confetti-piece {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      top: -10px;
+      z-index: 9999;
+      pointer-events: none;
+      animation: fall 2.5s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container" id="mainApp">
+  <!-- HEADER (Clean 4-Button Standard) -->
+  <header class="top-header">
+    <div class="brand-left">
+      <div class="owl-logo" title="Gyanu AI By Rishi Sir">
+        <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%231e3a8a%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%23fde047%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
+      </div>
+      <div class="brand-titles">
+        <h1>🎧 ज्ञानू AI पॉडकास्ट स्टूडियो (FM)</h1>
+        <p>RBSE कक्षा 10 विज्ञान — फ्री डेमो (अध्याय 1–5) • अध्याय 6–13 फुल एक्सेस में</p>
+        <div class="greeting-pill" onclick="openNameModal()" title="अपना नाम बदलने के लिए टैप करें">
+          <span>👋</span>
+          <span id="studentGreeting">स्वागत है, चैंपियन! (अपना नाम लिखने के लिए टैप करें)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <a href="index.html" class="action-btn home-btn">🏠 होम</a>
+      <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ सेक्शन परिचय</button>
+      <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%91%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%AA%E0%A5%89%E0%A4%A1%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%B8%E0%A5%81%E0%A4%A8%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%20%2F%20%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%B8%E0%A5%81%E0%A4%9D%E0%A4%BE%E0%A4%B5%20%E0%A4%B9%E0%A5%88%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 फीडबैक</a>
+      <button class="action-btn" onclick="toggleDarkMode()" id="themeBtn">🌙 नाइट</button>
+    </div>
+  </header>
+
+  <!-- Progress & Study Timer Dashboard -->
+  <section class="stats-dashboard">
+    <div class="stats-top-row">
+      <div class="stat-badges">
+        <span class="stat-chip chip-total">🎧 फ्री डेमो: <strong>अध्याय 1–5</strong></span>
+        <span class="stat-chip chip-done">✅ सुन लिए: <strong id="statDone">0 / 5</strong></span>
+        <span class="stat-chip chip-rem">📊 प्रगति: <strong id="statPct">0%</strong></span>
+      </div>
+      <div class="dashboard-right-tools">
+        <span style="font-size:0.78rem;font-weight:700;color:var(--text-muted);">⏱️ टाइमर:</span>
+        <button class="timer-btn" onclick="startStudyTimer(15, this)">15 Min</button>
+        <button class="timer-btn" onclick="startStudyTimer(30, this)">30 Min</button>
+        <button class="timer-btn" id="timerDisplay" style="display:none;background:#dc2626;color:#fff;border-color:#dc2626;" onclick="stopStudyTimer()">00:00 ✖</button>
+        <button class="reset-sm-btn" onclick="resetProgress()">🔄 रीसेट</button>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+  </section>
+
+  <!-- Quick Chapter Jump Dropdown -->
+  <section class="quick-select-bar">
+    <select id="chapterDropdown" class="chapter-dropdown" onchange="onDropdownChange()"></select>
+  </section>
+
+  <!-- Studio Player + Dual Coding Takeaways -->
+  <section class="studio-grid">
+    <!-- Left: Protected Studio Audio Player -->
+    <div class="now-playing-card">
+      <div>
+        <div class="studio-top-bar">
+          <span class="live-badge"><span class="pulse-dot" id="livePulseDot"></span> <span id="liveBadgeText">PODCAST STUDIO READY</span></span>
+          <span class="cat-pill" id="npCatBadge">🧪 रसायन विज्ञान</span>
+        </div>
+
+        <div class="np-title-area">
+          <div class="np-ch-row">
+            <div class="np-ch-num" id="npChNum">अध्याय 1 • EPISODE 01</div>
+            <span class="resume-badge" id="resumeBadge">🔖 पिछली जगह से शुरू</span>
+          </div>
+          <h2 class="np-main-title" id="npTitle">अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण</h2>
+          <div class="np-sub-title" id="npSubtitle">🎙️ Ch-1: रासायनिक अभिक्रियाएँ और समीकरण का पूरा पाठ</div>
+        </div>
+      </div>
+
+      <!-- Real-Sync Animated Equalizer (Paused until audio plays) -->
+      <div class="soundwave-box paused" id="soundwaveBox" aria-hidden="true">
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        <div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+      </div>
+
+      <!-- Protected Custom HTML5 Audio Engine (No Download Button) -->
+      <div class="custom-player-box">
+        <audio id="mainAudio" preload="metadata" playsinline controlsList="nodownload"></audio>
+
+        <div class="seek-section">
+          <input type="range" id="seekBar" class="seek-slider" min="0" max="100" value="0" step="0.1" aria-label="Audio Seek Bar" />
+          <div class="time-row">
+            <span id="curTimeLabel">00:00</span>
+            <span id="durTimeLabel">00:00</span>
+          </div>
+          <div class="player-status-msg" id="playerStatusMsg">▶️ सुनने के लिए नीचे Play बटन दबाएँ</div>
+        </div>
+
+        <div class="transport-row">
+          <button class="t-icon-btn" id="prevChBtn" onclick="prevEpisode()" title="पिछला अध्याय">⏮️</button>
+          <button class="t-icon-btn" onclick="skipAudio(-10)" title="10 सेकंड पीछे">⏪ 10s</button>
+          <button class="play-main-btn" id="playPauseBtn" onclick="togglePlayPause()" title="Play / Pause">▶️</button>
+          <button class="t-icon-btn" onclick="skipAudio(10)" title="10 सेकंड आगे">10s ⏩</button>
+          <button class="t-icon-btn" id="nextChBtn" onclick="nextEpisode()" title="अगला अध्याय">⏭️</button>
+        </div>
+
+        <div class="speed-auto-bar">
+          <div class="speed-group" aria-label="Playback Speed">
+            <span style="font-size:0.74rem;color:#cbd5e1;font-weight:700;">⚡ गति:</span>
+            <button class="speed-pill" data-speed="0.75" onclick="setPlaybackSpeed(0.75)">0.75x</button>
+            <button class="speed-pill active" data-speed="1" onclick="setPlaybackSpeed(1)">1x</button>
+            <button class="speed-pill" data-speed="1.25" onclick="setPlaybackSpeed(1.25)">1.25x</button>
+            <button class="speed-pill" data-speed="1.5" onclick="setPlaybackSpeed(1.5)">1.5x</button>
+            <button class="speed-pill" data-speed="2" onclick="setPlaybackSpeed(2)">2x</button>
+          </div>
+          <button class="autonext-pill on" id="autoNextBtn" onclick="toggleAutoNext()" title="अध्याय पूरा होने पर अगला अपने-आप चले">
+            🔁 ऑटो-नेक्स्ट: ON
+          </button>
+        </div>
+      </div>
+
+      <div class="studio-controls">
+        <button class="ctrl-btn btn-primary-play" onclick="markCurrentDone()" id="npDoneBtn">✅ सुन लिया टिक करें</button>
+        <a id="npWaShare" href="#" target="_blank" rel="noopener noreferrer" class="ctrl-btn btn-wa-share">📲 दोस्त को शेयर करें</a>
+      </div>
+    </div>
+
+    <!-- Right: Dual Coding Takeaways -->
+    <div class="takeaways-card">
+      <div>
+        <div class="takeaways-header">
+          <h3>📌 सुनते-सुनते पढ़ें (Key Highlights)</h3>
+          <span class="dual-badge">🧠 2X मेमोरी बूस्टर</span>
+        </div>
+        <ul class="points-list" id="npPointsList"></ul>
+      </div>
+
+      <div class="formula-box">
+        <div class="formula-title">🏆 बोर्ड परीक्षा महत्वपूर्ण सूत्र / समीकरण (RBSE):</div>
+        <div class="formula-content" id="npFormulaBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter & Search -->
+  <section class="playlist-controls">
+    <div class="filter-tabs">
+      <button class="filter-tab active" onclick="filterEpisodes('all', this)">📚 सभी 13 अध्याय</button>
+      <button class="filter-tab" onclick="filterEpisodes('chem', this)">🧪 रसायन (Ch 1–4)</button>
+      <button class="filter-tab" onclick="filterEpisodes('bio', this)">🧬 जीव विज्ञान (Ch 5–8, 13)</button>
+      <button class="filter-tab" onclick="filterEpisodes('phy', this)">⚡ भौतिकी (Ch 9–12)</button>
+    </div>
+    <input type="text" class="search-input" id="searchInput" placeholder="🔍 अध्याय या टॉपिक खोजें..." oninput="renderPlaylist()" />
+  </section>
+
+  <!-- All 13 Chapters Playlist Grid -->
+  <section class="episodes-grid" id="episodesGrid"></section>
+
+  <!-- Footer -->
+  <footer class="footer-card">
+    <div>
+      <h3 style="font-size:1.08rem;font-weight:800;">🦉 GYANU AI By Rishi Sir — राजस्थान बोर्ड डिजिटल क्रांति</h3>
+      <p style="font-size:0.84rem;opacity:0.92;">कान में ईयरफोन लगाएँ, चलते-फिरते विज्ञान रिवाइज़ करें → वीडियो, नोट्स व क्विज़ के लिए होम पेज पर जाएँ!</p>
+    </div>
+    <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%91%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%AA%E0%A5%89%E0%A4%A1%E0%A4%95%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B%20%E0%A4%B8%E0%A5%81%E0%A4%A8%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      💬 फीडबैक / अन्य विषय माँगें: 9251477188
+    </a>
+  </footer>
+
+  <!-- MANDATORY COPYRIGHT NOTICE -->
+  <div class="copyright-strip">
+    © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
+  </div>
+</div>
+
+<!-- LOCKED CHAPTER (CH 6-13) UNLOCK MODAL -->
+<div class="modal-backdrop" id="unlockModal" onclick="if(event.target===this) closeUnlockModal()">
+  <div class="modal-box name-box" style="max-width:440px;border-top:6px solid #f97316;">
+    <div style="font-size:2.3rem;margin-bottom:6px;">🔒</div>
+    <h3 id="unlockModalTitle" style="font-size:1.16rem;font-weight:800;color:var(--primary-mid);">अध्याय 6 से 13 — फुल एक्सेस कोर्स</h3>
+    <p style="font-size:0.86rem;color:var(--text-muted);margin-top:6px;">
+      आप अभी <strong>फ्री डेमो पोर्टल (अध्याय 1–5)</strong> देख रहे हैं। सभी 13 अध्यायों के ऑडियो पॉडकास्ट व संपूर्ण कोर्स अनलॉक करने के लिए ऋषि सर से अपना पर्सनल एक्सेस कोड प्राप्त करें।
+    </p>
+    <ul class="unlock-feature-list">
+      <li>✅ सभी <strong>13 अध्यायों</strong> के स्क्रीन-फ़्री ऑडियो पॉडकास्ट</li>
+      <li>✅ संपूर्ण <strong>वीडियो, HD नोट्स, बोर्ड PYQ (2024–26)</strong> व क्विज़</li>
+      <li>✅ आपका <strong>पर्सनल एक्सेस कोड</strong> (केवल आपके लिए सुरक्षित)</li>
+    </ul>
+    <a id="unlockWaLink" href="#" target="_blank" rel="noopener noreferrer" class="wa-btn" style="width:100%;justify-content:center;padding:12px 16px;font-size:0.92rem;">
+      💬 ऋषि सर से WhatsApp पर जुड़ें (फुल एक्सेस)
+    </a>
+    <button class="cancel-btn" onclick="closeUnlockModal()">वापस डेमो पॉडकास्ट पर जाएँ</button>
+  </div>
+</div>
+
+<!-- STUDENT NAME MODAL -->
+<div class="modal-backdrop" id="nameModal" onclick="if(event.target===this) closeNameModal()">
+  <div class="modal-box name-box">
+    <h3 style="font-size:1.22rem;font-weight:800;color:var(--primary-mid);">🦉 ज्ञानू AI में आपका स्वागत है!</h3>
+    <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">अपने कक्षा 10 विज्ञान स्टडी ट्रैकर के लिए अपना पहला नाम लिखें:</p>
+    <input type="text" id="studentNameInput" class="modal-input" placeholder="जैसे: आरव, पूजा, राहुल..." maxlength="25" />
+    <div style="display:flex;gap:8px;">
+      <button class="ep-btn" onclick="closeNameModal()" style="padding:10px;">छोड़ें</button>
+      <button class="audio-cta" onclick="saveStudentName()" style="padding:10px;">नाम सेव करें ✨</button>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION INTRO MODAL -->
+<div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>🎙️ पॉडकास्ट स्टूडियो (FM) — परिचय</h2>
+      <button class="close-x" onclick="closeIntroModal()">✕</button>
+    </div>
+
+    <div class="intro-script-box">
+      <p><strong>नमस्ते विद्यार्थियों!</strong> <strong>GYANU AI by Rishi Sir</strong> के <strong>RBSE कक्षा 10 विज्ञान — ऑडियो पॉडकास्ट स्टूडियो</strong> में आपका स्वागत है।</p>
+      <p style="margin-top:8px;">यहाँ आप बिना मोबाइल स्क्रीन पर लगातार आँखें टिकाए, चलते-फिरते या आराम से बैठकर विज्ञान के सभी 13 अध्यायों का पूरा रिवीजन सुन सकते हैं।</p>
+      <p style="margin-top:8px;"><strong>इस पॉडकास्ट स्टूडियो का सबसे अच्छा उपयोग कैसे करें?</strong></p>
+      <ol>
+        <li>ऊपर दिए गए ड्रॉपडाउन या नीचे के कार्ड से अपना अध्याय चुनें और <strong>▶️ Play</strong> दबाएँ।</li>
+        <li>ऑडियो सुनते समय दाईं ओर दिए गए <strong>📌 मुख्य बिंदु</strong> और <strong>🏆 बोर्ड सूत्र</strong> साथ-साथ पढ़ें — इससे चीज़ें दोगुनी तेज़ी से याद होती हैं।</li>
+        <li>तेज़ रिवीजन के लिए <strong>1.25x / 1.5x गति</strong>, <strong>⏪ 10s / 10s ⏩ स्किप</strong> और <strong>15–30 मिनट स्टडी टाइमर</strong> का उपयोग करें।</li>
+        <li>आप जहाँ सुनना छोड़ते हैं, यह स्टूडियो वहीं से <strong>ऑटो-रिज़्यूम</strong> करता है!</li>
+      </ol>
+      <div class="intro-wa-note">
+        💬 <strong>विशेष सूचना:</strong> अगर आपको गणित (Maths), सामाजिक विज्ञान (SST) या किसी अन्य विषय के लिए भी ऐसा ही ऑडियो रिवीजन पोर्टल चाहिए, या आप अपना सुझाव भेजना चाहते हैं, तो ऊपर दिए गए हरे <strong>💬 फीडबैक</strong> बटन से सीधे <strong>ऋषि सर</strong> को WhatsApp पर जुड़ें। <strong>आराम से सुनिए और बोर्ड परीक्षा की शानदार तैयारी कीजिए!</strong>
+      </div>
+    </div>
+
+    <div class="modal-audio-controls">
+      <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 परिचय सुनें (Audio Guide)</button>
+      <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ रोकें</button>
+    </div>
+  </div>
+</div>
+
+<!-- IN-PAGE TOAST NOTIFICATION -->
+<div class="toast-box" id="toastBox" role="status" aria-live="polite"></div>
+
+<!-- Optional custom MP3 voiceover (place intro_audio.mp3 in same folder to override browser TTS) -->
+<audio id="customIntroAudio" src="intro_audio.mp3" preload="none"></audio>
+
+<script>
+  /* ================= 1. DOMAIN LOCK SECURITY ================= */
+  (function enforceDomainLock() {
+    const allowedDomains = [
+      '10thrbsesciencedemo.vercel.app',
+      'www.10thrbsesciencedemo.vercel.app',
+      'localhost',
+      '127.0.0.1'
+    ];
+    const currentHost = window.location.hostname.toLowerCase();
+    if (!allowedDomains.includes(currentHost)) {
+      document.body.innerHTML = `
+        <div class="lock-screen">
+          <div class="lock-card">
+            <h1>🔒 Unauthorized Copy Detected</h1>
+            <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>10thrbsesciencedemo.vercel.app</strong>).</p>
+            <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+          </div>
+        </div>
+      `;
+      throw new Error('Unauthorized Domain');
+    }
+  })();
+
+  /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+      (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+    ) {
+      e.preventDefault();
+    }
+  });
+
+  /* ================= 3. ALL 13 RBSE AUDIO CHAPTERS (ch-1.mp3 to ch-13.mp3) ================= */
+  const podcastsData = [
+  {
+    ch: 1,
+    cat: 'chem',
+    catLabel: '🧪 रसायन विज्ञान',
+    title: 'अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण',
+    epTitle: 'Ch-1: रासायनिक अभिक्रियाएँ और समीकरण का पूरा पाठ',
+    file: 'ch-1.mp3',
+    points: [
+      'संयोजन, वियोजन (ऊष्मीय, वैद्युत, प्रकाशीय), विस्थापन एवं द्विविस्थापन अभिक्रियाओं की संपूर्ण समझ।',
+      'उपचयन (ऑक्सीकरण) व अपचयन (रेडॉक्स अभिक्रिया) तथा दैनिक जीवन में संक्षारण और विकृतगंधिता से बचाव।',
+      'ऊष्माक्षेपी (श्वसन, प्राकृतिक गैस का दहन) एवं ऊष्माशोषी अभिक्रियाओं के बोर्ड परीक्षा उदाहरण।'
+    ],
+    formula: '2Mg + O₂ → 2MgO | CaO + H₂O → Ca(OH)₂ + ऊष्मा | 2FeSO₄ (Δ) → Fe₂O₃ + SO₂ + SO₃'
+  },
+  {
+    ch: 2,
+    cat: 'chem',
+    catLabel: '🧪 रसायन विज्ञान',
+    title: 'अध्याय 2: अम्ल, क्षारक एवं लवण',
+    epTitle: 'Ch-2: अम्ल क्षारक और लवण का रसायन',
+    file: 'ch-2.mp3',
+    points: [
+      'प्राकृतिक व संश्लेषित सूचक, गंधीय सूचक तथा अम्ल व क्षारकों के धातु, कार्बोनेट व ऑक्साइड से रासायनिक गुण।',
+      'pH स्केल (0 से 14) का दैनिक जीवन में महत्व: पाचन तंत्र, दंत क्षय (pH < 5.5), मिट्टी का pH व नेटल डंक।',
+      'क्लोर-क्षार प्रक्रिया, विरंजक चूर्ण, बेकिंग सोडा, धोने का सोडा और प्लास्टर ऑफ पेरिस (POP) के सूत्र व उपयोग।'
+    ],
+    formula: 'विरंजक चूर्ण: CaOCl₂ | बेकिंग सोडा: NaHCO₃ | धोने का सोडा: Na₂CO₃·10H₂O | POP: CaSO₄·½H₂O'
+  },
+  {
+    ch: 3,
+    cat: 'chem',
+    catLabel: '🧪 रसायन विज्ञान',
+    title: 'अध्याय 3: धातु एवं अधातु',
+    epTitle: 'Ch-3: धातु एवं अधातु का संपूर्ण विज्ञान',
+    file: 'ch-3.mp3',
+    points: [
+      'धातुओं के भौतिक गुण (आघातवर्ध्यता, तन्यता) व अपवाद: द्रव धातु (पारा-Hg), चाकू से कटने वाली धातु (Na, K)।',
+      'उभयधर्मी ऑक्साइड (Al₂O₃, ZnO), सक्रियता श्रेणी तथा आयनिक यौगिकों का निर्माण व उच्च गलनांक का कारण।',
+      'धातुकर्म: भर्जन व निस्तापन में अंतर, थर्मिट अभिक्रिया (रेलवे ट्रैक जोड़ना) और कॉपर का विद्युत अपघटनी परिष्करण।'
+    ],
+    formula: 'थर्मिट अभिक्रिया: Fe₂O₃ + 2Al → 2Fe(l) + Al₂O₃ + ऊष्मा | एक्वा रेजिया = 3 HCl : 1 HNO₃'
+  },
+  {
+    ch: 4,
+    cat: 'chem',
+    catLabel: '🧪 रसायन विज्ञान',
+    title: 'अध्याय 4: कार्बन एवं उसके यौगिक',
+    epTitle: 'Ch-4: कार्बन और उसके यौगिकों की गहरी समझ',
+    file: 'ch-4.mp3',
+    points: [
+      'कार्बन की सर्वतोमुखी प्रकृति: शृंखलन (Catenation) व चतुःसंयोजकता; संतृप्त (एल्केन) व असंतृप्त (एल्कीन, एल्काइन) हाइड्रोकार्बन।',
+      'प्रकार्यात्मक समूह (ऐल्कोहॉल, ऐल्डिहाइड, कीटोन, कार्बोक्सिलिक अम्ल), समजातीय श्रेणी और संरचनात्मक समावयवता।',
+      'एथेनॉल व एथेनॉइक अम्ल के गुण, एस्टरीकरण, साबुनीकरण तथा साबुन की मिसेल (Micelle) निर्माण द्वारा सफाई प्रक्रिया।'
+    ],
+    formula: 'एल्केन: CₙH₂ₙ₊₂ | एल्कीन: CₙH₂ₙ | एल्काइन: CₙH₂ₙ₋₂ | एस्टरीकरण: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O'
+  },
+  {
+    ch: 5,
+    cat: 'bio',
+    catLabel: '🧬 जीव विज्ञान',
+    title: 'अध्याय 5: जैव प्रक्रम',
+    epTitle: 'Ch-5: जैव प्रक्रम और शरीर की मशीनरी',
+    file: 'ch-5.mp3',
+    points: [
+      'स्वपोषी व विषमपोषी पोषण, प्रकाश-संश्लेषण के चरण तथा मानव पाचन तंत्र (आमाशय में HCl, क्षुद्रांत्र के दीर्घरोम/Villi)।',
+      'वायवीय एवं अवायवीय श्वसन, ग्लूकोज के विखंडन के 3 पथ और मानव फुफ्फुस में कूपिकाओं (Alveoli) द्वारा गैस विनिमय।',
+      'मानव हृदय में दोहरा परिसंचरण, पादपों में जाइलम व फ्लोएम द्वारा वहन तथा वृक्काणु (Nephron) द्वारा मूत्र निर्माण।'
+    ],
+    formula: 'प्रकाश-संश्लेषण: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O | वायवीय श्वसन ऊर्जा = 38 ATP'
+  },
+  {
+    ch: 6,
+    cat: 'bio',
+    catLabel: '🧬 जीव विज्ञान',
+    title: 'अध्याय 6: नियंत्रण एवं समन्वय',
+    epTitle: 'Ch-6: नियंत्रण एवं समन्वय',
+    file: '',
+    points: [
+      'तंत्रिका कोशिका (न्यूरॉन) की संरचना, अंतर्ग्रथन (सिनेप्स), प्रतिवर्ती क्रिया (मेरुरज्जु) और प्रतिवर्ती चाप।',
+      'मानव मस्तिष्क के मुख्य भाग: अग्रमस्तिष्क (सोचने का केंद्र), मध्यमस्तिष्क और पश्चमस्तिष्क (अनुमस्तिष्क - शरीर संतुलन, मेडुला)।',
+      'पादप समन्वय (प्रकाशानुवर्तन, गुरुत्वानुवर्तन, रसायनानुवर्तन) व पादप हॉर्मोन तथा जंतु अंतःस्रावी ग्रंथियाँ (थायरॉक्सिन, इंसुलिन, एड्रीनलीन)।'
+    ],
+    formula: 'पादप वृद्धि हॉर्मोन: ऑक्सिन, जिब्बरेलिन, साइटोकाइनिन | वृद्धि संदमन: एब्सिसिक अम्ल (ABA)'
+  },
+  {
+    ch: 7,
+    cat: 'bio',
+    catLabel: '🧬 जीव विज्ञान',
+    title: 'अध्याय 7: जीव जनन कैसे करते हैं?',
+    epTitle: 'Ch-7: जीव जनन और प्रजातियों का अस्तित्व',
+    file: '',
+    points: [
+      'प्रजनन में DNA प्रतिकृति और विभिन्नता का महत्व; अलैंगिक जनन की विधियाँ: द्विखंडन, बहुखंडन, मुकुलन, खंडन, पुनरुद्भवन व कायिक प्रवर्धन।',
+      'पुष्पी पादपों में लैंगिक जनन: पुंकेसर व स्त्रीकेसर, स्व-परागण व पर-परागण तथा निषेचन के पश्चात बीज व फल निर्माण।',
+      'मानव नर एवं मादा जनन तंत्र, प्लेसेंटा (अपरा) की भूमिका, ऋतुस्राव और जनन स्वास्थ्य व गर्भनिरोधक युक्तियाँ।'
+    ],
+    formula: 'द्विखंडन: अमीबा, लेश्मानिया | बहुखंडन: प्लैज्मोडियम | मुकुलन: हाइड्रा, यीस्ट | पुनरुद्भवन: प्लेनेरिया'
+  },
+  {
+    ch: 8,
+    cat: 'bio',
+    catLabel: '🧬 जीव विज्ञान',
+    title: 'अध्याय 8: आनुवंशिकता',
+    epTitle: 'Ch-8: आनुवंशिकता और लिंग निर्धारण का विज्ञान',
+    file: '',
+    points: [
+      'जनन के दौरान विभिन्नताओं का संचयन और ग्रेगर जॉन मेंडल द्वारा मटर के पौधे (Pisum sativum) पर किए गए संकरण प्रयोग।',
+      'मेंडल के वंशागति के नियम: प्रभाविता का नियम, पृथक्करण का नियम (एकसंकर क्रॉस) और स्वतंत्र अपव्यूहन का नियम (द्विसंकर क्रॉस)।',
+      'मानव में लिंग निर्धारण (XX मादा एवं XY नर गुणसूत्र) में पिता के गुणसूत्र की निर्णायक भूमिका।'
+    ],
+    formula: 'एकसंकर F₂ लक्षण अनुपात = 3:1 (जीनप्रारूप 1:2:1) | द्विसंकर F₂ अनुपात = 9:3:3:1 | लिंग गुणसूत्र: XX / XY'
+  },
+  {
+    ch: 9,
+    cat: 'phy',
+    catLabel: '⚡ भौतिक विज्ञान',
+    title: 'अध्याय 9: प्रकाश – परावर्तन तथा अपवर्तन',
+    epTitle: 'Ch-9: प्रकाश परावर्तन और अपवर्तन का पूरा विज्ञान',
+    file: '',
+    points: [
+      'प्रकाश के परावर्तन के नियम, अवतल एवं उत्तल दर्पण द्वारा प्रतिबिंब निर्माण और वाहनों में उत्तल दर्पण (पश्च-दृश्य) के उपयोग।',
+      'प्रकाश का अपवर्तन, कांच के आयताकार स्लैब से अपवर्तन, स्नेल का नियम और निरपेक्ष अपवर्तनांक (हीरे का अपवर्तनांक = 2.42)।',
+      'उत्तल एवं अवतल लेंस द्वारा प्रतिबिंब निर्माण, चिह्न परिपाटी, दर्पण व लेंस सूत्र और लेंस की क्षमता (डाइऑप्टर - D)।'
+    ],
+    formula: 'दर्पण सूत्र: 1/v + 1/u = 1/f | लेंस सूत्र: 1/v - 1/u = 1/f | क्षमता P = 1/f (मीटर में) | स्नेल नियम: n = sin i / sin r'
+  },
+  {
+    ch: 10,
+    cat: 'phy',
+    catLabel: '⚡ भौतिक विज्ञान',
+    title: 'अध्याय 10: मानव नेत्र तथा रंग-बिरंगा संसार',
+    epTitle: 'Ch-10: मानव नेत्र और रंगीन दुनिया का विज्ञान',
+    file: '',
+    points: [
+      'मानव नेत्र की संरचना, समंजन क्षमता, स्पष्ट दृष्टि की न्यूनतम दूरी (25 cm) और दूर बिंदु (अनंत)।',
+      'दृष्टि दोष एवं संशोधन: निकट-दृष्टि दोष (अवतल लेंस), दीर्घ-दृष्टि दोष (उत्तल लेंस) और जरा-दूरदृष्टिता (द्विफोकसी लेंस)।',
+      'प्रिज्म से श्वेत प्रकाश का वर्ण-विक्षेपण (VIBGYOR), इंद्रधनुष निर्माण, तारों का टिमटिमाना (वायुमंडलीय अपवर्तन) व टिंडल प्रभाव।'
+    ],
+    formula: 'स्पष्ट दृष्टि की अल्पतम दूरी = 25 cm | निकट-दृष्टि संशोधन = अवतल लेंस (-P) | दीर्घ-दृष्टि संशोधन = उत्तल लेंस (+P)'
+  },
+  {
+    ch: 11,
+    cat: 'phy',
+    catLabel: '⚡ भौतिक विज्ञान',
+    title: 'अध्याय 11: विद्युत',
+    epTitle: 'Ch-11: विद्युत धारा और ओम का नियम',
+    file: '',
+    points: [
+      'विद्युत धारा (I = Q/t), विभवांतर (V = W/Q), ओम का नियम (V ∝ I) और चालक के प्रतिरोध को प्रभावित करने वाले कारक।',
+      'प्रतिरोधकों का श्रेणीक्रम एवं पार्श्वक्रम (समानांतर क्रम) संयोजन तथा घरेलू परिपथों में पार्श्वक्रम संयोजन के लाभ।',
+      'विद्युत धारा का तापीय प्रभाव, जूल का तापन नियम, विद्युत फ्यूज, विद्युत शक्ति (Watt) और ऊर्जा का व्यापारिक मात्रक (kWh / यूनिट)।'
+    ],
+    formula: 'V = IR | R = ρ(l/A) | श्रेणी: R = R₁+R₂+R₃ | पार्श्व: 1/R = 1/R₁+1/R₂ | जूल नियम: H = I²Rt | शक्ति P = VI = I²R'
+  },
+  {
+    ch: 12,
+    cat: 'phy',
+    catLabel: '⚡ भौतिक विज्ञान',
+    title: 'अध्याय 12: विद्युत धारा के चुंबकीय प्रभाव',
+    epTitle: 'Ch-12: बिजली के तारों में छिपा चुंबक',
+    file: '',
+    points: [
+      'ऑर्स्टेड का प्रयोग, चुंबकीय क्षेत्र रेखाओं के गुण (दो रेखाएँ कभी प्रतिच्छेद नहीं करतीं) और दक्षिण-हस्त अंगुष्ठ नियम।',
+      'सीधे चालक, वृत्ताकार पाश और परिनालिका (Solenoid) में प्रवाहित विद्युत धारा के कारण चुंबकीय क्षेत्र एवं विद्युत चुंबक।',
+      'फ्लेमिंग का वामहस्त नियम, घरेलू विद्युत परिपथ (विद्युन्मय, उदासीन व हरा भूसंपर्क तार), लघुपथन (Short circuit) व अतिभारण।'
+    ],
+    formula: 'दक्षिण-हस्त अंगुष्ठ नियम: अंगूठा = धारा (I), अंगुलियाँ = चुंबकीय क्षेत्र (B) | फ्लेमिंग वामहस्त: F - B - I (अंगूठा-तर्जनी-मध्यमा)'
+  },
+  {
+    ch: 13,
+    cat: 'bio',
+    catLabel: '🧬 जीव विज्ञान (पर्यावरण)',
+    title: 'अध्याय 13: हमारा पर्यावरण',
+    epTitle: 'Ch-13: पर्यावरण ऊर्जा प्रवाह और ओज़ोन परत',
+    file: '',
+    points: [
+      'पारितंत्र के जैविक (उत्पादक, उपभोक्ता, अपघटक) व अजैविक घटक, आहार श्रृंखला, आहार जाल और पोषी स्तर।',
+      'ऊर्जा प्रवाह का 10% नियम (एकदिशीय ऊर्जा प्रवाह) तथा आहार श्रृंखला में जैव आवर्धन (Biological Magnification - DDT)।',
+      'ओज़ोन परत (O₃) का महत्व एवं CFCs से अपक्षय तथा जैव-निम्नीकरणीय व अजैव-निम्नीकरणीय कचरा प्रबंधन (3R सिद्धांत)।'
+    ],
+    formula: '10% ऊर्जा नियम: प्रत्येक पोषी स्तर पर केवल 10% ऊर्जा स्थानांतरित | ओज़ोन निर्माण: O₂ (UV) → O + O ; O + O₂ → O₃'
+  }
+];
+
+  const INTRO_SCRIPT_TEXT = "नमस्ते विद्यार्थियों! ज्ञानू एआई बाय ऋषि सर के आरबीएसई कक्षा 10 विज्ञान ऑडियो पॉडकास्ट स्टूडियो में आपका स्वागत है। यहाँ आप बिना मोबाइल स्क्रीन पर लगातार आँखें टिकाए, चलते-फिरते या आराम से बैठकर विज्ञान के सभी 13 अध्यायों का पूरा रिवीजन सुन सकते हैं। अपना अध्याय चुनें और प्ले बटन दबाएँ। ऑडियो सुनते समय साथ में दिए गए मुख्य बिंदु और बोर्ड सूत्र पढ़ें, इससे चीज़ें दोगुनी तेज़ी से याद होती हैं। तेज़ रिवीजन के लिए स्पीड कंट्रोल, दस सेकंड स्किप और पंद्रह या तीस मिनट के स्टडी टाइमर का उपयोग करें। अगर आपको गणित, सामाजिक विज्ञान या किसी अन्य विषय के लिए भी ऐसा ही पोर्टल चाहिए, तो ऊपर दिए गए फीडबैक बटन से सीधे ऋषि सर को व्हाट्सऐप पर जुड़ें। आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!";
+
+  /* Shared & Local Storage Keys (Synced with Video Hub for Dark Mode & Name) */
+  const DEMO_MAX_CHAPTER = 5;
+  const KEY_DONE = 'gyanu_sci10_demo_podcast_done';
+  const KEY_LAST_CH = 'gyanu_sci10_demo_podcast_last_ch_v1';
+  const KEY_POS_MAP = 'gyanu_sci10_demo_podcast_pos_v1';
+  const KEY_SPEED = 'gyanu_sci10_podcast_speed_v1';
+  const KEY_AUTONEXT = 'gyanu_sci10_podcast_autonext_v1';
+  const KEY_DARK = 'gyanu_rbse10_dark_v1';
+  const KEY_NAME = 'gyanu_rbse10_student_name_v1';
+  const KEY_DEMO_USER = 'gyanu_rbse10_demo_user_2026_v1';
+
+  function getDemoUser() {
+    try {
+      const raw = localStorage.getItem(KEY_DEMO_USER);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) { return null; }
+  }
+
+  function openUnlockModal(chNum, chTitle) {
+    mainAudio.pause();
+    stopIntroAudio();
+    const user = getDemoUser();
+    const nm = (user && user.name) ? user.name : (safeGetStorage(KEY_NAME) || 'विद्यार्थी');
+    const sch = (user && user.school) ? user.school : '______';
+    const cty = (user && user.city) ? user.city : '______';
+
+    document.getElementById('unlockModalTitle').textContent = `🔒 ${chTitle}`;
+    const waText = `नमस्ते ऋषि सर! मैंने Gyanu AI के RBSE कक्षा 10 विज्ञान फ्री डेमो ऑडियो पॉडकास्ट स्टूडियो में अध्याय 1–5 सुने। मुझे ${chTitle} सहित सभी 13 अध्यायों के फुल एक्सेस के लिए अपना पर्सनल एक्सेस कोड चाहिए।\n\nनाम: ${nm}\nस्कूल: ${sch}\nशहर/गाँव: ${cty}`;
+    document.getElementById('unlockWaLink').href = `https://wa.me/919251477188?text=${encodeURIComponent(waText)}`;
+    document.getElementById('unlockModal').classList.add('open');
+  }
+
+  function closeUnlockModal() {
+    document.getElementById('unlockModal').classList.remove('open');
+  }
+
+  let currentCh = 1;
+  let currentFilter = 'all';
+  let currentSpeed = 1;
+  let autoNextEnabled = true;
+  let completedChapters = [];
+  let savedPositions = {};
+  let timerInterval = null;
+  let isSeeking = false;
+  let lastSavedSec = -1;
+  let pendingResumeTime = 0;
+  let toastTimer = null;
+
+  function safeSetStorage(key, val) {
+    try { localStorage.setItem(key, val); } catch (e) {}
+  }
+
+  function safeGetStorage(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  function safeRemoveStorage(key) {
+    try { localStorage.removeItem(key); } catch (e) {}
+  }
+
+  try {
+    const parsedDone = JSON.parse(safeGetStorage(KEY_DONE) || '[]');
+    if (Array.isArray(parsedDone)) completedChapters = parsedDone;
+  } catch (e) { completedChapters = []; }
+
+  try {
+    const parsedPos = JSON.parse(safeGetStorage(KEY_POS_MAP) || '{}');
+    if (parsedPos && typeof parsedPos === 'object') savedPositions = parsedPos;
+  } catch (e) { savedPositions = {}; }
+
+  const mainAudio = document.getElementById('mainAudio');
+  const seekBar = document.getElementById('seekBar');
+  const soundwaveBox = document.getElementById('soundwaveBox');
+  const livePulseDot = document.getElementById('livePulseDot');
+  const liveBadgeText = document.getElementById('liveBadgeText');
+  const playPauseBtn = document.getElementById('playPauseBtn');
+  const curTimeLabel = document.getElementById('curTimeLabel');
+  const durTimeLabel = document.getElementById('durTimeLabel');
+  const playerStatusMsg = document.getElementById('playerStatusMsg');
+  const resumeBadge = document.getElementById('resumeBadge');
+
+  /* ================= 4. INIT & SETUP ================= */
+  function initApp() {
+    const demoUser = getDemoUser();
+    const host = window.location.hostname.toLowerCase();
+    if (!demoUser && (host === '10thrbsesciencedemo.vercel.app' || host === 'www.10thrbsesciencedemo.vercel.app')) {
+      window.location.replace('index.html');
+      return;
+    }
+
+    if (safeGetStorage(KEY_DARK) === 'true') {
+      document.body.classList.add('dark-mode');
+      document.getElementById('themeBtn').innerHTML = '☀️ लाइट';
+    }
+    if (demoUser && demoUser.name) {
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${demoUser.name} (${demoUser.city})! आज कौन-सा अध्याय सुनें?`;
+    } else {
+      const savedName = safeGetStorage(KEY_NAME);
+      if (savedName) {
+        document.getElementById('studentGreeting').textContent = `स्वागत है, ${savedName}! आज कौन-सा अध्याय सुनें?`;
+      }
+    }
+
+    const storedSpeed = parseFloat(safeGetStorage(KEY_SPEED) || '1');
+    if ([0.75, 1, 1.25, 1.5, 2].includes(storedSpeed)) {
+      currentSpeed = storedSpeed;
+    }
+    applySpeedUI();
+
+    const storedAuto = safeGetStorage(KEY_AUTONEXT);
+    if (storedAuto === 'false') autoNextEnabled = false;
+    updateAutoNextUI();
+
+    const lastCh = parseInt(safeGetStorage(KEY_LAST_CH) || '1', 10);
+    const startCh = (lastCh >= 1 && lastCh <= DEMO_MAX_CHAPTER) ? lastCh : 1;
+
+    populateDropdown();
+    bindAudioEvents();
+    selectEpisode(startCh, false, false);
+    updateStats();
+    renderPlaylist();
+  }
+
+  function populateDropdown() {
+    const sel = document.getElementById('chapterDropdown');
+    sel.innerHTML = podcastsData.map(ep => {
+      const isFree = ep.ch <= DEMO_MAX_CHAPTER;
+      const icon = isFree ? (completedChapters.includes(ep.ch) ? '✅' : '🟢') : '🔒';
+      const tag = isFree ? 'फ्री डेमो' : 'Full Access Only';
+      return `<option value="${ep.ch}">${icon} ${ep.title} (${tag})</option>`;
+    }).join('');
+    sel.value = currentCh;
+  }
+
+  function onDropdownChange() {
+    const chNum = parseInt(document.getElementById('chapterDropdown').value, 10);
+    if (chNum > DEMO_MAX_CHAPTER) {
+      const ep = podcastsData.find(x => x.ch === chNum);
+      document.getElementById('chapterDropdown').value = currentCh;
+      openUnlockModal(chNum, ep ? ep.title : `अध्याय ${chNum}`);
+      return;
+    }
+    selectEpisode(chNum, true, false);
+  }
+
+  /* ================= 5. AUDIO ENGINE & REAL-SYNC CONTROLS ================= */
+  function formatTime(sec) {
+    if (!isFinite(sec) || sec < 0) return '00:00';
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  }
+
+  function setPlayingUI(isPlaying) {
+    if (isPlaying) {
+      soundwaveBox.classList.remove('paused');
+      livePulseDot.classList.add('active');
+      liveBadgeText.textContent = 'NOW PLAYING STUDIO';
+      playPauseBtn.textContent = '⏸️';
+    } else {
+      soundwaveBox.classList.add('paused');
+      livePulseDot.classList.remove('active');
+      liveBadgeText.textContent = 'PODCAST PAUSED';
+      playPauseBtn.textContent = '▶️';
+    }
+  }
+
+  function bindAudioEvents() {
+    mainAudio.addEventListener('loadedmetadata', () => {
+      const dur = mainAudio.duration || 0;
+      durTimeLabel.textContent = formatTime(dur);
+      seekBar.max = dur > 0 ? dur : 100;
+      mainAudio.playbackRate = currentSpeed;
+
+      if (pendingResumeTime > 5 && dur > 15 && pendingResumeTime < dur - 5) {
+        mainAudio.currentTime = pendingResumeTime;
+        seekBar.value = pendingResumeTime;
+        curTimeLabel.textContent = formatTime(pendingResumeTime);
+        resumeBadge.style.display = 'inline-block';
+      } else {
+        resumeBadge.style.display = 'none';
+      }
+      pendingResumeTime = 0;
+    });
+
+    mainAudio.addEventListener('playing', () => {
+      stopIntroAudio();
+      setPlayingUI(true);
+      playerStatusMsg.textContent = `🔊 चल रहा है (${currentSpeed}x गति) — आराम से सुनें`;
+    });
+
+    mainAudio.addEventListener('pause', () => {
+      setPlayingUI(false);
+      if (!mainAudio.ended && mainAudio.currentTime > 0) {
+        playerStatusMsg.textContent = '⏸️ पॉडकास्ट रुका हुआ है — जारी रखने के लिए ▶️ दबाएँ';
+      }
+    });
+
+    mainAudio.addEventListener('waiting', () => {
+      soundwaveBox.classList.add('paused');
+      playerStatusMsg.textContent = '⏳ ऑडियो लोड हो रहा है... कृपया प्रतीक्षा करें';
+    });
+
+    mainAudio.addEventListener('timeupdate', () => {
+      if (isSeeking) return;
+      const cur = mainAudio.currentTime || 0;
+      const dur = mainAudio.duration || 0;
+      if (dur > 0) {
+        seekBar.max = dur;
+        seekBar.value = cur;
+      }
+      curTimeLabel.textContent = formatTime(cur);
+
+      const secInt = Math.floor(cur);
+      if (secInt > 0 && Math.abs(secInt - lastSavedSec) >= 3) {
+        lastSavedSec = secInt;
+        savedPositions[`ch_${currentCh}`] = secInt;
+        safeSetStorage(KEY_POS_MAP, JSON.stringify(savedPositions));
+      }
+    });
+
+    mainAudio.addEventListener('ended', () => {
+      setPlayingUI(false);
+      liveBadgeText.textContent = 'EPISODE COMPLETED';
+      playerStatusMsg.textContent = '🎉 यह अध्याय पूरा हो गया!';
+      savedPositions[`ch_${currentCh}`] = 0;
+      safeSetStorage(KEY_POS_MAP, JSON.stringify(savedPositions));
+      resumeBadge.style.display = 'none';
+
+      if (!completedChapters.includes(currentCh)) {
+        completedChapters.push(currentCh);
+        safeSetStorage(KEY_DONE, JSON.stringify(completedChapters));
+        updateStats();
+        updateNowPlayingDoneBtn();
+        populateDropdown();
+        renderPlaylist();
+        launchConfetti();
+        playGentleChime();
+        showToast(`🎉 शाबाश! अध्याय ${currentCh} पूरा हुआ और टिक हो गया!`);
+      } else {
+        showToast(`✅ अध्याय ${currentCh} का रिवीजन पूरा हुआ!`);
+      }
+
+      if (autoNextEnabled && currentCh < DEMO_MAX_CHAPTER) {
+        setTimeout(() => {
+          selectEpisode(currentCh + 1, true, false);
+        }, 1200);
+      }
+    });
+
+    mainAudio.addEventListener('error', () => {
+      setPlayingUI(false);
+      liveBadgeText.textContent = 'AUDIO FILE MISSING';
+      playerStatusMsg.textContent = `⚠️ फ़ाइल (ch-${currentCh}.mp3) अभी लोड नहीं हो सकी। इंटरनेट या फ़ाइल जाँचें।`;
+    });
+
+    seekBar.addEventListener('input', () => {
+      isSeeking = true;
+      curTimeLabel.textContent = formatTime(parseFloat(seekBar.value));
+    });
+
+    seekBar.addEventListener('change', () => {
+      const val = parseFloat(seekBar.value);
+      if (isFinite(val)) {
+        mainAudio.currentTime = val;
+        savedPositions[`ch_${currentCh}`] = Math.floor(val);
+        safeSetStorage(KEY_POS_MAP, JSON.stringify(savedPositions));
+      }
+      isSeeking = false;
+    });
+  }
+
+  function selectEpisode(chNum, autoPlay = false, scrollToTop = true) {
+    stopIntroAudio();
+    const ep = podcastsData.find(x => x.ch === chNum);
+    if (!ep) return;
+    if (chNum > DEMO_MAX_CHAPTER) {
+      openUnlockModal(chNum, ep.title);
+      return;
+    }
+
+    currentCh = chNum;
+    safeSetStorage(KEY_LAST_CH, String(chNum));
+    lastSavedSec = -1;
+
+    document.getElementById('chapterDropdown').value = chNum;
+    document.getElementById('npCatBadge').textContent = ep.catLabel;
+    document.getElementById('npChNum').textContent = `अध्याय ${ep.ch} • EPISODE ${String(ep.ch).padStart(2, '0')}`;
+    document.getElementById('npTitle').textContent = ep.title;
+    document.getElementById('npSubtitle').textContent = `🎙️ ${ep.epTitle}`;
+
+    document.getElementById('prevChBtn').disabled = (chNum <= 1);
+    document.getElementById('nextChBtn').disabled = false;
+
+    // Prepare audio & Auto-Resume
+    mainAudio.pause();
+    setPlayingUI(false);
+    liveBadgeText.textContent = 'PODCAST STUDIO READY';
+    seekBar.value = 0;
+    curTimeLabel.textContent = '00:00';
+    durTimeLabel.textContent = '00:00';
+    resumeBadge.style.display = 'none';
+
+    pendingResumeTime = savedPositions[`ch_${chNum}`] || 0;
+    mainAudio.src = ep.file;
+    mainAudio.playbackRate = currentSpeed;
+    mainAudio.load();
+
+    playerStatusMsg.textContent = autoPlay
+      ? '⏳ ऑडियो शुरू हो रहा है...'
+      : (pendingResumeTime > 5 ? `🔖 पिछली बार ${formatTime(pendingResumeTime)} तक सुना था — ▶️ दबाएँ` : '▶️ सुनने के लिए नीचे Play बटन दबाएँ');
+
+    // Branded WhatsApp Share Link (Always shares official portal)
+    const shareTxt = `🎧 *GYANU AI By Rishi Sir* — RBSE कक्षा 10 विज्ञान ऑडियो पॉडकास्ट स्टूडियो\n*${ep.title}*\n\nस्क्रीन-फ़्री ऑडियो रिवीजन सुनें:\nhttps://10thrbsesciencedemo.vercel.app\n\nसंपूर्ण स्टडी पोर्टल:\nhttps://10thrbsesciencedemo.vercel.app`;
+    document.getElementById('npWaShare').href = `https://wa.me/?text=${encodeURIComponent(shareTxt)}`;
+
+    // Dual-Coding Key Highlights & Board Formulas
+    document.getElementById('npPointsList').innerHTML = ep.points.map(p => `<li>${p}</li>`).join('');
+    document.getElementById('npFormulaBox').textContent = ep.formula;
+
+    updateMediaSession(ep);
+    updateNowPlayingDoneBtn();
+    renderPlaylist();
+
+    if (autoPlay) {
+      const p = mainAudio.play();
+      if (p !== undefined) {
+        p.catch(() => {
+          setPlayingUI(false);
+          playerStatusMsg.textContent = '▶️ ऑडियो चलाने के लिए Play बटन पर टैप करें';
+        });
+      }
+    }
+
+    if (scrollToTop) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }
+
+  function updateMediaSession(ep) {
+    if ('mediaSession' in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: ep.title,
+          artist: 'GYANU AI by Rishi Sir',
+          album: 'RBSE कक्षा 10 विज्ञान पॉडकास्ट',
+          artwork: [{ src: 'channels4_profile (1).jpg', sizes: '256x256', type: 'image/jpeg' }]
+        });
+        navigator.mediaSession.setActionHandler('play', () => mainAudio.play().catch(() => {}));
+        navigator.mediaSession.setActionHandler('pause', () => mainAudio.pause());
+        navigator.mediaSession.setActionHandler('seekbackward', () => skipAudio(-10));
+        navigator.mediaSession.setActionHandler('seekforward', () => skipAudio(10));
+        navigator.mediaSession.setActionHandler('previoustrack', () => prevEpisode());
+        navigator.mediaSession.setActionHandler('nexttrack', () => nextEpisode());
+      } catch (e) {}
+    }
+  }
+
+  function togglePlayPause() {
+    stopIntroAudio();
+    if (mainAudio.paused) {
+      const p = mainAudio.play();
+      if (p !== undefined) {
+        p.catch(() => {
+          playerStatusMsg.textContent = `⚠️ ऑडियो (ch-${currentCh}.mp3) चलाने में समस्या आ रही है।`;
+        });
+      }
+    } else {
+      mainAudio.pause();
+    }
+  }
+
+  function skipAudio(delta) {
+    if (!isFinite(mainAudio.duration)) return;
+    const next = Math.max(0, Math.min(mainAudio.duration, mainAudio.currentTime + delta));
+    mainAudio.currentTime = next;
+    curTimeLabel.textContent = formatTime(next);
+    seekBar.value = next;
+  }
+
+  function prevEpisode() {
+    if (currentCh > 1) selectEpisode(currentCh - 1, true, false);
+  }
+
+  function nextEpisode() {
+    if (currentCh >= DEMO_MAX_CHAPTER) {
+      const nextEp = podcastsData.find(x => x.ch === currentCh + 1);
+      openUnlockModal(currentCh + 1, nextEp ? nextEp.title : `अध्याय ${currentCh + 1}`);
+      return;
+    }
+    selectEpisode(currentCh + 1, true, false);
+  }
+
+  function setPlaybackSpeed(spd) {
+    currentSpeed = spd;
+    mainAudio.playbackRate = spd;
+    safeSetStorage(KEY_SPEED, String(spd));
+    applySpeedUI();
+    showToast(`⚡ ऑडियो गति ${spd}x सेट की गई`);
+  }
+
+  function applySpeedUI() {
+    document.querySelectorAll('.speed-pill').forEach(btn => {
+      btn.classList.toggle('active', parseFloat(btn.dataset.speed) === currentSpeed);
+    });
+  }
+
+  function toggleAutoNext() {
+    autoNextEnabled = !autoNextEnabled;
+    safeSetStorage(KEY_AUTONEXT, String(autoNextEnabled));
+    updateAutoNextUI();
+    showToast(autoNextEnabled ? '🔁 ऑटो-नेक्स्ट चालू: अगला पाठ अपने-आप चलेगा' : '⏹️ ऑटो-नेक्स्ट बंद किया गया');
+  }
+
+  function updateAutoNextUI() {
+    const btn = document.getElementById('autoNextBtn');
+    btn.classList.toggle('on', autoNextEnabled);
+    btn.textContent = autoNextEnabled ? '🔁 ऑटो-नेक्स्ट: ON' : '🔁 ऑटो-नेक्स्ट: OFF';
+  }
+
+  /* ================= 6. PROGRESS, FILTERS & PLAYLIST ================= */
+  function updateNowPlayingDoneBtn() {
+    const btn = document.getElementById('npDoneBtn');
+    const isDone = completedChapters.includes(currentCh);
+    if (isDone) {
+      btn.innerHTML = '🎉 सुन लिया (Completed)';
+      btn.style.background = '#16a34a';
+    } else {
+      btn.innerHTML = '✅ सुन लिया टिक करें';
+      btn.style.background = '#f97316';
+    }
+  }
+
+  function toggleChapterDone(chNum, event) {
+    if (event) event.stopPropagation();
+    const idx = completedChapters.indexOf(chNum);
+    if (idx > -1) {
+      completedChapters.splice(idx, 1);
+    } else {
+      completedChapters.push(chNum);
+      launchConfetti();
+      playGentleChime();
+      showToast(`🎉 बढ़िया! अध्याय ${chNum} पूरा चिह्नित किया गया!`);
+    }
+    safeSetStorage(KEY_DONE, JSON.stringify(completedChapters));
+    updateStats();
+    updateNowPlayingDoneBtn();
+    populateDropdown();
+    renderPlaylist();
+  }
+
+  function markCurrentDone() {
+    toggleChapterDone(currentCh);
+  }
+
+  function updateStats() {
+    const total = DEMO_MAX_CHAPTER;
+    const done = completedChapters.filter(c => c <= DEMO_MAX_CHAPTER).length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+
+    document.getElementById('statDone').textContent = `${done} / ${total}`;
+    document.getElementById('statPct').textContent = `${pct}%`;
+    document.getElementById('progressBar').style.width = pct + '%';
+  }
+
+  function filterEpisodes(cat, btnEl) {
+    currentFilter = cat;
+    document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+    renderPlaylist();
+  }
+
+  function renderPlaylist() {
+    const grid = document.getElementById('episodesGrid');
+    const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+
+    const filtered = podcastsData.filter(ep => {
+      const matchCat = currentFilter === 'all' || ep.cat === currentFilter;
+      const matchSearch =
+        !q ||
+        ep.title.toLowerCase().includes(q) ||
+        ep.epTitle.toLowerCase().includes(q) ||
+        ep.points.join(' ').toLowerCase().includes(q) ||
+        String(ep.ch).includes(q);
+      return matchCat && matchSearch;
+    });
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div class="ep-card" style="grid-column:1/-1;text-align:center;"><div class="ep-title">कोई अध्याय नहीं मिला। कृपया फ़िल्टर बदलें या दूसरा शब्द खोजें।</div></div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map(ep => {
+      const isFree = ep.ch <= DEMO_MAX_CHAPTER;
+      const catClass = ep.cat === 'chem' ? 'cat-chem' : (ep.cat === 'bio' ? 'cat-bio' : 'cat-phy');
+
+      if (!isFree) {
+        const safeTitle = ep.title.replace(/'/g, "\'");
+        return `
+          <article class="ep-card locked-ch" onclick="openUnlockModal(${ep.ch}, '${safeTitle}')">
+            <div>
+              <div class="ep-top">
+                <span class="ep-badge ${catClass}">${ep.catLabel}</span>
+                <span class="ep-tag locked-tag">🔒 Full Access Only</span>
+              </div>
+              <div class="ep-title">🔒 ${ep.title}</div>
+              <div class="ep-subtitle">🎙️ ${ep.epTitle}</div>
+              <div class="ep-mini-points">💡 ${ep.points[0]}</div>
+            </div>
+            <div class="ep-actions">
+              <button type="button" class="ep-btn btn-unlock" onclick="event.stopPropagation(); openUnlockModal(${ep.ch}, '${safeTitle}')">
+                🔓 ऋषि सर से जुड़ें — फुल एक्सेस अनलॉक करें
+              </button>
+            </div>
+          </article>
+        `;
+      }
+
+      const isSelected = ep.ch === currentCh;
+      const isDone = completedChapters.includes(ep.ch);
+      const savedSec = savedPositions[`ch_${ep.ch}`] || 0;
+      const waText = encodeURIComponent(`🎧 *GYANU AI By Rishi Sir* — RBSE कक्षा 10 विज्ञान पॉडकास्ट\n*${ep.title}*\nयहाँ से सुनें: https://10thrbsesciencedemo.vercel.app`);
+
+      return `
+        <article class="ep-card ${isSelected ? 'playing' : ''} ${isDone ? 'completed' : ''}">
+          <div>
+            <div class="ep-top">
+              <span class="ep-badge ${catClass}">${ep.catLabel}</span>
+              <span class="ep-tag">${savedSec > 5 && !isDone ? `🔖 ${formatTime(savedSec)}` : `🟢 फ्री डेमो • EP-${String(ep.ch).padStart(2, '0')}`}</span>
+            </div>
+            <div class="ep-title">${ep.title}</div>
+            <div class="ep-subtitle">🎙️ ${ep.epTitle}</div>
+            <div class="ep-mini-points">💡 ${ep.points[0]}</div>
+          </div>
+          <div class="ep-actions">
+            <button class="ep-btn play-now ${isSelected ? 'active-ep' : ''}" onclick="selectEpisode(${ep.ch}, true, true)">
+              ${isSelected ? '🔊 चयनित अध्याय' : '▶️ अभी सुनें'}
+            </button>
+            <button class="ep-btn done-btn ${isDone ? 'is-done' : ''}" onclick="toggleChapterDone(${ep.ch}, event)">
+              ${isDone ? '✅ सुन लिया' : '☑️ टिक करें'}
+            </button>
+            <a href="https://wa.me/?text=${waText}" target="_blank" rel="noopener noreferrer" class="ep-btn" title="दोस्त को शेयर करें">
+              📲 शेयर
+            </a>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  /* ================= 7. MODALS, AUDIO MUTING & THEME ================= */
+  function openNameModal() {
+    mainAudio.pause();
+    stopIntroAudio();
+    document.getElementById('studentNameInput').value = safeGetStorage(KEY_NAME) || '';
+    document.getElementById('nameModal').classList.add('open');
+  }
+
+  function closeNameModal() {
+    document.getElementById('nameModal').classList.remove('open');
+  }
+
+  function saveStudentName() {
+    const val = (document.getElementById('studentNameInput').value || '').trim();
+    if (val) {
+      safeSetStorage(KEY_NAME, val);
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${val}! आज कौन-सा अध्याय सुनें?`;
+    }
+    closeNameModal();
+  }
+
+  function openIntroModal() {
+    mainAudio.pause();
+    document.getElementById('introModal').classList.add('open');
+  }
+
+  function closeIntroModal() {
+    stopIntroAudio();
+    document.getElementById('introModal').classList.remove('open');
+  }
+
+  function playIntroAudio() {
+    mainAudio.pause();
+    stopIntroAudio();
+    const mp3 = document.getElementById('customIntroAudio');
+    const playPromise = mp3.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => speakHindiFallback());
+    } else {
+      speakHindiFallback();
+    }
+  }
+
+  function speakHindiFallback() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+    u.lang = 'hi-IN';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  function stopIntroAudio() {
+    const mp3 = document.getElementById('customIntroAudio');
+    if (mp3) { mp3.pause(); mp3.currentTime = 0; }
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.contains('dark-mode');
+    safeSetStorage(KEY_DARK, isDark ? 'true' : 'false');
+    document.getElementById('themeBtn').innerHTML = isDark ? '☀️ लाइट' : '🌙 नाइट';
+  }
+
+  function resetProgress() {
+    if (confirm('क्या आप वाकई सभी 13 अध्यायों की पॉडकास्ट प्रोग्रेस और रिज़्यूम डेटा रीसेट करना चाहते हैं?')) {
+      completedChapters = [];
+      savedPositions = {};
+      safeRemoveStorage(KEY_DONE);
+      safeRemoveStorage(KEY_POS_MAP);
+      updateStats();
+      updateNowPlayingDoneBtn();
+      populateDropdown();
+      renderPlaylist();
+      resumeBadge.style.display = 'none';
+      showToast('🔄 पॉडकास्ट प्रोग्रेस रीसेट कर दी गई है');
+    }
+  }
+
+  /* ================= 8. STUDY TIMER, TOAST & GENTLE CHIME ================= */
+  function startStudyTimer(mins, btnEl) {
+    stopStudyTimer();
+    document.querySelectorAll('.timer-btn').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+    let totalSec = mins * 60;
+    const disp = document.getElementById('timerDisplay');
+    disp.style.display = 'inline-block';
+    disp.textContent = `⏱️ ${String(mins).padStart(2, '0')}:00 ✖`;
+    showToast(`⏱️ ${mins} मिनट का स्टडी टाइमर शुरू हो गया!`);
+
+    timerInterval = setInterval(() => {
+      totalSec--;
+      const m = String(Math.floor(totalSec / 60)).padStart(2, '0');
+      const s = String(totalSec % 60).padStart(2, '0');
+      disp.textContent = `⏱️ ${m}:${s} ✖`;
+      if (totalSec <= 0) {
+        stopStudyTimer();
+        mainAudio.pause();
+        playGentleChime();
+        launchConfetti();
+        showToast(`🎉 शाबाश! आपका ${mins} मिनट का पॉडकास्ट रिवीजन सेशन पूरा हुआ!`, 5500);
+      }
+    }, 1000);
+  }
+
+  function stopStudyTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    timerInterval = null;
+    document.querySelectorAll('.timer-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('timerDisplay').style.display = 'none';
+  }
+
+  function showToast(msg, duration = 3000) {
+    const el = document.getElementById('toastBox');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      el.classList.remove('show');
+    }, duration);
+  }
+
+  function playGentleChime() {
+    try {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      const ctx = new AudioCtx();
+      const notes = [523.25, 659.25, 783.99];
+      notes.forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.08, ctx.currentTime + idx * 0.14);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.14 + 0.35);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(ctx.currentTime + idx * 0.14);
+        osc.stop(ctx.currentTime + idx * 0.14 + 0.36);
+      });
+    } catch (e) {}
+  }
+
+  function launchConfetti() {
+    const colors = ['#f97316', '#2563eb', '#16a34a', '#eab308', '#ec4899'];
+    for (let i = 0; i < 28; i++) {
+      const el = document.createElement('div');
+      el.className = 'confetti-piece';
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+      el.style.animationDuration = (1.5 + Math.random() * 1.5) + 's';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 3000);
+    }
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      closeIntroModal();
+      closeNameModal();
+      closeUnlockModal();
+    }
+  });
+
+  window.addEventListener('DOMContentLoaded', initApp);
+</script>
+</body>
+</html>

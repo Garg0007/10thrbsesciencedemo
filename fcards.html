@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GYANU AI 3D फ्लैश कार्ड्स व बोर्ड PYQs (फ्री डेमो) | RBSE कक्षा 10 विज्ञान — ऋषि सर</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-mid: #1d4ed8;
+      --primary-light: #3b82f6;
+      --accent: #f97316;
+      --accent-dark: #ea580c;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --bg-main: #f0f4f8;
+      --card-bg: #ffffff;
+      --card-back-bg: linear-gradient(145deg, #f0fdf4, #ffffff);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --surface-pill: #e2e8f0;
+      --hint-bg: #fff8e1;
+      --hint-border: #f59e0b;
+      --hint-text: #78350f;
+      --card-front-border: #1d4ed8;
+      --card-back-border: #16a34a;
+      --formula-bg: linear-gradient(135deg, #eff6ff, #e0e7ff);
+      --formula-color: #1e3a8a;
+      --formula-border: #93c5fd;
+      --header-grad: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #f97316 100%);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 34px rgba(30, 58, 138, 0.18);
+    }
+
+    body.dark-mode {
+      --bg-main: #0b1120;
+      --card-bg: #1e293b;
+      --card-back-bg: linear-gradient(145deg, #063925, #1e293b);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+      --surface-pill: #0f172a;
+      --hint-bg: #2e2410;
+      --hint-border: #f59e0b;
+      --hint-text: #fde68a;
+      --card-front-border: #60a5fa;
+      --card-back-border: #34d399;
+      --formula-bg: linear-gradient(135deg, #1e293b, #172554);
+      --formula-color: #93c5fd;
+      --formula-border: #3b82f6;
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    @media print {
+      body { display: none !important; }
+    }
+
+    input, select {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 44px;
+    }
+
+    .app-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 14px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ================= HEADER (CLEAN 4-BUTTON STANDARD) ================= */
+    .top-header {
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .owl-logo {
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+      border: 3px solid #fde047;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      line-height: 1.24;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    }
+
+    .brand-titles p {
+      font-size: 0.87rem;
+      opacity: 0.95;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(6px);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      margin-top: 6px;
+      border: 1px solid rgba(255,255,255,0.36);
+      cursor: pointer;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .home-btn {
+      background: rgba(255, 255, 255, 0.96);
+      color: #1e3a8a;
+      border: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+    }
+
+    .home-btn:hover {
+      background: #ffffff;
+      color: #1d4ed8;
+    }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= MODE SWITCH TABS ================= */
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .mode-tab-btn {
+      padding: 12px 14px;
+      border-radius: 16px;
+      border: 2px solid var(--border-color);
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 0.94rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: var(--shadow-md);
+      transition: all 0.2s ease;
+    }
+
+    .mode-tab-btn.active {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #ffffff;
+      border-color: #2563eb;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.3);
+    }
+
+    /* ================= CONTROLS PANEL ================= */
+    .controls-panel {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      box-shadow: var(--shadow-md);
+      border: 1.5px solid var(--border-color);
+    }
+
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 720px) {
+      .filter-row { grid-template-columns: 1fr; }
+    }
+
+    .chapter-select, .search-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.8px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      font-weight: 700;
+      outline: none;
+    }
+
+    .chapter-select:focus, .search-input:focus {
+      border-color: var(--primary-light);
+    }
+
+    /* Utility Toolbar (Sound, Grid, Reset) */
+    .tools-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .tools-left, .tools-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-chip {
+      background: var(--bg-main);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s;
+    }
+
+    .tool-chip:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-1px);
+    }
+
+    .tool-chip.accent-active {
+      background: rgba(249, 115, 22, 0.16);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+    body.dark-mode .tool-chip.accent-active { color: #fdba74; }
+
+    /* Stats Pills */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .stat-pill {
+      background: var(--bg-main);
+      border: 1.8px solid var(--border-color);
+      border-radius: 13px;
+      padding: 8px 6px;
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .stat-pill:hover { border-color: var(--primary-light); }
+    .stat-pill.active-filter {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2.5px rgba(249, 115, 22, 0.22);
+      background: var(--card-bg);
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 1.08rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+    .stat-total strong { color: #2563eb; }
+    .stat-board strong { color: #d97706; }
+    .stat-known strong { color: #16a34a; }
+    .stat-review strong { color: #ea580c; }
+    body.dark-mode .stat-total strong { color: #60a5fa; }
+    body.dark-mode .stat-board strong { color: #fbbf24; }
+    body.dark-mode .stat-known strong { color: #4ade80; }
+    body.dark-mode .stat-review strong { color: #fb923c; }
+
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 9px;
+      background: var(--bg-main);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #1d4ed8, #f97316, #16a34a);
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    /* Q&A Filter & Self-Test Bar */
+    .qa-controls-wrap {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .qa-filter-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .qa-filter-btn {
+      padding: 9px 8px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    .qa-filter-btn.active {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border-color: #ea580c;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+    }
+
+    .self-test-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: var(--bg-main);
+      border: 1.5px dashed var(--primary-light);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+
+    .self-test-toggle {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .self-test-toggle.active {
+      background: var(--accent);
+      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35);
+    }
+
+    /* ================= VIEW 1: 3D FLASHCARD STAGE (CENTERED FOR PC & MOBILE) ================= */
+    #flashcardSection {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      margin-top: 14px;
+      flex: 1;
+    }
+
+    .fc-stage-inner {
+      width: 100%;
+      max-width: 650px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card-scene {
+      width: 100%;
+      perspective: 1200px;
+      position: relative;
+    }
+
+    .flashcard {
+      width: 100%;
+      min-height: 340px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.38, 0.2, 0.2, 1);
+      cursor: pointer;
+    }
+
+    .flashcard.is-flipped {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 22px;
+      padding: 18px 20px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .card-front {
+      background: var(--card-bg);
+      border: 2.8px solid var(--card-front-border);
+    }
+
+    .card-back {
+      background: var(--card-back-bg);
+      border: 2.8px solid var(--card-back-border);
+      transform: rotateY(180deg);
+    }
+
+    .card-front.board-special-card {
+      border-color: #f59e0b;
+      box-shadow: 0 14px 32px rgba(245, 158, 11, 0.25);
+    }
+
+    .face-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .card-num-badge {
+      background: var(--primary-mid);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .vip-badge {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(234, 88, 12, 0.35);
+      display: none;
+    }
+
+    .icon-action-btn {
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .icon-action-btn:active { transform: scale(0.92); }
+    .icon-action-btn.speaking {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .card-body {
+      margin: auto 0;
+      padding: 12px 6px;
+      text-align: center;
+      overflow-y: auto;
+      max-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .q-text {
+      font-size: 1.46rem;
+      font-weight: 800;
+      line-height: 1.44;
+      color: var(--text-main);
+    }
+
+    .q-text.medium-q { font-size: 1.28rem; }
+    .q-text.long-q { font-size: 1.14rem; }
+
+    .a-label {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #16a34a;
+      letter-spacing: 0.6px;
+      margin-bottom: 8px;
+    }
+    body.dark-mode .a-label { color: #4ade80; }
+
+    .a-text {
+      font-size: 1.48rem;
+      font-weight: 800;
+      line-height: 1.44;
+      color: var(--text-main);
+    }
+
+    .a-text.medium-a { font-size: 1.24rem; }
+
+    .formula-pill {
+      display: inline-block;
+      background: var(--formula-bg);
+      color: var(--formula-color);
+      border: 1.5px solid var(--formula-border);
+      padding: 1px 8px;
+      border-radius: 8px;
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      font-weight: 800;
+      font-size: 0.95em;
+      margin: 2px 2px;
+      line-height: 1.35;
+    }
+
+    .hint-box {
+      background: var(--hint-bg);
+      border: 1.5px dashed var(--hint-border);
+      color: var(--hint-text);
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-top: 10px;
+      display: none;
+      text-align: left;
+      line-height: 1.4;
+    }
+
+    .hint-box.show { display: block; }
+
+    .face-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      padding-top: 10px;
+      border-top: 1.5px dashed var(--border-color);
+      flex-wrap: wrap;
+    }
+
+    .mini-chip-btn {
+      background: var(--surface-pill);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .mini-chip-btn.hint-btn {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #92400e;
+    }
+
+    .mini-chip-btn.wa-share-btn {
+      background: #dcfce7;
+      border-color: #22c55e;
+      color: #166534;
+    }
+
+    .flip-prompt {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .assessment-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .assess-btn {
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 13px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.15s ease;
+    }
+
+    .assess-btn:active { transform: scale(0.97); }
+    .btn-need-rev {
+      background: rgba(249, 115, 22, 0.14);
+      color: #c2410c;
+      border: 1.8px solid #fb923c;
+    }
+    body.dark-mode .btn-need-rev { color: #fdba74; }
+
+    .btn-got-it {
+      background: rgba(22, 163, 74, 0.15);
+      color: #15803d;
+      border: 1.8px solid #4ade80;
+    }
+    body.dark-mode .btn-got-it { color: #86efac; }
+
+    .nav-row {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr 1fr 0.6fr;
+      gap: 8px;
+    }
+
+    .nav-btn {
+      min-height: 46px;
+      padding: 10px 8px;
+      border: none;
+      border-radius: 13px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: #ffffff;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+      transition: transform 0.15s ease;
+    }
+
+    .nav-btn:active { transform: scale(0.97); }
+    .btn-prev, .btn-next { background: linear-gradient(135deg, #1e3a8a, #2563eb); }
+    .btn-flip-main { background: linear-gradient(135deg, #7c3aed, #4f46e5); }
+    .btn-shuffle { background: linear-gradient(135deg, #f97316, #ea580c); }
+
+    .kbd-hint {
+      text-align: center;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 720px) {
+      .kbd-hint { display: none; }
+      .brand-titles h1 { font-size: 1.2rem; }
+      .owl-logo { width: 54px; height: 54px; }
+      .flashcard { min-height: 325px; }
+      .q-text, .a-text { font-size: 1.3rem; }
+    }
+
+    /* ================= VIEW 2: Q&A + EXACT YEAR PYQs ================= */
+    #qaSection {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+      flex: 1;
+    }
+
+    @media (max-width: 640px) {
+      #qaSection { grid-template-columns: 1fr; }
+    }
+
+    .qa-card {
+      background: var(--card-bg);
+      border: 2px solid var(--border-color);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .qa-card.pyq-highlight {
+      border-color: #f59e0b;
+      background: linear-gradient(145deg, var(--card-bg), rgba(245, 158, 11, 0.08));
+    }
+
+    .qa-cat-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 9px;
+      background: rgba(37, 99, 235, 0.14);
+      color: #1d4ed8;
+    }
+    body.dark-mode .qa-cat-badge { color: #93c5fd; }
+
+    .qa-card.pyq-highlight .qa-cat-badge {
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+    }
+
+    .qa-question {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.48;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .qa-answer-box {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-main);
+      line-height: 1.58;
+      padding-top: 10px;
+      border-top: 1.5px dashed var(--border-color);
+      position: relative;
+    }
+
+    .qa-answer-box.masked {
+      cursor: pointer;
+    }
+
+    .qa-answer-box.masked .qa-answer-inner {
+      filter: blur(7px);
+      opacity: 0.35;
+      pointer-events: none;
+      transition: filter 0.25s ease, opacity 0.25s ease;
+    }
+
+    .qa-reveal-overlay {
+      display: none;
+      position: absolute;
+      inset: 8px 0 0 0;
+      align-items: center;
+      justify-content: center;
+      background: rgba(30, 58, 138, 0.08);
+      border-radius: 10px;
+    }
+
+    .qa-answer-box.masked .qa-reveal-overlay {
+      display: flex;
+    }
+
+    .reveal-pill {
+      background: linear-gradient(135deg, #1d4ed8, #f97316);
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+    }
+
+    /* ================= MODALS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-radius: 22px;
+      padding: 22px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary-mid);
+      box-shadow: 0 24px 54px rgba(0,0,0,0.45);
+      max-height: 88vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-box.compact-box {
+      max-width: 410px;
+      text-align: center;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .modal-header h2 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+    }
+    body.dark-mode .modal-header h2 { color: #60a5fa; }
+
+    .close-x {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .grid-numbers {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+      gap: 8px;
+      padding: 8px 2px;
+      overflow-y: auto;
+    }
+
+    .num-cell {
+      padding: 9px 4px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .num-cell.cell-known {
+      background: rgba(22, 163, 74, 0.18);
+      border-color: #22c55e;
+      color: #15803d;
+    }
+    body.dark-mode .num-cell.cell-known { color: #86efac; }
+
+    .num-cell.cell-review {
+      background: rgba(249, 115, 22, 0.18);
+      border-color: #f97316;
+      color: #c2410c;
+    }
+    body.dark-mode .num-cell.cell-review { color: #fdba74; }
+
+    .num-cell.cell-board { border-color: #f59e0b; }
+    .num-cell.cell-current { outline: 2.5px solid var(--primary-light); }
+
+    .intro-script-box {
+      background: var(--bg-main);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    .intro-script-box ol { margin: 8px 0 8px 20px; }
+    .intro-script-box li { margin-bottom: 5px; }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #1d4ed8, #f97316);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin: 12px 0;
+      outline: none;
+    }
+
+    .reset-option-btn {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: all 0.2s;
+    }
+
+    .reset-option-btn.warn {
+      background: rgba(249, 115, 22, 0.14);
+      border-color: #f97316;
+      color: #c2410c;
+    }
+    body.dark-mode .reset-option-btn.warn { color: #fdba74; }
+
+    .reset-option-btn.danger {
+      background: rgba(239, 68, 68, 0.14);
+      border-color: #ef4444;
+      color: #b91c1c;
+    }
+    body.dark-mode .reset-option-btn.danger { color: #fca5a5; }
+
+
+    /* ================= DEMO UNLOCK MODAL ================= */
+    .unlock-feature-list {
+      text-align: left;
+      background: var(--bg-main);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin: 12px 0 14px;
+      font-size: 0.85rem;
+      border-left: 4px solid var(--accent);
+    }
+    .unlock-feature-list li {
+      margin: 5px 0 5px 18px;
+    }
+
+    /* ================= CONFETTI & TOAST ================= */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9990;
+    }
+
+    .milestone-toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid #f97316;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.45);
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .milestone-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ================= FOOTER & COPYRIGHT ================= */
+    .footer-card {
+      margin-top: 26px;
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wa-btn {
+      background: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .lock-card h1 { color: #f87171; font-size: 1.45rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+
+  <canvas id="confettiCanvas"></canvas>
+  <div id="milestoneToast" class="milestone-toast" role="status" aria-live="polite">🌟 शाबाश! लक्ष्य प्राप्त हुआ!</div>
+
+  <div class="app-container" id="mainApp">
+    <!-- HEADER (Clean 4-Button Standard) -->
+    <header class="top-header">
+      <div class="brand-left">
+        <div class="owl-logo" title="Gyanu AI By Rishi Sir">
+          <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%231e3a8a%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%23fde047%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
+        </div>
+        <div class="brand-titles">
+          <h1>🃏 ज्ञानू AI स्मार्ट 3D फ्लैश कार्ड्स व PYQs</h1>
+          <p>RBSE कक्षा 10 विज्ञान — फ्री डेमो (अध्याय 1–5) • अध्याय 6–13 फुल एक्सेस में</p>
+          <div class="greeting-pill" onclick="openNameModal()" title="अपना नाम बदलने के लिए टैप करें">
+            <span>👋</span>
+            <span id="studentGreeting">स्वागत है, चैंपियन! (अपना नाम लिखने के लिए टैप करें)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="index.html" class="action-btn home-btn">🏠 होम</a>
+        <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ सेक्शन परिचय</button>
+        <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%203D%20%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%B6%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A5%8D%E0%A4%B8%20%E0%A4%B5%20PYQs%20%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%20%2F%20%E0%A4%B8%E0%A5%81%E0%A4%9D%E0%A4%BE%E0%A4%B5%20%E0%A4%B9%E0%A5%88%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 फीडबैक</a>
+        <button class="action-btn" onclick="toggleDarkMode()" id="themeBtn">🌙 नाइट</button>
+      </div>
+    </header>
+
+    <!-- MODE TABS (Stress-Free Labels) -->
+    <div class="mode-tabs">
+      <button class="mode-tab-btn active" id="tabFlashcards" onclick="switchMode('fc')">
+        <span>🃏 3D फ्लैश कार्ड्स</span>
+      </button>
+      <button class="mode-tab-btn" id="tabQA" onclick="switchMode('qa')">
+        <span>📝 प्रश्नोत्तर व बोर्ड PYQs</span>
+      </button>
+    </div>
+
+    <!-- CHAPTER SELECTOR, SEARCH & TOOLBAR -->
+    <section class="controls-panel">
+      <div class="filter-row">
+        <select id="chapterSelect" class="chapter-select" onchange="changeChapter()">
+          <option value="1">🟢 अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण (फ्री डेमो)</option>
+          <option value="2">🟢 अध्याय 2: अम्ल, क्षारक एवं लवण (फ्री डेमो)</option>
+          <option value="3">🟢 अध्याय 3: धातु एवं अधातु (फ्री डेमो)</option>
+          <option value="4">🟢 अध्याय 4: कार्बन एवं उसके यौगिक (फ्री डेमो)</option>
+          <option value="5">🟢 अध्याय 5: जैव प्रक्रम (फ्री डेमो)</option>
+          <option value="6">🔒 अध्याय 6: नियंत्रण एवं समन्वय (Full Access Only)</option>
+          <option value="7">🔒 अध्याय 7: जीव जनन कैसे करते हैं? (Full Access Only)</option>
+          <option value="8">🔒 अध्याय 8: आनुवंशिकता (Full Access Only)</option>
+          <option value="9">🔒 अध्याय 9: प्रकाश – परावर्तन तथा अपवर्तन (Full Access Only)</option>
+          <option value="10">🔒 अध्याय 10: मानव नेत्र तथा रंग-बिरंगा संसार (Full Access Only)</option>
+          <option value="11">🔒 अध्याय 11: विद्युत (Full Access Only)</option>
+          <option value="12">🔒 अध्याय 12: विद्युत धारा के चुंबकीय प्रभाव (Full Access Only)</option>
+          <option value="13">🔒 अध्याय 13: हमारा पर्यावरण (Full Access Only)</option>
+        </select>
+        <input type="text" id="searchBox" class="search-input" placeholder="🔍 इस अध्याय में प्रश्न, सूत्र या शब्द खोजें..." oninput="applyFilters(false)" />
+      </div>
+
+      <!-- Utility Chips -->
+      <div class="tools-strip">
+        <div class="tools-left">
+          <button class="tool-chip" onclick="toggleSound()" id="soundBtn">🔊 साउंड: ON</button>
+          <button class="tool-chip" onclick="openGridModal()" id="gridBtn">🔢 कार्ड सूची (Jump)</button>
+        </div>
+        <div class="tools-right">
+          <button class="tool-chip" onclick="openResetModal()" id="resetOpenBtn">🔄 प्रोग्रेस रीसेट</button>
+        </div>
+      </div>
+
+      <!-- STATS BAR (Flashcard Mode) -->
+      <div id="fcStatsContainer">
+        <div class="stats-bar">
+          <div class="stat-pill stat-total active-filter" id="pillAll" onclick="setStatusFilter('all')">
+            <strong id="countTotal">0</strong>
+            <span>📚 इस अध्याय के कार्ड्स</span>
+          </div>
+          <div class="stat-pill stat-board" id="pillBoard" onclick="setStatusFilter('board')">
+            <strong id="countBoard">0</strong>
+            <span>🏆 बोर्ड प्रश्न</span>
+          </div>
+          <div class="stat-pill stat-known" id="pillKnown" onclick="setStatusFilter('known')">
+            <strong id="countKnown">0</strong>
+            <span>✅ याद हो गया</span>
+          </div>
+          <div class="stat-pill stat-review" id="pillReview" onclick="setStatusFilter('review')">
+            <strong id="countReview">0</strong>
+            <span>⏳ फिर से पढ़ें</span>
+          </div>
+        </div>
+
+        <div class="progress-meta">
+          <span id="subTopicLabel">अध्याय 1</span>
+          <span id="cardCounterText">कार्ड 1 / 1</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressBar"></div>
+        </div>
+      </div>
+
+      <!-- FILTER & SELF-TEST BAR (Q&A Mode) -->
+      <div id="qaControlsWrap" class="qa-controls-wrap">
+        <div class="qa-filter-bar">
+          <button class="qa-filter-btn active" id="qaBtnAll" onclick="setQAFilter('all')">📚 सभी प्रश्न</button>
+          <button class="qa-filter-btn" id="qaBtnPYQ" onclick="setQAFilter('pyq')">🏆 बोर्ड PYQs (2024–26)</button>
+          <button class="qa-filter-btn" id="qaBtnBook" onclick="setQAFilter('book')">📘 पाठ्यपुस्तक प्रश्न</button>
+        </div>
+        <div class="self-test-banner">
+          <span>🧠 <strong>सेल्फ़-टेस्ट मोड:</strong> पहले मन में उत्तर सोचें, फिर कार्ड पर टैप करके सही बोर्ड उत्तर मिलाएँ!</span>
+          <button class="self-test-toggle" id="selfTestBtn" onclick="toggleSelfTestMode()">🙈 उत्तर छिपाएँ: OFF</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 1: 3D FLASHCARDS ================= -->
+    <div id="flashcardSection">
+      <div class="fc-stage-inner">
+        <main class="card-scene" id="touchArea">
+          <div class="flashcard" id="flashcard" onclick="flipCard()">
+            <!-- FRONT: QUESTION -->
+            <div class="card-face card-front" id="cardFrontFace">
+              <div class="face-top">
+                <div class="badge-group">
+                  <span class="card-num-badge" id="cardNumberBadge">#1</span>
+                  <span class="vip-badge" id="vipBadge"></span>
+                  <span id="statusIndicator"></span>
+                </div>
+                <button class="icon-action-btn" id="speakQBtn" onclick="speakCard(event, 'q')" title="प्रश्न सुनें / रोकें">🔊</button>
+              </div>
+              <div class="card-body">
+                <div class="q-text" id="questionDisplay">लोड हो रहा है...</div>
+                <div class="hint-box" id="hintBox"></div>
+              </div>
+              <div class="face-bottom">
+                <button class="mini-chip-btn hint-btn" onclick="toggleHint(event)">💡 ऋषि सर की हिंट</button>
+                <span class="flip-prompt">👆 उत्तर हेतु टैप या स्वाइप करें</span>
+                <button class="mini-chip-btn wa-share-btn" onclick="shareOnWhatsApp(event)">📲 दोस्त से पूछें</button>
+              </div>
+            </div>
+
+            <!-- BACK: ANSWER -->
+            <div class="card-face card-back">
+              <div class="face-top">
+                <div class="badge-group">
+                  <span class="card-num-badge" style="background:#15803d;" id="cardNumberBadgeBack">#1</span>
+                  <span class="vip-badge" id="vipBadgeBack" style="background:#0d9488; display:inline-block;">✓ सटीक बोर्ड उत्तर</span>
+                </div>
+                <button class="icon-action-btn" id="speakABtn" onclick="speakCard(event, 'a')" title="उत्तर सुनें / रोकें">🔊</button>
+              </div>
+              <div class="card-body">
+                <div class="a-label">सही उत्तर (Answer)</div>
+                <div class="a-text" id="answerDisplay">लोड हो रहा है...</div>
+              </div>
+              <div class="face-bottom">
+                <span class="flip-prompt">🔄 प्रश्न पर जाने के लिए टैप करें</span>
+                <button class="mini-chip-btn wa-share-btn" onclick="shareOnWhatsApp(event)">📲 शेयर करें</button>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <div class="assessment-row">
+          <button class="assess-btn btn-need-rev" onclick="markCardStatus('review')">⏳ फिर से पढ़ें (Revise)</button>
+          <button class="assess-btn btn-got-it" onclick="markCardStatus('known')">✅ याद हो गया (Got It)</button>
+        </div>
+
+        <div class="nav-row">
+          <button class="nav-btn btn-prev" onclick="prevCard()">⬅️ पिछला</button>
+          <button class="nav-btn btn-flip-main" onclick="flipCard()">🔄 पलटें (Flip)</button>
+          <button class="nav-btn btn-next" onclick="nextCard()">अगला ➡️</button>
+          <button class="nav-btn btn-shuffle" onclick="shuffleDeck()" title="कार्ड शफल करें">🔀</button>
+        </div>
+
+        <div class="kbd-hint">⌨️ स्मार्ट बोर्ड / PC शॉर्टकट: <strong>Space</strong> = पलटें • <strong>← / →</strong> = पिछला / अगला • <strong>H</strong> = हिंट</div>
+      </div>
+    </div>
+
+    <!-- ================= VIEW 2: CHAPTER Q&A + 2024–2026 BOARD PYQs ================= -->
+    <div id="qaSection"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer-card">
+      <div>
+        <h3 style="font-size:1.08rem;font-weight:800;">🦉 GYANU AI By Rishi Sir — राजस्थान बोर्ड डिजिटल क्रांति</h3>
+        <p style="font-size:0.84rem;opacity:0.92;">रोज़ 15 मिनट फ्लैश कार्ड्स और बोर्ड PYQs से अभ्यास करें → वीडियो, ऑडियो व क्विज़ के लिए होम पेज पर जाएँ!</p>
+      </div>
+      <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%B6%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A5%8D%E0%A4%B8%20%E0%A4%B5%20PYQs%20%E0%A4%89%E0%A4%AA%E0%A4%AF%E0%A5%8B%E0%A4%97%20%E0%A4%95%E0%A4%B0%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="wa-btn">
+        💬 फीडबैक / अन्य विषय माँगें: 9251477188
+      </a>
+    </footer>
+
+    <!-- MANDATORY COPYRIGHT NOTICE -->
+    <div class="copyright-strip">
+      © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
+    </div>
+  </div>
+
+  <!-- QUICK JUMP GRID MODAL -->
+  <div class="modal-backdrop" id="gridModal" onclick="if(event.target===this) closeGridModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modalTitleText">🔢 कार्ड सूची (Jump to Card)</h2>
+        <button class="close-x" onclick="closeGridModal()">✕</button>
+      </div>
+      <div class="grid-numbers" id="gridNumbersContainer"></div>
+    </div>
+  </div>
+
+  <!-- SMART RESET MODAL (Current Chapter vs All Chapters) -->
+  <div class="modal-backdrop" id="resetModal" onclick="if(event.target===this) closeResetModal()">
+    <div class="modal-box compact-box">
+      <h3 style="font-size:1.18rem;font-weight:800;color:var(--primary-mid);">🔄 प्रोग्रेस रीसेट विकल्प</h3>
+      <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">चुनें कि आप किस हिस्से की प्रगति रीसेट करना चाहते हैं:</p>
+      <button class="reset-option-btn warn" id="resetChBtn" onclick="confirmReset('chapter')">📌 केवल वर्तमान अध्याय रीसेट करें</button>
+      <button class="reset-option-btn danger" onclick="confirmReset('all')">🗑️ सभी 5 डेमो अध्यायों की प्रगति रीसेट करें</button>
+      <button class="reset-option-btn" onclick="closeResetModal()">रद्द करें (Cancel)</button>
+    </div>
+  </div>
+
+  <!-- LOCKED CHAPTER (CH 6-13) UNLOCK MODAL -->
+  <div class="modal-backdrop" id="unlockModal" onclick="if(event.target===this) closeUnlockModal()">
+    <div class="modal-box compact-box" style="max-width:440px;border-top:6px solid #f97316;">
+      <div style="font-size:2.3rem;margin-bottom:6px;">🔒</div>
+      <h3 id="unlockModalTitle" style="font-size:1.16rem;font-weight:800;color:var(--primary-mid);">अध्याय 6 से 13 — फुल एक्सेस कोर्स</h3>
+      <p style="font-size:0.86rem;color:var(--text-muted);margin-top:6px;">
+        आप अभी <strong>फ्री डेमो पोर्टल (अध्याय 1–5)</strong> देख रहे हैं। सभी 13 अध्यायों के 3D फ्लैश कार्ड्स व बोर्ड PYQs अनलॉक करने के लिए ऋषि सर से अपना पर्सनल एक्सेस कोड प्राप्त करें।
+      </p>
+      <ul class="unlock-feature-list">
+        <li>✅ सभी <strong>13 अध्यायों</strong> के स्मार्ट 3D फ्लैश कार्ड्स</li>
+        <li>✅ संपूर्ण <strong>बोर्ड PYQs (2024–2026)</strong> व सेल्फ़-टेस्ट मोड</li>
+        <li>✅ आपका <strong>पर्सनल एक्सेस कोड</strong> (केवल आपके लिए सुरक्षित)</li>
+      </ul>
+      <a id="unlockWaLink" href="#" target="_blank" rel="noopener noreferrer" class="wa-btn" style="width:100%;justify-content:center;padding:12px 16px;font-size:0.92rem;">
+        💬 ऋषि सर से WhatsApp पर जुड़ें (फुल एक्सेस)
+      </a>
+      <button class="reset-option-btn" onclick="closeUnlockModal()">वापस डेमो फ्लैश कार्ड्स पर जाएँ</button>
+    </div>
+  </div>
+
+  <!-- STUDENT NAME MODAL -->
+  <div class="modal-backdrop" id="nameModal" onclick="if(event.target===this) closeNameModal()">
+    <div class="modal-box compact-box">
+      <h3 style="font-size:1.22rem;font-weight:800;color:var(--primary-mid);">🦉 ज्ञानू AI में आपका स्वागत है!</h3>
+      <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">अपने कक्षा 10 विज्ञान स्टडी ट्रैकर के लिए अपना पहला नाम लिखें:</p>
+      <input type="text" id="studentNameInput" class="modal-input" placeholder="जैसे: आरव, पूजा, राहुल..." maxlength="25" />
+      <div style="display:flex;gap:8px;">
+        <button class="reset-option-btn" onclick="closeNameModal()" style="margin-top:0;">छोड़ें</button>
+        <button class="audio-cta" onclick="saveStudentName()" style="padding:10px;">नाम सेव करें ✨</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION INTRO MODAL -->
+  <div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2>🎙️ 3D फ्लैश कार्ड्स व PYQs — परिचय</h2>
+        <button class="close-x" onclick="closeIntroModal()">✕</button>
+      </div>
+
+      <div class="intro-script-box">
+        <p><strong>नमस्ते विद्यार्थियों!</strong> <strong>GYANU AI by Rishi Sir</strong> के <strong>RBSE कक्षा 10 विज्ञान — स्मार्ट 3D फ्लैश कार्ड्स और बोर्ड PYQs स्टूडियो</strong> में आपका स्वागत है।</p>
+        <p style="margin-top:8px;">यहाँ आपको हर अध्याय के लिए दो शक्तिशाली अभ्यास मोड एक ही जगह मिलते हैं — ताकि परिभाषाएँ, रासायनिक सूत्र और बोर्ड प्रश्न बिना रट्टा मारे आसानी से पक्के हो जाएँ।</p>
+        <p style="margin-top:8px;"><strong>इसका सबसे अच्छा उपयोग कैसे करें?</strong></p>
+        <ol>
+          <li><strong>🃏 3D फ्लैश कार्ड्स:</strong> प्रश्न पढ़ें, ज़रूरत हो तो <strong>💡 ऋषि सर की हिंट</strong> देखें और कार्ड पर टैप करके सही उत्तर पलटें।</li>
+          <li><strong>⏳ फिर से पढ़ें / ✅ याद हो गया:</strong> कठिन कार्ड्स को अलग चिह्नित करें ताकि परीक्षा के समय सिर्फ़ उन्हीं का तेज़ रिवीजन हो सके।</li>
+          <li><strong>📝 प्रश्नोत्तर व बोर्ड PYQs:</strong> ऊपर के दूसरे टैब में पिछले वर्षों (2024–2026) के बोर्ड प्रश्न और पाठ्यपुस्तक उत्तर पढ़ें — और <strong>🙈 सेल्फ़-टेस्ट मोड</strong> चालू करके अपनी तैयारी खुद जाँचें!</li>
+          <li><strong>🔊 वॉइस सपोर्ट:</strong> किसी भी प्रश्न या उत्तर को सुनने के लिए स्पीकर आइकन दबाएँ।</li>
+        </ol>
+        <div class="intro-wa-note">
+          💬 <strong>विशेष सूचना:</strong> अगर आपको गणित (Maths), सामाजिक विज्ञान (SST) या किसी अन्य विषय के लिए भी ऐसा ही स्मार्ट स्टडी पोर्टल चाहिए, या आप अपना सुझाव भेजना चाहते हैं, तो ऊपर दिए गए हरे <strong>💬 फीडबैक</strong> बटन से सीधे <strong>ऋषि सर</strong> को WhatsApp पर जुड़ें। <strong>आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!</strong>
+        </div>
+      </div>
+
+      <div class="modal-audio-controls">
+        <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 परिचय सुनें (Audio Guide)</button>
+        <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ रोकें</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optional custom MP3 voiceover (place intro_fcards.mp3 in same folder to override browser TTS) -->
+  <audio id="customIntroAudio" src="intro_fcards.mp3" preload="none"></audio>
+
+  <script>
+    /* ================= 1. DOMAIN LOCK SECURITY ================= */
+    (function enforceDomainLock() {
+      const allowedDomains = [
+        '10thrbsesciencedemo.vercel.app',
+        'www.10thrbsesciencedemo.vercel.app',
+        'localhost',
+        '127.0.0.1'
+      ];
+      const currentHost = window.location.hostname.toLowerCase();
+      if (!allowedDomains.includes(currentHost)) {
+        document.body.innerHTML = `
+          <div class="lock-screen">
+            <div class="lock-card">
+              <h1>🔒 Unauthorized Copy Detected</h1>
+              <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>10thrbsesciencedemo.vercel.app</strong>).</p>
+              <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+            </div>
+          </div>
+        `;
+        throw new Error('Unauthorized Domain');
+      }
+    })();
+
+    /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
+    document.addEventListener('contextmenu', e => e.preventDefault());
+    document.addEventListener('keydown', e => {
+      if (
+        e.key === 'F12' ||
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+        (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    /* ================= 3. ALL 13 CHAPTERS DATA (FLASHCARDS + Q&A / PYQs) ================= */
+    const masterFlashcards = {"1": [{"q": "क्या आप जानते हैं कि यह आपके लिए किसने तैयार किया है?", "a": "हाँ, आपके ऋषि सर", "type": "fc", "badge": "👑 Gyanu AI Special"}, {"q": "रासायनिक अभिक्रिया का एक भौतिक लक्षण क्या है?", "a": "अवस्था में परिवर्तन", "type": "fc", "badge": ""}, {"q": "अभिक्रिया में तापमान परिवर्तन किसका संकेत है?", "a": "रासायनिक अभिक्रिया", "type": "fc", "badge": ""}, {"q": "किसी अभिक्रिया में भाग लेने वाले पदार्थ क्या कहलाते हैं?", "a": "अभिकारक", "type": "fc", "badge": ""}, {"q": "अभिक्रिया के फलस्वरूप बनने वाले नए पदार्थ क्या हैं?", "a": "उत्पाद", "type": "fc", "badge": ""}, {"q": "मैग्नीशियम रिबन को जलाने से पहले साफ़ क्यों करते हैं?", "a": "ऑक्साइड परत हटाना", "type": "fc", "badge": ""}, {"q": "मैग्नीशियम रिबन किस रंग की लौ के साथ जलता है?", "a": "चमकदार श्वेत", "type": "fc", "badge": ""}, {"q": "मैग्नीशियम का वायु में दहन होने पर क्या बनता है?", "a": "मैग्नीशियम ऑक्साइड", "type": "fc", "badge": ""}, {"q": "मैग्नीशियम ऑक्साइड का रासायनिक सूत्र क्या है?", "a": "$MgO$", "type": "fc", "badge": ""}, {"q": "रासायनिक समीकरण को संतुलित करना किस नियम पर आधारित है?", "a": "द्रव्यमान संरक्षण नियम", "type": "fc", "badge": ""}, {"q": "द्रव्यमान संरक्षण नियम के अनुसार किसका विनाश नहीं होता?", "a": "द्रव्यमान का", "type": "fc", "badge": ""}, {"q": "जिंक और सल्फ्यूरिक अम्ल की क्रिया से कौन सी गैस निकलती है?", "a": "हाइड्रोजन गैस", "type": "fc", "badge": ""}, {"q": "समीकरण संतुलित करने की सबसे सरल विधि का नाम क्या है?", "a": "हिट एंड ट्रायल", "type": "fc", "badge": ""}, {"q": "भौतिक अवस्था 'जलीय विलयन' के लिए कौन सा संकेत है?", "a": "$(aq)$", "type": "fc", "badge": ""}, {"q": "गैसीय अवस्था को समीकरण में किस संकेत से दर्शाते हैं?", "a": "$(g)$", "type": "fc", "badge": ""}, {"q": "ठोस अवस्था के लिए समीकरण में प्रयुक्त संकेत क्या है?", "a": "$(s)$", "type": "fc", "badge": ""}, {"q": "द्रव अवस्था के लिए समीकरण में क्या लिखा जाता है?", "a": "$(l)$", "type": "fc", "badge": ""}, {"q": "जब दो अभिकारक मिलकर एकल उत्पाद बनाएँ, तो वह कौन सी अभिक्रिया है?", "a": "संयोजन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "बिना बुझे हुए चूने का रासायनिक नाम क्या है?", "a": "कैल्सियम ऑक्साइड", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "बुझे हुए चूने का रासायनिक सूत्र क्या है?", "a": "$Ca(OH)_2$", "type": "fc", "badge": ""}, {"q": "कैल्सियम ऑक्साइड की जल के साथ क्रिया किस प्रकार की है?", "a": "ऊष्माक्षेपी अभिक्रिया", "type": "fc", "badge": ""}, {"q": "जिन अभिक्रियाओं में उत्पाद के साथ ऊष्मा निकलती है, उन्हें क्या कहते हैं?", "a": "ऊष्माक्षेपी अभिक्रिया", "type": "fc", "badge": ""}, {"q": "श्वसन किस प्रकार की रासायनिक अभिक्रिया है?", "a": "ऊष्माक्षेपी", "type": "fc", "badge": ""}, {"q": "सफ़ेदी करने के बाद दीवारों पर चमक किस पदार्थ के कारण आती है?", "a": "कैल्सियम कार्बोनेट", "type": "fc", "badge": ""}, {"q": "संगमरमर का रासायनिक सूत्र क्या है?", "a": "$CaCO_3$", "type": "fc", "badge": ""}, {"q": "कोयले का दहन किस प्रकार की अभिक्रिया है?", "a": "संयोजन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "प्राकृतिक गैस (मेथेन) के दहन से क्या प्राप्त होता है?", "a": "$CO_2$ और जल", "type": "fc", "badge": ""}, {"q": "एकल अभिकारक के टूटकर छोटे उत्पाद देने वाली अभिक्रिया क्या है?", "a": "वियोजन अभिक्रिया", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "फेरस सल्फेट क्रिस्टल का रंग कैसा होता है?", "a": "हरा", "type": "fc", "badge": ""}, {"q": "ऊष्मा के द्वारा की गई वियोजन अभिक्रिया को क्या कहते हैं?", "a": "ऊष्मीय वियोजन", "type": "fc", "badge": ""}, {"q": "चूना पत्थर का कैल्सियम ऑक्साइड में बदलना किसका उदाहरण है?", "a": "ऊष्मीय वियोजन", "type": "fc", "badge": ""}, {"q": "लेड नाइट्रेट को गर्म करने पर किस रंग का धुआँ निकलता है?", "a": "भूरा धुआँ", "type": "fc", "badge": "🏆 Board Exam 2024, 2025"}, {"q": "लेड नाइट्रेट के वियोजन से कौन सी भूरी गैस निकलती है?", "a": "नाइट्रोजन डाइऑक्साइड", "type": "fc", "badge": "🏆 Board Exam 2024, 2025"}, {"q": "जल के विद्युत अपघटन में कैथोड पर कौन सी गैस बनती है?", "a": "हाइड्रोजन", "type": "fc", "badge": ""}, {"q": "जल के विद्युत अपघटन में एनोड पर कौन सी गैस निकलती है?", "a": "ऑक्सीजन", "type": "fc", "badge": ""}, {"q": "सूर्य के प्रकाश में सिल्वर क्लोराइड किस रंग का हो जाता है?", "a": "धूसर", "type": "fc", "badge": ""}, {"q": "सिल्वर क्लोराइड का सूर्य के प्रकाश में वियोजन क्या देता है?", "a": "सिल्वर और क्लोरीन", "type": "fc", "badge": ""}, {"q": "श्याम-श्वेत फोटोग्राफी में किस पदार्थ का उपयोग होता है?", "a": "सिल्वर ब्रोमाइड", "type": "fc", "badge": ""}, {"q": "जिन अभिक्रियाओं में ऊर्जा अवशोषित होती है, उन्हें क्या कहते हैं?", "a": "ऊष्माशोषी अभिक्रिया", "type": "fc", "badge": ""}, {"q": "लोहे की कील को कॉपर सल्फेट विलयन में डालने पर वह कैसी हो जाती है?", "a": "भूरे रंग की", "type": "fc", "badge": ""}, {"q": "कॉपर सल्फेट के विलयन का नीला रंग मलीन क्यों पड़ जाता है?", "a": "विस्थापन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "अधिक क्रियाशील तत्व द्वारा कम क्रियाशील तत्व को हटाना क्या है?", "a": "विस्थापन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "अभिकारकों के बीच आयनों का आदान-प्रदान किस अभिक्रिया में होता है?", "a": "द्विविस्थापन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "सोडियम सल्फेट और बेरियम क्लोराइड की क्रिया से क्या बनता है?", "a": "बेरियम सल्फेट", "type": "fc", "badge": ""}, {"q": "बेरियम सल्फेट का अवक्षेप किस रंग का होता है?", "a": "श्वेत", "type": "fc", "badge": ""}, {"q": "किसी अभिक्रिया में ऑक्सीजन की वृद्धि क्या कहलाती है?", "a": "उपचयन", "type": "fc", "badge": ""}, {"q": "किसी पदार्थ से ऑक्सीजन का ह्रास होना क्या कहलाता है?", "a": "अपचयन", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "जिस अभिक्रिया में उपचयन और अपचयन साथ हों, उसे क्या कहते हैं?", "a": "रेडॉक्स अभिक्रिया", "type": "fc", "badge": ""}, {"q": "कॉपर चूर्ण को गर्म करने पर उस पर कैसी परत चढ़ती है?", "a": "काली परत", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "कॉपर पर काली परत किस यौगिक के कारण बनती है?", "a": "कॉपर ऑक्साइड", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "लोहे पर जंग लगना किसका उदाहरण है?", "a": "संक्षारण", "type": "fc", "badge": ""}, {"q": "चाँदी के ऊपर काली परत चढ़ना क्या कहलाता है?", "a": "संक्षारण", "type": "fc", "badge": ""}, {"q": "ताँबे के ऊपर चढ़ने वाली हरी परत का कारण क्या है?", "a": "संक्षारण", "type": "fc", "badge": ""}, {"q": "वसायुक्त खाद्य पदार्थों का स्वाद और गंध बदलना क्या है?", "a": "विकृतगंधिता", "type": "fc", "badge": ""}, {"q": "चिप्स की थैली में उपचयन रोकने के लिए कौन सी गैस भरते हैं?", "a": "नाइट्रोजन", "type": "fc", "badge": ""}, {"q": "खाद्य पदार्थों को विकृतगंधिता से बचाने के लिए क्या मिलाते हैं?", "a": "प्रति-ऑक्सीकारक", "type": "fc", "badge": ""}, {"q": "लोहे की वस्तुओं को संक्षारण से बचाने के लिए क्या करते हैं?", "a": "पेंट", "type": "fc", "badge": ""}, {"q": "नाइट्रोजन गैस खाद्य पदार्थों को किससे बचाती है?", "a": "उपचयन", "type": "fc", "badge": ""}, {"q": "$Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$ किस प्रकार की अभिक्रिया है?", "a": "विस्थापन", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "$C + O_2 \\rightarrow CO_2$ किस प्रकार की अभिक्रिया है?", "a": "संयोजन", "type": "fc", "badge": ""}, {"q": "जल के अणुओं में हाइड्रोजन और ऑक्सीजन का आयतन अनुपात?", "a": "$2:1$", "type": "fc", "badge": ""}, {"q": "फेरस सल्फेट क्रिस्टल को गर्म करने पर निकलने वाली गैसें?", "a": "$SO_2$ और $SO_3$", "type": "fc", "badge": ""}, {"q": "बिना बुझे चूने ($CaO$) का प्रमुख उपयोग कहाँ होता है?", "a": "सीमेंट निर्माण", "type": "fc", "badge": ""}, {"q": "ग्लूकोज का ऑक्सीजन से मिलकर ऊर्जा देना क्या है?", "a": "श्वसन", "type": "fc", "badge": ""}, {"q": "साक-सब्जियों का विघटित होकर कंपोस्ट बनना कैसी अभिक्रिया है?", "a": "ऊष्माक्षेपी", "type": "fc", "badge": ""}, {"q": "अविलेय लवण प्राप्त होने वाली अभिक्रिया को क्या कहते हैं?", "a": "अवक्षेपण अभिक्रिया", "type": "fc", "badge": ""}, {"q": "हाइड्रोजन का योग होना क्या कहलाता है?", "a": "अपचयन", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "हाइड्रोजन का ह्रास होना क्या कहलाता है?", "a": "उपचयन", "type": "fc", "badge": ""}, {"q": "$PbO + C \\rightarrow Pb + CO$ में अपचयित पदार्थ कौन सा है?", "a": "लेड ऑक्साइड", "type": "fc", "badge": ""}, {"q": "चमकदार भूरे रंग का तत्व 'X' जिसे गर्म करने पर काला होता है?", "a": "कॉपर", "type": "fc", "badge": ""}, {"q": "समीकरण में तीर का सिरा किस ओर होता है?", "a": "उत्पाद की ओर", "type": "fc", "badge": ""}, {"q": "समीकरण संतुलित करते समय हम क्या नहीं बदल सकते?", "a": "रासायनिक सूत्र", "type": "fc", "badge": ""}, {"q": "अभिक्रिया की परिस्थितियाँ तीर के कहाँ दर्शाई जाती हैं?", "a": "ऊपर या नीचे", "type": "fc", "badge": ""}, {"q": "सिल्वर ब्रोमाइड का सूर्य के प्रकाश में रंग कैसा होता है?", "a": "धूसर", "type": "fc", "badge": ""}, {"q": "समीकरण के दोनों ओर परमाणुओं की संख्या समान हो तो वह क्या है?", "a": "संतुलित समीकरण", "type": "fc", "badge": ""}, {"q": "कंकाली समीकरण क्या होता है?", "a": "असंतुलित समीकरण", "type": "fc", "badge": ""}, {"q": "कॉपर ऑक्साइड पर हाइड्रोजन गैस प्रवाहित करने पर क्या मिलता है?", "a": "कॉपर और जल", "type": "fc", "badge": ""}, {"q": "$H_2 + Cl_2 \\rightarrow 2HCl$ कैसी अभिक्रिया है?", "a": "संयोजन", "type": "fc", "badge": ""}, {"q": "$AgNO_3 + NaCl \\rightarrow AgCl + NaNO_3$ कैसी अभिक्रिया है?", "a": "द्विविस्थापन", "type": "fc", "badge": ""}, {"q": "अम्ल और क्षार की क्रिया से लवण और जल बनना क्या है?", "a": "उदासीनीकरण", "type": "fc", "badge": ""}], "2": [{"q": "क्या आप जानते हैं कि यह आपके लिए किसने तैयार किया है?", "a": "हाँ, आपके ऋषि सर", "type": "fc", "badge": "👑 Gyanu AI Special"}, {"q": "भोजन का खट्टा स्वाद किसके कारण होता है?", "a": "अम्ल", "type": "fc", "badge": ""}, {"q": "भोजन का कड़वा स्वाद किसके कारण होता है?", "a": "क्षारक", "type": "fc", "badge": ""}, {"q": "अम्ल नीले लिटमस पत्र को किस रंग में बदल देते हैं?", "a": "लाल", "type": "fc", "badge": ""}, {"q": "क्षारक लाल लिटमस पत्र को किस रंग में बदल देते हैं?", "a": "नीला", "type": "fc", "badge": ""}, {"q": "लिटमस विलयन किस पौधे से निकाला जाता है?", "a": "लाइकेन", "type": "fc", "badge": ""}, {"q": "हल्दी क्षारक के साथ कैसा रंग देती है?", "a": "भूरा-लाल", "type": "fc", "badge": ""}, {"q": "एक संश्लेषित (Synthetic) सूचक का नाम बताइए।", "a": "मेथिल ऑरेंज", "type": "fc", "badge": ""}, {"q": "गंधीय (Olfactory) सूचक का एक उदाहरण दीजिए।", "a": "वैनिला या प्याज", "type": "fc", "badge": ""}, {"q": "धातु अम्ल के साथ अभिक्रिया कर कौन सी गैस उत्सर्जित करती है?", "a": "$H_{2}$ गैस", "type": "fc", "badge": ""}, {"q": "हाइड्रोजन गैस की जाँच जलती मोमबत्ती से करने पर कैसी ध्वनि आती है?", "a": "फट-फट (Pop) ध्वनि", "type": "fc", "badge": ""}, {"q": "अम्ल और क्षारक की अभिक्रिया से क्या प्राप्त होता है?", "a": "लवण एवं जल", "type": "fc", "badge": ""}, {"q": "अम्ल और क्षारक के बीच होने वाली अभिक्रिया को क्या कहते हैं?", "a": "उदासीनीकरण अभिक्रिया", "type": "fc", "badge": ""}, {"q": "धातु कार्बोनेट अम्ल के साथ कौन सी गैस बनाते हैं?", "a": "$CO_{2}$ गैस", "type": "fc", "badge": ""}, {"q": "चूने के पानी में $CO_{2}$ प्रवाहित करने पर वह कैसा हो जाता है?", "a": "दूधिया", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "अत्यधिक $CO_{2}$ प्रवाहित करने पर चूने के पानी का श्वेत अवक्षेप किसमें बदल जाता है?", "a": "जल में विलयशील", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "धात्विक ऑक्साइडों की प्रकृति कैसी होती है?", "a": "क्षारकीय", "type": "fc", "badge": ""}, {"q": "अधात्विक ऑक्साइडों की प्रकृति कैसी होती है?", "a": "अम्लीय", "type": "fc", "badge": ""}, {"q": "सभी अम्लों में कौन सा आयन समान होता है?", "a": "$H^{+}$ आयन", "type": "fc", "badge": ""}, {"q": "क्षारक जल में कौन सा आयन उत्पन्न करते हैं?", "a": "$OH^{-}$ आयन", "type": "fc", "badge": ""}, {"q": "जल में घुलनशील क्षारक को क्या कहते हैं?", "a": "क्षार (Alkali)", "type": "fc", "badge": ""}, {"q": "अम्ल या क्षारक को जल में मिलाने की प्रक्रिया क्या कहलाती है?", "a": "तनूकरण", "type": "fc", "badge": ""}, {"q": "अम्ल को तनुकृत करते समय उसे किसमें मिलाना चाहिए?", "a": "जल में", "type": "fc", "badge": ""}, {"q": "pH स्केल में 'p' का क्या अर्थ है?", "a": "पुसांस (Potenz)", "type": "fc", "badge": ""}, {"q": "उदासीन विलयन का pH मान कितना होता है?", "a": "7", "type": "fc", "badge": ""}, {"q": "अम्लीय विलयन का pH मान 7 से _____ होता है।", "a": "कम", "type": "fc", "badge": ""}, {"q": "क्षारकीय विलयन का pH मान 7 से _____ होता है।", "a": "अधिक", "type": "fc", "badge": ""}, {"q": "हमारा शरीर किस pH परास के बीच कार्य करता है?", "a": "7.0 से 7.8", "type": "fc", "badge": ""}, {"q": "अम्लीय वर्षा का pH मान कितना होता है?", "a": "5.6 से कम", "type": "fc", "badge": ""}, {"q": "मुँह का pH मान कितने से कम होने पर दाँतों का क्षय प्रारंभ होता है?", "a": "5.5", "type": "fc", "badge": ""}, {"q": "एन्टैसिड (Antacid) का एक उदाहरण दीजिए।", "a": "मिल्क ऑफ मैग्नीशिया", "type": "fc", "badge": ""}, {"q": "मधुमक्खी के डंक में कौन सा अम्ल होता है?", "a": "मेथेनोइक अम्ल", "type": "fc", "badge": ""}, {"q": "सिरका में कौन सा अम्ल पाया जाता है?", "a": "एसीटिक अम्ल", "type": "fc", "badge": ""}, {"q": "संतरा और नींबू में कौन सा अम्ल होता है?", "a": "साइट्रिक अम्ल", "type": "fc", "badge": ""}, {"q": "इमली में कौन सा अम्ल पाया जाता है?", "a": "टार्टरिक अम्ल", "type": "fc", "badge": ""}, {"q": "टमाटर में कौन सा प्राकृतिक अम्ल होता है?", "a": "ऑक्सैलिक अम्ल", "type": "fc", "badge": ""}, {"q": "खट्टे दूध (दही) में कौन सा अम्ल होता है?", "a": "लैक्टिक अम्ल", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "नेटल (Nettle) के डंक में कौन सा अम्ल होता है?", "a": "मेथेनोइक अम्ल", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "साधारण नमक का रासायनिक सूत्र क्या है?", "a": "$NaCl$", "type": "fc", "badge": ""}, {"q": "सोडियम हाइड्रोक्साइड बनाने की प्रक्रिया क्या कहलाती है?", "a": "क्लोरो-क्षार प्रक्रिया", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "विरंजक चूर्ण (Bleaching Powder) का रासायनिक सूत्र क्या है?", "a": "$CaOCl_{2}$", "type": "fc", "badge": ""}, {"q": "बेकिंग सोडा का रासायनिक नाम क्या है?", "a": "सोडियम हाइड्रोजनकार्बोनेट", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "बेकिंग सोडा का रासायनिक सूत्र क्या है?", "a": "$NaHCO_{3}$", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "धोने के सोडे का रासायनिक सूत्र क्या है?", "a": "$Na_{2}CO_{3} \\cdot 10H_{2}O$", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "प्लास्टर ऑफ पेरिस का रासायनिक सूत्र क्या है?", "a": "$CaSO_{4} \\cdot \\frac{1}{2}H_{2}O$", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "जिप्सम को कितने तापमान पर गर्म करने पर प्लास्टर ऑफ पेरिस बनता है?", "a": "373 K", "type": "fc", "badge": ""}, {"q": "जिप्सम का रासायनिक सूत्र क्या है?", "a": "$CaSO_{4} \\cdot 2H_{2}O$", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "कठोर जल को मृदु करने के लिए किस सोडियम यौगिक का उपयोग होता है?", "a": "धोने का सोडा", "type": "fc", "badge": ""}, {"q": "शुक्र ग्रह का वायुमंडल किस अम्ल के बादलों से बना है?", "a": "सल्फ्यूरिक अम्ल", "type": "fc", "badge": ""}, {"q": "लिटमस पत्र उदासीन होने पर किस रंग का होता है?", "a": "बैंगनी", "type": "fc", "badge": ""}, {"q": "सोडियम हाइड्रोक्साइड के विलयन का pH मान लगभग कितना है?", "a": "14", "type": "fc", "badge": ""}, {"q": "जठर रस का pH मान लगभग कितना होता है?", "a": "1.2", "type": "fc", "badge": ""}, {"q": "शुद्ध जल और रक्त का pH मान कितना है?", "a": "7.4", "type": "fc", "badge": ""}, {"q": "क्लोरो-क्षार प्रक्रिया में एनोड पर कौन सी गैस निकलती है?", "a": "क्लोरीन गैस", "type": "fc", "badge": ""}, {"q": "क्लोरो-क्षार प्रक्रिया में कैथोड पर कौन सी गैस निकलती है?", "a": "हाइड्रोजन गैस", "type": "fc", "badge": ""}, {"q": "बेकिंग सोडा को गर्म करने पर क्या प्राप्त होता है?", "a": "सोडियम कार्बोनेट", "type": "fc", "badge": ""}, {"q": "पीने के पानी को कीटाणुमुक्त करने के लिए किसका उपयोग होता है?", "a": "विरंजक चूर्ण", "type": "fc", "badge": ""}, {"q": "टूटी हड्डियों को स्थिर रखने के लिए किसका उपयोग होता है?", "a": "प्लास्टर ऑफ पेरिस", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "क्रिस्टलन का जल रखने वाले एक लवण का नाम बताइए।", "a": "नीला थोथा", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "सोडा-अम्ल अग्निशामक में किसका उपयोग किया जाता है?", "a": "सोडियम हाइड्रोजनकार्बोनेट", "type": "fc", "badge": ""}, {"q": "प्रबल अम्ल और दुर्बल क्षारक का लवण कैसा होता है?", "a": "अम्लीय", "type": "fc", "badge": ""}, {"q": "प्रबल क्षारक और दुर्बल अम्ल का लवण कैसा होता है?", "a": "क्षारकीय", "type": "fc", "badge": ""}, {"q": "खड़िया और संगमरमर किसके विविध रूप हैं?", "a": "कैल्शियम कार्बोनेट", "type": "fc", "badge": ""}, {"q": "नेटल के डंक के इलाज के लिए किस पौधे का उपयोग होता है?", "a": "डाक (Dock) पौधा", "type": "fc", "badge": ""}, {"q": "अम्ल जल में घुलकर कौन सा आयन बनाते हैं?", "a": "हाइड्रोनियम आयन ($H_{3}O^{+}$)", "type": "fc", "badge": ""}, {"q": "नीला थोथा (कॉपर सल्फेट) में क्रिस्टलन के जल के कितने अणु होते हैं?", "a": "5 अणु", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "मिल्क ऑफ मैग्नीशिया का pH मान कितना होता है?", "a": "10", "type": "fc", "badge": ""}, {"q": "अम्लराज (Aqua-regia) किन दो अम्लों का मिश्रण है?", "a": "$HCl$ और $HNO_{3}$", "type": "fc", "badge": ""}, {"q": "अम्लराज में सांद्र $HCl$ और सांद्र $HNO_{3}$ का अनुपात क्या है?", "a": "3:1", "type": "fc", "badge": ""}, {"q": "रसोई घर में स्वादिष्ट खस्ता पकोड़े बनाने के लिए क्या उपयोग होता है?", "a": "बेकिंग सोडा", "type": "fc", "badge": ""}], "3": [{"q": "क्या आप जानते हैं कि यह आपके लिए किसने तैयार किया है?", "a": "हाँ, आपके ऋषि सर", "type": "fc", "badge": "👑 Gyanu AI Special"}, {"q": "शुद्ध रूप में धातु की सतह का चमकदार होना क्या कहलाता है?", "a": "धात्विक चमक", "type": "fc", "badge": ""}, {"q": "धातुओं को पीटकर पतली चादर बनाने के गुण को क्या कहते हैं?", "a": "आघातवर्ध्यता", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "सबसे अधिक आघातवर्ध्य धातुएँ कौन सी हैं?", "a": "सोना और चाँदी", "type": "fc", "badge": ""}, {"q": "धातु को पतले तार के रूप में खींचने की क्षमता क्या कहलाती है?", "a": "तन्यता", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "सबसे अधिक तन्य धातु कौन सी है?", "a": "सोना", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "$1\\text{ g}$ सोने से लगभग कितना लंबा तार बनाया जा सकता है?", "a": "$2\\text{ km}$", "type": "fc", "badge": ""}, {"q": "ऊष्मा के सबसे अच्छे चालक कौन से हैं?", "a": "सिल्वर और कॉपर", "type": "fc", "badge": ""}, {"q": "ऊष्मा के कुचालक धातुओं के उदाहरण दें।", "a": "लेड और मरकरी", "type": "fc", "badge": ""}, {"q": "बिजली के तारों पर किस सामग्री की परत चढ़ी होती है?", "a": "$\\text{PVC}$ या रबड़", "type": "fc", "badge": ""}, {"q": "कठोर सतह से टकराकर आवाज़ उत्पन्न करने वाली धातुएँ क्या कहलाती हैं?", "a": "ध्वानिक (सोनोरस)", "type": "fc", "badge": ""}, {"q": "द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन सी है?", "a": "मरकरी (पारा)", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "हथेली पर रखने पर पिघलने वाली धातुएँ कौन सी हैं?", "a": "गैलियम और सीज़ियम", "type": "fc", "badge": ""}, {"q": "चमकीली अधातु कौन सी है?", "a": "आयोडीन", "type": "fc", "badge": ""}, {"q": "प्रकृति का सबसे कठोर पदार्थ कौन सा है?", "a": "हीरा", "type": "fc", "badge": ""}, {"q": "विद्युत की सुचालक अधातु कौन सी है?", "a": "ग्रेफाइट", "type": "fc", "badge": ""}, {"q": "चाकू से आसानी से काटी जा सकने वाली धातुएँ कौन सी हैं?", "a": "सोडियम, पोटैशियम, लीथियम", "type": "fc", "badge": ""}, {"q": "अधिकतर अधातुएँ जल में घुलकर कैसा विलयन बनाती हैं?", "a": "अम्लीय", "type": "fc", "badge": ""}, {"q": "धातुएँ ऑक्सीजन के साथ मिलकर क्या बनाती हैं?", "a": "धातु ऑक्साइड", "type": "fc", "badge": ""}, {"q": "कॉपर को वायु में गर्म करने पर बने काले रंग के पदार्थ का नाम क्या है?", "a": "कॉपर ($\\text{II}$) ऑक्साइड", "type": "fc", "badge": ""}, {"q": "अम्ल और क्षारक दोनों से अभिक्रिया करने वाले ऑक्साइड क्या कहलाते हैं?", "a": "उभयधर्मी ऑक्साइड", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "किन्हीं दो उभयधर्मी ऑक्साइडों के सूत्र लिखिए।", "a": "$Al_{2}O_{3}$ और $ZnO$", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "सोडियम और पोटैशियम को किसमें डुबोकर रखा जाता है?", "a": "किरोसिन तेल", "type": "fc", "badge": ""}, {"q": "ऐलुमिनियम पर मोटी ऑक्साइड की परत बनाने की प्रक्रिया क्या है?", "a": "ऐनोडीकरण", "type": "fc", "badge": ""}, {"q": "धातु और जल की अभिक्रिया से कौन सी गैस निकलती है?", "a": "हाइड्रोजन गैस", "type": "fc", "badge": ""}, {"q": "कौन सी धातुएँ ठंडे जल के साथ तेज़ी से अभिक्रिया करती हैं?", "a": "सोडियम और पोटैशियम", "type": "fc", "badge": ""}, {"q": "जल के साथ अभिक्रिया करने पर कैल्सियम क्यों तैरने लगता है?", "a": "$H_{2}$ बुलबुले चिपकने से", "type": "fc", "badge": ""}, {"q": "मैग्नीशियम किस प्रकार के जल के साथ अभिक्रिया करता है?", "a": "गर्म जल", "type": "fc", "badge": ""}, {"q": "भाप के साथ अभिक्रिया करने वाली धातुओं के नाम बताएँ।", "a": "ऐलुमिनियम, आयरन, जिंक", "type": "fc", "badge": ""}, {"q": "जल के साथ बिल्कुल अभिक्रिया न करने वाली धातुएँ कौन सी हैं?", "a": "लेड, कॉपर, सिल्वर", "type": "fc", "badge": ""}, {"q": "धातु और तनु अम्ल की क्रिया से क्या प्राप्त होता है?", "a": "लवण और हाइड्रोजन", "type": "fc", "badge": ""}, {"q": "किस अम्ल के साथ अभिक्रिया करने पर हाइड्रोजन गैस उत्सर्जित नहीं होती?", "a": "नाइट्रिक अम्ल ($HNO_{3}$)", "type": "fc", "badge": ""}, {"q": "एक्वा रेजिया में सांद्र $HCl$ और सांद्र $HNO_{3}$ का अनुपात क्या है?", "a": "$3:1$", "type": "fc", "badge": ""}, {"q": "गोल्ड और प्लैटिनम को गलाने में समर्थ मिश्रण का नाम क्या है?", "a": "एक्वा रेजिया", "type": "fc", "badge": ""}, {"q": "अधिक अभिक्रियाशील धातु द्वारा कम अभिक्रियाशील धातु को हटाना क्या कहलाता है?", "a": "विस्थापन अभिक्रिया", "type": "fc", "badge": ""}, {"q": "धातुओं की क्रियाशीलता को अवरोही क्रम में व्यवस्थित सूची क्या है?", "a": "सक्रियता श्रेणी", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "सक्रियता श्रेणी में सबसे ऊपर स्थित धातु कौन सी है?", "a": "पोटैशियम ($K$)", "type": "fc", "badge": ""}, {"q": "विपरीत आवेशित आयनों के आकर्षण से बने यौगिक क्या कहलाते हैं?", "a": "आयनिक यौगिक", "type": "fc", "badge": ""}, {"q": "आयनिक यौगिकों के गलनांक और क्वथनांक कैसे होते हैं?", "a": "बहुत उच्च", "type": "fc", "badge": ""}, {"q": "आयनिक यौगिक सामान्यतः किस विलायक में घुलनशील होते हैं?", "a": "जल में", "type": "fc", "badge": ""}, {"q": "आयनिक यौगिक किस अवस्था में विद्युत का चालन करते हैं?", "a": "गलित अवस्था", "type": "fc", "badge": ""}, {"q": "पृथ्वी से खनिज अयस्कों में उपस्थित अशुद्धियाँ क्या कहलाती हैं?", "a": "गैंग", "type": "fc", "badge": ""}, {"q": "सल्फाइड अयस्क को वायु की उपस्थिति में गर्म करना क्या कहलाता है?", "a": "भर्जन", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "कार्बोनेट अयस्क को सीमित वायु में गर्म करना क्या कहलाता है?", "a": "निस्तापन", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "आयरन ($\\text{III}$) ऑक्साइड और ऐलुमिनियम की अभिक्रिया क्या कहलाती है?", "a": "थर्मिट अभिक्रिया", "type": "fc", "badge": "🏆 Board Exam 2024, 2025"}, {"q": "थर्मिट अभिक्रिया का मुख्य उपयोग क्या है?", "a": "रेल पटरी जोड़ना", "type": "fc", "badge": "🏆 Board Exam 2024, 2025"}, {"q": "उच्च अभिक्रियाशील धातुओं का निष्कर्षण किस विधि से होता है?", "a": "विद्युत अपघटनी अपचयन", "type": "fc", "badge": ""}, {"q": "विद्युत अपघटनी परिष्करण में अशुद्ध धातु को क्या बनाया जाता है?", "a": "ऐनोड", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "विद्युत अपघटनी परिष्करण में ऐनोड के नीचे जमा अशुद्धियाँ क्या हैं?", "a": "ऐनोड पंक", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "लोहे को जंग से बचाने के लिए उस पर जस्ते की परत चढ़ाना क्या है?", "a": "यशदलेपन (गैल्वेनीकरण)", "type": "fc", "badge": ""}, {"q": "दो या दो से अधिक धातुओं के समांगी मिश्रण को क्या कहते हैं?", "a": "मिश्रधातु", "type": "fc", "badge": ""}, {"q": "शुद्ध लोहे में कठोरता लाने के लिए क्या मिलाया जाता है?", "a": "कार्बन ($0.05\\%$ लगभग)", "type": "fc", "badge": ""}, {"q": "स्टेनलेस इस्पात में लोहे के साथ क्या मिलाया जाता है?", "a": "निकैल और क्रोमियम", "type": "fc", "badge": ""}, {"q": "यदि मिश्रधातु में एक धातु पारद (मरकरी) हो, तो उसे क्या कहते हैं?", "a": "अमलगम", "type": "fc", "badge": ""}, {"q": "पीतल किन धातुओं की मिश्रधातु है?", "a": "कॉपर और जिंक", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "काँसा (ब्रोंज) किन धातुओं का मिश्रण है?", "a": "कॉपर और टिन", "type": "fc", "badge": ""}, {"q": "विद्युत तारों की वेल्डिंग के लिए प्रयुक्त मिश्रधातु कौन सी है?", "a": "सोल्डर", "type": "fc", "badge": ""}, {"q": "शुद्ध सोने की शुद्धता कितने कैरट होती है?", "a": "$24$ कैरट", "type": "fc", "badge": ""}, {"q": "आभूषण बनाने के लिए सामान्यतः कितने कैरट सोने का उपयोग होता है?", "a": "$22$ कैरट", "type": "fc", "badge": ""}, {"q": "कुतुब मीनार के पास स्थित प्रसिद्ध लौह स्तंभ की ऊँचाई कितनी है?", "a": "$8\\text{ m}$", "type": "fc", "badge": ""}, {"q": "लोहे पर जंग लगने के लिए किन दो परिस्थितियों का होना आवश्यक है?", "a": "वायु और नमी", "type": "fc", "badge": ""}, {"q": "सिनाबार किस धातु का अयस्क है?", "a": "मरकरी (पारा)", "type": "fc", "badge": ""}, {"q": "अयस्क से धातु प्राप्त करने का वैज्ञानिक प्रक्रम क्या कहलाता है?", "a": "धातुकर्म", "type": "fc", "badge": ""}, {"q": "विद्युत अपघटनी परिष्करण में शुद्ध धातु कहाँ निक्षेपित होती है?", "a": "कैथोड पर", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "सोना प्रकृति में किस अवस्था में पाया जाता है?", "a": "स्वतंत्र अवस्था", "type": "fc", "badge": ""}], "4": [{"q": "क्या आप जानते हैं कि यह आपके लिए किसने तैयार किया है?", "a": "हाँ, आपके ऋषि सर", "type": "fc", "badge": "👑 Gyanu AI Special"}, {"q": "कार्बन की परमाणु संख्या क्या है?", "a": "6", "type": "fc", "badge": ""}, {"q": "कार्बन के बाहरी कोश में कितने इलेक्ट्रॉन होते हैं?", "a": "4", "type": "fc", "badge": ""}, {"q": "कार्बन के यौगिकों में किस प्रकार का आबंध पाया जाता है?", "a": "सहसंयोजी आबंध", "type": "fc", "badge": ""}, {"q": "कार्बन के स्वयं के साथ आबंध बनाने के गुण को क्या कहते हैं?", "a": "शृंखलन (Catenation)", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "प्रकृति में पाया जाने वाला सर्वाधिक कठोर पदार्थ कौन सा है?", "a": "हीरा", "type": "fc", "badge": ""}, {"q": "कार्बन का कौन सा अपररूप विद्युत का सुचालक है?", "a": "ग्रेफाइट", "type": "fc", "badge": ""}, {"q": "फुटबॉल के आकार में व्यवस्थित कार्बन परमाणु क्या कहलाते हैं?", "a": "फुलेरीन ($C_{60}$)", "type": "fc", "badge": ""}, {"q": "हाइड्रोजन के अणु ($H_2$) में कितने आबंध होते हैं?", "a": "एकल आबंध", "type": "fc", "badge": ""}, {"q": "नाइट्रोजन के अणु ($N_2$) में किस प्रकार का आबंध होता है?", "a": "त्रि-आबंध", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "ऑक्सीजन के अणु ($O_2$) में कितने आबंध पाए जाते हैं?", "a": "दोहरा आबंध", "type": "fc", "badge": ""}, {"q": "मेथेन का आणविक सूत्र क्या है?", "a": "$CH_4$", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "एथेन का आणविक सूत्र क्या है?", "a": "$C_2H_6$", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "प्रयोगशाला में यूरिया का निर्माण सर्वप्रथम किसने किया?", "a": "फ्रेडरिक वोहलर", "type": "fc", "badge": ""}, {"q": "केवल एकल आबंध वाले कार्बन यौगिक क्या कहलाते हैं?", "a": "संतृप्त यौगिक", "type": "fc", "badge": ""}, {"q": "द्वि-आबंध या त्रि-आबंध वाले कार्बन यौगिक क्या कहलाते हैं?", "a": "असंतृप्त यौगिक", "type": "fc", "badge": ""}, {"q": "संतृप्त हाइड्रोकार्बन श्रेणी को क्या कहा जाता है?", "a": "एल्केन", "type": "fc", "badge": ""}, {"q": "द्वि-आबंध वाले असंतृप्त हाइड्रोकार्बन क्या कहलाते हैं?", "a": "एल्कीन", "type": "fc", "badge": ""}, {"q": "त्रि-आबंध वाले असंतृप्त हाइड्रोकार्बन क्या कहलाते हैं?", "a": "एल्काइन", "type": "fc", "badge": ""}, {"q": "एल्केन का सामान्य सूत्र क्या है?", "a": "$C_nH_{2n+2}$", "type": "fc", "badge": ""}, {"q": "एल्कीन का सामान्य सूत्र क्या है?", "a": "$C_nH_{2n}$", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "एल्काइन का सामान्य सूत्र क्या है?", "a": "$C_nH_{2n-2}$", "type": "fc", "badge": ""}, {"q": "समान आणविक सूत्र लेकिन विभिन्न संरचनाओं वाले यौगिक क्या कहलाते हैं?", "a": "संरचनात्मक समावयवन", "type": "fc", "badge": ""}, {"q": "बेंजीन का आणविक सूत्र क्या है?", "a": "$C_6H_6$", "type": "fc", "badge": ""}, {"q": "एल्कोहल का प्रकार्यात्मक समूह क्या है?", "a": "$-OH$", "type": "fc", "badge": ""}, {"q": "एल्डिहाइड का प्रकार्यात्मक समूह क्या है?", "a": "$-CHO$", "type": "fc", "badge": ""}, {"q": "कीटोन का प्रकार्यात्मक समूह क्या है?", "a": "$>C=O$", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "कार्बोक्सिलिक अम्ल का प्रकार्यात्मक समूह क्या है?", "a": "$-COOH$", "type": "fc", "badge": ""}, {"q": "समजातीय श्रेणी के उत्तरोत्तर सदस्यों के बीच क्या अंतर होता है?", "a": "$-CH_2-$ इकाई", "type": "fc", "badge": ""}, {"q": "कार्बन का परमाणु द्रव्यमान क्या है?", "a": "$12 u$", "type": "fc", "badge": ""}, {"q": "दहन पर कार्बन यौगिक कौन सी गैस उत्पन्न करते हैं?", "a": "कार्बन डाइऑक्साइड", "type": "fc", "badge": ""}, {"q": "साबुन के अणुओं में जल में विलेय सिरे को क्या कहते हैं?", "a": "जलरागी सिरा", "type": "fc", "badge": ""}, {"q": "साबुन के अणुओं में हाइड्रोकार्बन में विलेय सिरे को क्या कहते हैं?", "a": "जलविरागी सिरा", "type": "fc", "badge": ""}, {"q": "साबुन के अणुओं के गुच्छों की संरचना को क्या कहा जाता है?", "a": "मिसेल (Micelle)", "type": "fc", "badge": "🏆 Board Exam 2024, 2025"}, {"q": "कठोर जल में साबुन द्वारा दही जैसा पदार्थ क्यों बनता है?", "a": "$Ca$ एवं $Mg$ लवणों के कारण", "type": "fc", "badge": ""}, {"q": "असंतृप्त कार्बन यौगिक किस प्रकार की ज्वाला के साथ जलते हैं?", "a": "पीली एवं कज्जली ज्वाला", "type": "fc", "badge": ""}, {"q": "संतृप्त हाइड्रोकार्बन सामान्यतः किस प्रकार की ज्वाला के साथ जलते हैं?", "a": "स्वच्छ नीली ज्वाला", "type": "fc", "badge": ""}, {"q": "वनस्पति तेलों का हाइड्रोजनीकरण क्या बनाने में होता है?", "a": "वनस्पति घी", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "एल्कोहल के नामकरण के लिए किस अनुलग्न का उपयोग होता है?", "a": "-ऑल (-ol)", "type": "fc", "badge": ""}, {"q": "कीटोन के नामकरण के लिए किस अनुलग्न का उपयोग होता है?", "a": "-ओन (-one)", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "एथेनॉल में कौन सा जहरीला पदार्थ मिलाकर उसे विकृत बनाया जाता है?", "a": "मेथेनॉल", "type": "fc", "badge": ""}, {"q": "कठोर जल में भी प्रभावी रहने वाले यौगिक क्या कहलाते हैं?", "a": "अपमार्जक (Detergents)", "type": "fc", "badge": ""}, {"q": "प्रोपेन का आणविक सूत्र क्या है?", "a": "$C_3H_8$", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "ब्युटेन का आणविक सूत्र क्या है?", "a": "$C_4H_{10}$", "type": "fc", "badge": ""}, {"q": "एल्काइनों के प्रथम सदस्य का नाम क्या है?", "a": "एथाइन", "type": "fc", "badge": ""}, {"q": "साइक्लोहेक्सेन का आणविक सूत्र क्या है?", "a": "$C_6H_{12}$", "type": "fc", "badge": ""}, {"q": "जीवाश्मी ईंधन के उदाहरण क्या हैं?", "a": "कोयला तथा पेट्रोलियम", "type": "fc", "badge": ""}, {"q": "कार्बन डाइऑक्साइड की इलेक्ट्रॉन बिंदु संरचना में कितने आबंध होते हैं?", "a": "दो द्वि-आबंध", "type": "fc", "badge": ""}, {"q": "ग्रेफाइट की संरचना किस प्रकार की होती है?", "a": "षट्कोणीय", "type": "fc", "badge": ""}, {"q": "साबुन के घोल का बादल जैसा दिखना किसके कारण है?", "a": "प्रकाश का प्रकीर्णन", "type": "fc", "badge": ""}, {"q": "अपमार्जक सामान्यतः लंबी कार्बन शृंखला वाले कौन से लवण होते हैं?", "a": "अमोनियम या सल्फोनिक", "type": "fc", "badge": ""}, {"q": "संयोजकता के आधार पर कार्बन कैसा तत्व है?", "a": "चतुःसंयोजक", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "यौगिक $CH_3Cl$ में कौन सा विषम परमाणु उपस्थित है?", "a": "क्लोरीन", "type": "fc", "badge": ""}, {"q": "क्या मेथेनॉल पीने योग्य होता है?", "a": "नहीं, यह जहरीला है", "type": "fc", "badge": ""}, {"q": "एथेनॉइक अम्ल का अनुलग्न क्या है?", "a": "-ओइक अम्ल", "type": "fc", "badge": ""}], "5": [{"q": "क्या आप जानते हैं कि यह आपके लिए किसने तैयार किया है?", "a": "हाँ, आपके ऋषि सर", "type": "fc", "badge": "👑 Gyanu AI Special"}, {"q": "वे सभी प्रक्रम जो सम्मिलित रूप से अनुरक्षण का कार्य करते हैं?", "a": "जैव प्रक्रम", "type": "fc", "badge": ""}, {"q": "ऊर्जा के स्रोत को शरीर के अंदर लेने का प्रक्रम?", "a": "पोषण", "type": "fc", "badge": ""}, {"q": "पृथ्वी पर जीवन किस आधार वाले अणुओं पर निर्भर है?", "a": "कार्बन आधारित", "type": "fc", "badge": ""}, {"q": "खाद्य स्रोत के विखंडन में ऑक्सीजन का उपयोग क्या कहलाता है?", "a": "श्वसन", "type": "fc", "badge": ""}, {"q": "अपशिष्ट उत्पादों को शरीर से बाहर निकालने का प्रक्रम?", "a": "उत्सर्जन", "type": "fc", "badge": ""}, {"q": "जटिल पदार्थों को सरल पदार्थों में खंडित करने वाले जैव-उत्प्रेरक?", "a": "एंजाइम", "type": "fc", "badge": ""}, {"q": "अकार्बनिक स्रोतों से $CO_{2}$ तथा जल प्राप्त करने वाले जीव?", "a": "स्वपोषी जीव", "type": "fc", "badge": ""}, {"q": "स्वपोषी पोषण का मुख्य उदाहरण क्या है?", "a": "हरे पौधे", "type": "fc", "badge": ""}, {"q": "पौधों में कार्बोहाइड्रेट किस रूप में संचित होता है?", "a": "मंड (Starch)", "type": "fc", "badge": ""}, {"q": "मानव शरीर में ऊर्जा किस रूप में संचित होती है?", "a": "ग्लाइकोजन", "type": "fc", "badge": ""}, {"q": "क्लोरोफिल का मुख्य कार्य क्या है?", "a": "प्रकाश ऊर्जा अवशोषित करना", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "पत्ती की सतह पर मौजूद सूक्ष्म छिद्र क्या कहलाते हैं?", "a": "रंध्र (Stomata)", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "रंध्रों का खुलना और बंद होना किसका कार्य है?", "a": "द्वार कोशिकाएँ", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "प्रकाश संश्लेषण के लिए कौन-सी गैस अनिवार्य है?", "a": "कार्बन डाइऑक्साइड", "type": "fc", "badge": ""}, {"q": "प्रोटीन संश्लेषण के लिए आवश्यक तत्व कौन-सा है?", "a": "नाइट्रोजन", "type": "fc", "badge": ""}, {"q": "कवक (जैसे मशरूम) में पोषण की विधि क्या है?", "a": "विषमपोषी पोषण", "type": "fc", "badge": ""}, {"q": "अमीबा भोजन को किसकी मदद से ग्रहण करता है?", "a": "पादाभ (कूटपाद)", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "अमीबा में भोजन का पाचन कहाँ होता है?", "a": "खाद्य रिक्तिका", "type": "fc", "badge": ""}, {"q": "लार में मौजूद एंजाइम का नाम क्या है?", "a": "लार एमिलेस", "type": "fc", "badge": ""}, {"q": "लार एमिलेस मंड को किसमें परिवर्तित करता है?", "a": "सरल शर्करा", "type": "fc", "badge": ""}, {"q": "आहार नली में भोजन की नियमित गति क्या कहलाती है?", "a": "क्रमाकुंचक गति", "type": "fc", "badge": ""}, {"q": "आमाशय में प्रोटीन पाचक एंजाइम कौन-सा है?", "a": "पेप्सिन", "type": "fc", "badge": ""}, {"q": "आमाशय की भित्ति की अम्ल से रक्षा कौन करता है?", "a": "श्लेष्मा (Mucus)", "type": "fc", "badge": ""}, {"q": "आहारनाल का सबसे लंबा भाग कौन-सा है?", "a": "क्षुद्रांत्र (छोटी आँत)", "type": "fc", "badge": ""}, {"q": "शाकाहारियों को सेल्युलोज पचाने के लिए कैसी क्षुद्रांत्र चाहिए?", "a": "लंबी", "type": "fc", "badge": ""}, {"q": "क्षुद्रांत्र में वसा का इमल्सीकरण कौन करता है?", "a": "पित्त लवण", "type": "fc", "badge": ""}, {"q": "अग्न्याशय से निकलने वाला प्रोटीन पाचक एंजाइम?", "a": "ट्रिप्सिन", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "क्षुद्रांत्र में अवशोषण की सतह बढ़ाने वाले प्रवर्ध?", "a": "दीर्घरोम (Villi)", "type": "fc", "badge": ""}, {"q": "ग्लूकोज का पायरुवेट में विखंडन कहाँ होता है?", "a": "कोशिकाद्रव्य", "type": "fc", "badge": ""}, {"q": "ऑक्सीजन की अनुपस्थिति में होने वाला श्वसन?", "a": "अवायवीय श्वसन", "type": "fc", "badge": ""}, {"q": "यीस्ट में किण्वन के दौरान क्या बनता है?", "a": "इथेनॉल और $CO_{2}$", "type": "fc", "badge": ""}, {"q": "कोशिकीय श्वसन द्वारा ऊर्जा किस अणु के रूप में बनती है?", "a": "$ATP$", "type": "fc", "badge": ""}, {"q": "माइटोकॉन्ड्रिया में पायरुवेट के विखंडन से क्या प्राप्त होता है?", "a": "$CO_{2}$, जल, ऊर्जा", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "मांसपेशियों में अचानक ऐंठन किस अम्ल के कारण होती है?", "a": "लैक्टिक अम्ल", "type": "fc", "badge": ""}, {"q": "जलीय जीवों की श्वसन दर स्थलीय जीवों से कैसी होती है?", "a": "द्रुत (तेज)", "type": "fc", "badge": ""}, {"q": "मछली श्वसन के लिए किसका उपयोग करती है?", "a": "क्लोम (Gills)", "type": "fc", "badge": ""}, {"q": "मानव श्वसन तंत्र में गैसों का विनिमय कहाँ होता है?", "a": "कूपिका (Alveoli)", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "रुधिर में ऑक्सीजन का वहन कौन करता है?", "a": "लाल रुधिर कणिकाएँ", "type": "fc", "badge": ""}, {"q": "मानव में श्वसन वर्णक का नाम क्या है?", "a": "हीमोग्लोबिन", "type": "fc", "badge": ""}, {"q": "रुधिर का तरल माध्यम क्या कहलाता है?", "a": "प्लाज्मा", "type": "fc", "badge": ""}, {"q": "हृदय का कौन-सा कोष्ठ ऑक्सीजन प्रचुर रुधिर प्राप्त करता है?", "a": "बायाँ अलिंद", "type": "fc", "badge": ""}, {"q": "रुधिर को शरीर के अंगों तक पंप करने वाला कोष्ठ?", "a": "निलय", "type": "fc", "badge": ""}, {"q": "रुधिर वाहिकाएं जो रुधिर को हृदय से दूर ले जाती हैं?", "a": "धमनी", "type": "fc", "badge": ""}, {"q": "कौन-सी वाहिकाएं रुधिर को अंगों से हृदय की ओर लाती हैं?", "a": "शिरा", "type": "fc", "badge": ""}, {"q": "रुधिर के थक्के बनाने में मदद करने वाली कोशिकाएं?", "a": "प्लेटलेट्स", "type": "fc", "badge": ""}, {"q": "रक्तचाप मापने वाले यंत्र का नाम क्या है?", "a": "स्फाइग्नोमैनोमीटर", "type": "fc", "badge": ""}, {"q": "पादपों में जल का वहन कौन-सा ऊतक करता है?", "a": "जाइलम", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "पादपों में भोजन का स्थानांतरण कौन करता है?", "a": "फ्लोएम", "type": "fc", "badge": "🏆 Board Exam 2025"}, {"q": "पत्तियों से जल का वाष्प के रूप में निकलना?", "a": "वाष्पोत्सर्जन", "type": "fc", "badge": ""}, {"q": "फ्लोएम में स्थानांतरण के लिए किसकी ऊर्जा चाहिए?", "a": "$ATP$", "type": "fc", "badge": ""}, {"q": "मानव उत्सर्जन तंत्र की मुख्य इकाई क्या है?", "a": "वृक्काणु (Nephron)", "type": "fc", "badge": "🏆 Board Exam 2024, 2026"}, {"q": "वृक्क में छना हुआ मूत्र कहाँ एकत्रित होता है?", "a": "मूत्राशय", "type": "fc", "badge": ""}, {"q": "रुधिर से यूरिया अलग करने का कार्य कौन करता है?", "a": "वृक्क (Kidney)", "type": "fc", "badge": "🏆 Board Exam 2026"}, {"q": "कृत्रिम वृक्क द्वारा नाइट्रोजन अपशिष्ट हटाने का प्रक्रम?", "a": "अपोहन (Dialysis)", "type": "fc", "badge": "🏆 Board Exam 2024"}, {"q": "पादप अतिरिक्त जल से कैसे छुटकारा पाते हैं?", "a": "वाष्पोत्सर्जन द्वारा", "type": "fc", "badge": ""}, {"q": "पुराने जाइलम में अपशिष्ट किस रूप में संचित होते हैं?", "a": "रेजिन तथा गोंद", "type": "fc", "badge": ""}, {"q": "लार ग्रंथियों से निकलने वाला रस?", "a": "लार (Saliva)", "type": "fc", "badge": ""}, {"q": "अग्न्याशय से निकलने वाला वसा पाचक एंजाइम?", "a": "लाइपेज", "type": "fc", "badge": ""}, {"q": "पायरुवेट में कितने कार्बन अणु होते हैं?", "a": "तीन", "type": "fc", "badge": ""}, {"q": "ग्लूकोज में कितने कार्बन अणु होते हैं?", "a": "छह", "type": "fc", "badge": ""}, {"q": "कूपिकाओं की सतह का अनुमानित क्षेत्रफल?", "a": "80 वर्ग मीटर", "type": "fc", "badge": ""}, {"q": "धूम्रपान से नष्ट होने वाली बालों जैसी संरचनाएं?", "a": "सिलिया", "type": "fc", "badge": ""}, {"q": "मछली में जल से ऑक्सीजन कौन लेता है?", "a": "रुधिर (Gills में)", "type": "fc", "badge": ""}, {"q": "अमरबेल किस प्रकार के पोषण का उदाहरण है?", "a": "परजीवी पोषण", "type": "fc", "badge": ""}]};
+    const masterQAData = {"1": [{"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "वायु में जलाने से पहले मैग्नीशियम रिबन को साफ़ क्यों किया जाता है?", "a": "मैग्नीशियम नम वायु से क्रिया कर अपनी सतह पर मैग्नीशियम ऑक्साइड ($MgO$) की अक्रिय परत बना लेता है जो जलने में बाधा डालती है। इसे रेगमाल से रगड़कर साफ़ किया जाता है ताकि शुद्ध धातु आसानी से जल सके।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "किसी पदार्थ 'X' के विलयन का उपयोग सफ़ेदी करने के लिए होता है: (i) पदार्थ 'X' का नाम व सूत्र (ii) जल के साथ अभिक्रिया लिखिए।", "a": "(i) पदार्थ 'X': कैल्सियम ऑक्साइड (बिना बुझा चूना), सूत्र: $CaO$<br>(ii) जल से क्रिया: $CaO(s) + H_2O(l) \\rightarrow Ca(OH)_2(aq) + \\text{ऊष्मा}$ (बुझा हुआ चूना)"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "जल के विद्युत अपघटन में एक परखनली में एकत्रित गैस की मात्रा दूसरी से दोगुनी क्यों है? उस गैस का नाम बताइए।", "a": "गैस का नाम: हाइड्रोजन ($H_2$)। जल ($2H_2O \\rightarrow 2H_2 + O_2$) में हाइड्रोजन और ऑक्सीजन का आयतन अनुपात $2:1$ होता है, इसलिए कैथोड पर हाइड्रोजन गैस ऑक्सीजन से दोगुनी एकत्रित होती है।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "जब लोहे की कील को कॉपर सल्फेट के विलयन में डुबोया जाता है तो विलयन का रंग क्यों बदल जाता है?", "a": "लोहा ($Fe$), कॉपर ($Cu$) से अधिक क्रियाशील है। यह नीले कॉपर सल्फेट ($CuSO_4$) से कॉपर को विस्थापित कर हल्के हरे रंग का फेरस सल्फेट ($FeSO_4$) बना देता है:<br>$Fe(s) + CuSO_4(aq) \\rightarrow FeSO_4(aq) + Cu(s)$"}, {"cat": "🧪 क्रियाकलाप प्रश्न (Activity 1.5)", "isPYQ": false, "q": "फेरस सल्फेट क्रिस्टल को गर्म करने पर क्या प्रेक्षण प्राप्त होते हैं?", "a": "गर्म करने पर हरा रंग बदलकर श्वेत और फिर लाल-भूरा ($Fe_2O_3$) हो जाता है तथा तीक्ष्ण गंध वाली $SO_2$ व $SO_3$ गैसें निकलती हैं:<br>$2FeSO_4(s) \\xrightarrow{\\Delta} Fe_2O_3(s) + SO_2(g) + SO_3(g)$"}, {"cat": "🧪 क्रियाकलाप प्रश्न (Activity 1.8)", "isPYQ": false, "q": "सूर्य के प्रकाश में सिल्वर क्लोराइड का रंग धूसर (grey) क्यों हो जाता है? इसका उपयोग किसमें होता है?", "a": "श्वेत सिल्वर क्लोराइड सूर्य के प्रकाश में वियोजित होकर सिल्वर (धूसर रंग) व क्लोरीन बनाता है: $2AgCl(s) \\rightarrow 2Ag(s) + Cl_2(g)$। इसका उपयोग श्याम-श्वेत (Black & White) फ़ोटोग्राफ़ी में होता है।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "संतुलित रासायनिक समीकरण क्या है? रासायनिक समीकरण को संतुलित करना क्यों आवश्यक है?", "a": "जिस समीकरण में तीर के दोनों ओर प्रत्येक तत्व के परमाणुओं की संख्या समान हो, उसे संतुलित समीकरण कहते हैं। द्रव्यमान संरक्षण के नियम (द्रव्यमान का न सृजन होता है न विनाश) का पालन करने हेतु इसे संतुलित करना आवश्यक है।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "ऊष्माक्षेपी एवं ऊष्माशोषी अभिक्रिया का क्या अर्थ है? उदाहरण दीजिए।", "a": "• ऊष्माक्षेपी: उत्पाद के साथ ऊष्मा भी उत्पन्न होती है (उदा. $CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O + \\text{ऊष्मा}$)।<br>• ऊष्माशोषी: अभिकारकों को तोड़ने में ऊष्मा अवशोषित होती है (उदा. $CaCO_3 + \\text{ऊष्मा} \\rightarrow CaO + CO_2$)।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "श्वसन को ऊष्माक्षेपी अभिक्रिया क्यों कहते हैं?", "a": "कोशिकाओं में ग्लूकोज ऑक्सीजन से मिलकर ऑक्सीकृत होता है और ऊर्जा मुक्त करता है:<br>$C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{ऊर्जा}$"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "विस्थापन एवं द्विविस्थापन अभिक्रियाओं में क्या अंतर है?", "a": "• विस्थापन: अधिक क्रियाशील तत्व कम क्रियाशील तत्व को उसके लवण से हटाता है ($Zn + CuSO_4 \\rightarrow ZnSO_4 + Cu$)।<br>• द्विविस्थापन: अभिकारकों के बीच आयनों का आदान-प्रदान होता है ($Na_2SO_4 + BaCl_2 \\rightarrow BaSO_4\\downarrow + 2NaCl$)।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "संक्षारण व विकृतगंधिता को समझाइए तथा वसायुक्त खाद्य पदार्थों में नाइट्रोजन क्यों भरते हैं?", "a": "• संक्षारण: वायु व नमी से धातु का धीरे-धीरे नष्ट होना (लोहे पर जंग)।<br>• विकृतगंधिता: वसा/तेल के उपचयन से स्वाद व गंध खराब होना। चिप्स की थैली में अक्रिय नाइट्रोजन गैस भरकर उपचयन रोका जाता है।"}, {"cat": "🏆 RBSE Board Exam 2026 (1 अंक)", "isPYQ": true, "q": "बिना बुझा हुआ चूना का रासायनिक सूत्र लिखिए।", "a": "$CaO$ (कैल्सियम ऑक्साइड)।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2026 (1 अंक)", "isPYQ": true, "q": "संतुलित समीकरण $Fe + H_2O \\rightarrow Fe_3O_4 + H_2$ में $Fe$ का गुणांक क्या है?", "a": "संतुलित समीकरण: $3Fe + 4H_2O \\rightarrow Fe_3O_4 + 4H_2$। अतः $Fe$ का गुणांक $3$ है।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2025 (2 अंक)", "isPYQ": true, "q": "लेड नाइट्रेट के तापन से उत्सर्जित भूरी गैस का नाम व रासायनिक समीकरण लिखिए।", "a": "उत्सर्जित भूरी गैस: नाइट्रोजन डाइऑक्साइड ($NO_2$)।<br>समीकरण: $2Pb(NO_3)_2 \\xrightarrow{\\Delta} 2PbO + 4NO_2 + O_2$"}, {"cat": "🏆 RBSE Board Exam 2026 (3 अंक)", "isPYQ": true, "q": "रासायनिक अभिक्रिया $Pb + CuCl_2 \\rightarrow [X] + Cu$ में उत्पाद $[X]$ को पहचानिए तथा वियोजन अभिक्रिया को संयोजन अभिक्रिया के विपरीत क्यों कहा जाता है?", "a": "• $[X] = PbCl_2$ (लेड क्लोराइड)।<br>• संयोजन में दो पदार्थ जुड़कर एकल उत्पाद बनाते हैं, जबकि वियोजन में एकल अभिकारक टूटकर दो या अधिक उत्पाद बनाता है, इसलिए यह संयोजन के विपरीत है।"}, {"cat": "🏆 RBSE Board Exam 2024 (4 अंक)", "isPYQ": true, "q": "अपचयन की परिभाषा लिखिए तथा कॉपर चूर्ण के उपचयन को समीकरण सहित समझाइए।", "a": "• अपचयन: किसी पदार्थ से ऑक्सीजन का ह्रास या हाइड्रोजन का योग होना अपचयन कहलाता है।<br>• चाइना डिश में कॉपर चूर्ण को गर्म करने पर उस पर काले रंग की कॉपर (II) ऑक्साइड की परत चढ़ जाती है: $2Cu + O_2 \\xrightarrow{\\Delta} 2CuO$"}], "2": [{"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "आपको तीन परखनलियाँ दी गई हैं (आसवित जल, अम्लीय व क्षारीय विलयन)। केवल लाल लिटमस पत्र से पहचान कैसे करेंगे?", "a": "1. लाल लिटमस जिस परखनली में नीला हो जाए, वह क्षारीय विलयन है।<br>2. इस नीले हो चुके लिटमस को शेष दो में डालने पर जिसमें यह पुनः लाल हो जाए, वह अम्लीय है।<br>3. जिसमें कोई रंग परिवर्तन न हो, वह आसवित जल (उदासीन) है।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "पीतल एवं ताँबे के बर्तनों में दही एवं खट्टे पदार्थ क्यों नहीं रखने चाहिए?", "a": "दही व खट्टे पदार्थों में अम्ल (जैसे लैक्टिक अम्ल) होते हैं, जो पीतल व ताँबे से क्रिया करके विषैले लवण बनाते हैं जिनसे भोजन विषाक्त हो जाता है।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "अम्ल का जलीय विलयन क्यों विद्युत का चालन करता है, जबकि ग्लूकोज़ व एल्कोहल नहीं करते?", "a": "अम्ल जल में घुलकर मुक्त हाइड्रोजन आयन ($H^+ / H_3O^+$) बनाते हैं जो विद्युत धारा का चालन करते हैं। ग्लूकोज़ और एल्कोहल आयनीकृत होकर $H^+$ आयन नहीं देते।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "शुष्क हाइड्रोक्लोरिक गैस शुष्क लिटमस पत्र के रंग को क्यों नहीं बदलती है?", "a": "जल की अनुपस्थिति में शुष्क $HCl$ गैस से $H^+$ आयन पृथक नहीं हो पाते। मुक्त $H^+$ आयन न बनने से लिटमस का रंग नहीं बदलता।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "अम्ल को तनुकृत करते समय अम्ल को जल में मिलाना चाहिए, न कि जल को अम्ल में। क्यों?", "a": "सांद्र अम्ल में जल मिलाना अत्यंत ऊष्माक्षेपी है। यदि अम्ल में जल डालें तो अचानक उत्पन्न तीव्र ऊष्मा से मिश्रण बाहर उछलकर त्वचा जला सकता है और काँच का पात्र टूट सकता है।"}, {"cat": "🧪 क्रियाकलाप प्रश्न (Activity 2.5)", "isPYQ": false, "q": "चूने के पानी में $CO_2$ प्रवाहित करने पर क्या होता है? अत्यधिक गैस प्रवाहित करने पर क्या परिवर्तन आता है?", "a": "• कम मात्रा में: अघुलनशील कैल्सियम कार्बोनेट ($CaCO_3$) बनने से पानी दूधिया हो जाता है।<br>• अधिक मात्रा में: जल में विलयशील कैल्सियम हाइड्रोजनकार्बोनेट $[Ca(HCO_3)_2]$ बनने से दूधियापन गायब हो जाता है।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "ताज़े दूध का pH 6 होता है। दही बनने पर pH में क्या परिवर्तन होगा? ग्वाला ताज़े दूध में थोड़ा बेकिंग सोडा क्यों मिलाता है?", "a": "दही बनने पर लैक्टिक अम्ल के कारण pH 6 से कम हो जाता है। ग्वाला बेकिंग सोडा मिलाकर दूध को हल्का क्षारीय कर देता है ताकि दूध जल्दी खट्टा न हो।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "प्लास्टर ऑफ पेरिस को आर्द्र-रोधी बर्तन में क्यों रखा जाना चाहिए?", "a": "POP ($CaSO_4 \\cdot \\frac{1}{2}H_2O$) नमी के संपर्क में आकर जल अवशोषित कर कठोर जिप्सम ($CaSO_4 \\cdot 2H_2O$) में बदल जाता है और जमने का गुण खो देता है।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "धोने का सोडा एवं बेकिंग सोडा के दो-दो प्रमुख उपयोग लिखिए।", "a": "• धोने का सोडा ($Na_2CO_3 \\cdot 10H_2O$): (i) काँच, साबुन व कागज़ उद्योग में (ii) जल की स्थायी कठोरता हटाने में।<br>• बेकिंग सोडा ($NaHCO_3$): (i) बेकिंग पाउडर बनाने में (ii) पेट की अम्लता दूर करने (ऐन्टैसिड) में।"}, {"cat": "🏆 RBSE Board Exam 2024 (1 अंक)", "isPYQ": true, "q": "दही (खट्टे दूध) में उपस्थित अम्ल का नाम लिखिए।", "a": "लैक्टिक अम्ल (Lactic Acid)।"}, {"cat": "🏆 RBSE Board Exam 2026 (1 अंक)", "isPYQ": true, "q": "नेटल (Nettle) के डंक में उपस्थित अम्ल का नाम लिखिए।", "a": "मेथेनॉइक अम्ल (फॉर्मिक अम्ल)।"}, {"cat": "🏆 RBSE Board Exam 2025 (3 अंक)", "isPYQ": true, "q": "क्लोर-क्षार प्रक्रिया किसे कहते हैं? रासायनिक समीकरण लिखिए।", "a": "सोडियम क्लोराइड के जलीय विलयन (लवण जल) में विद्युत प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रोक्साइड ($NaOH$), क्लोरीन ($Cl_2$) व हाइड्रोजन ($H_2$) बनाता है:<br>$2NaCl(aq) + 2H_2O(l) \\rightarrow 2NaOH(aq) + Cl_2(g) + H_2(g)$"}, {"cat": "🏆 RBSE Board Exam 2024 (3 अंक)", "isPYQ": true, "q": "प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र तथा इसकी जल के साथ अभिक्रिया का समीकरण लिखिए।", "a": "• सूत्र: $CaSO_4 \\cdot \\frac{1}{2}H_2O$ (कैल्सियम सल्फेट अर्धहाइड्रेट)<br>• जल से अभिक्रिया: $CaSO_4 \\cdot \\frac{1}{2}H_2O + 1\\frac{1}{2}H_2O \\rightarrow CaSO_4 \\cdot 2H_2O$ (जिप्सम)"}, {"cat": "🏆 RBSE Board Exam 2026 (4 अंक)", "isPYQ": true, "q": "क्रिस्टलन का जल किसे कहते हैं? नीले थोथे एवं धोने के सोडे के सूत्र लिखकर उनमें क्रिस्टलन के जल के अणुओं की संख्या बताइए।", "a": "लवण के एक सूत्र इकाई में जल के निश्चित अणुओं की संख्या को क्रिस्टलन का जल कहते हैं।<br>• नीला थोथा ($CuSO_4 \\cdot 5H_2O$): 5 अणु जल<br>• धोने का सोडा ($Na_2CO_3 \\cdot 10H_2O$): 10 अणु जल"}], "3": [{"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "आघातवर्ध्य तथा तन्य का अर्थ बताइए। सोडियम को किरोसिन में डुबोकर क्यों रखा जाता है?", "a": "• आघातवर्ध्यता: धातुओं को पीटकर पतली चादर बनाना (सोना, चाँदी)।<br>• तन्यता: धातु से पतले तार खींचना (सोना)।<br>• सोडियम हवा व नमी से तुरंत क्रिया कर आग पकड़ लेता है, इसलिए इसे किरोसिन तेल में डुबोकर रखते हैं।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "आयनिक यौगिकों का गलनांक उच्च क्यों होता है?", "a": "आयनिक यौगिकों में विपरीत आवेशित धनायनों एवं ऋणायनों के मध्य अत्यंत मजबूत स्थिर विद्युत आकर्षण बल होता है, जिसे तोड़ने के लिए बहुत अधिक ऊष्मा चाहिए।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "खाद्य पदार्थ के डिब्बों पर जिंक की बजाय टिन का लेप क्यों होता है? तथा गर्म जल का टैंक बनाने में ताँबे का उपयोग क्यों होता है?", "a": "• टिन की अपेक्षा जिंक अधिक अभिक्रियाशील है और खाद्य अम्लों से क्रिया कर सकता है।<br>• ताँबा गर्म जल या भाप से क्रिया नहीं करता, जबकि लोहा भाप से क्रिया कर जंग खा जाता है।"}, {"cat": "🏆 RBSE Board Exam 2024 (1 अंक)", "isPYQ": true, "q": "सबसे अधिक तन्य धातु का नाम लिखिए।", "a": "सोना (Gold - $Au$)।"}, {"cat": "🏆 RBSE Board Exam 2025 (1 अंक)", "isPYQ": true, "q": "कमरे के ताप पर द्रव अवस्था में पाई जाने वाली अधातु तथा मिश्रधातु पीतल के घटक लिखिए।", "a": "• द्रव अधातु: ब्रोमीन ($Br$)<br>• पीतल (Brass) के घटक: ताँबा ($Cu$) एवं जस्ता ($Zn$)"}, {"cat": "🏆 RBSE Board Exam 2026 (1 अंक)", "isPYQ": true, "q": "धातुओं $Mg, Zn$ तथा $Fe$ को उनकी अभिक्रियाशीलता के घटते क्रम में व्यवस्थित कीजिए।", "a": "$Mg > Zn > Fe$ (मैग्नीशियम > जिंक > आयरन)।"}, {"cat": "🏆 RBSE Board Exam 2025 (2 अंक)", "isPYQ": true, "q": "उभयधर्मी ऑक्साइड (Amphoteric Oxides) किसे कहते हैं? दो उदाहरण दीजिए।", "a": "ऐसे धातु ऑक्साइड जो अम्ल तथा क्षारक दोनों से अभिक्रिया करके लवण एवं जल बनाते हैं, उभयधर्मी ऑक्साइड कहलाते हैं। उदाहरण: ऐलुमिनियम ऑक्साइड ($Al_2O_3$) तथा जिंक ऑक्साइड ($ZnO$)।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2025 (2 अंक)", "isPYQ": true, "q": "थर्मिट अभिक्रिया क्या है? इसका रासायनिक समीकरण व उपयोग लिखिए।", "a": "आयरन (III) ऑक्साइड ($Fe_2O_3$) के साथ ऐलुमिनियम की अत्यधिक ऊष्माक्षेपी अभिक्रिया जिससे गलित लोहा प्राप्त होता है:<br>$Fe_2O_3(s) + 2Al(s) \\rightarrow 2Fe(l) + Al_2O_3(s) + \\text{ऊष्मा}$<br>उपयोग: रेलवे पटरियों एवं मशीनी दरारों को जोड़ने में।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2026 (3 अंक)", "isPYQ": true, "q": "भर्जन (Roasting) एवं निस्तापन (Calcination) में अंतर उदाहरण सहित स्पष्ट कीजिए।", "a": "• भर्जन: सल्फाइड अयस्क को वायु की उपस्थिति में अधिक ताप पर गर्म कर ऑक्साइड में बदलना ($2ZnS + 3O_2 \\xrightarrow{\\Delta} 2ZnO + 2SO_2$)।<br>• निस्तापन: कार्बोनेट अयस्क को सीमित वायु में गर्म कर ऑक्साइड में बदलना ($ZnCO_3 \\xrightarrow{\\Delta} ZnO + CO_2$)।"}], "4": [{"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "पेन्टेन ($C_5H_{12}$) के कितने संरचनात्मक समावयव होते हैं? तथा एथेनॉल से एथेनॉइक अम्ल में परिवर्तन को ऑक्सीकरण क्यों कहते हैं?", "a": "• पेन्टेन के 3 समावयव होते हैं: n-पेन्टेन, आइसोपेन्टेन और नियोपेन्टेन।<br>• क्षारीय $KMnO_4$ की उपस्थिति में एथेनॉल में ऑक्सीजन जुड़ता है ($CH_3CH_2OH + 2[O] \\rightarrow CH_3COOH + H_2O$), अतः यह ऑक्सीकरण है।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "प्रयोग द्वारा आप एल्कोहल एवं कार्बोक्सिलिक अम्ल में कैसे अंतर कर सकते हैं?", "a": "सोडियम हाइड्रोजनकार्बोनेट ($NaHCO_3$) परीक्षण: कार्बोक्सिलिक अम्ल में $NaHCO_3$ मिलाने पर तीव्र बुदबुदाहट के साथ $CO_2$ गैस निकलती है, जबकि एल्कोहल कोई अभिक्रिया नहीं देता।"}, {"cat": "🧪 क्रियाकलाप प्रश्न (Activities)", "isPYQ": false, "q": "एस्टरीकरण (Esterification) एवं साबुनीकरण (Saponification) अभिक्रिया समीकरण सहित समझाइए।", "a": "• एस्टरीकरण: अम्ल की उपस्थिति में एथेनॉइक अम्ल व एथेनॉल मिलकर मीठी फलों जैसी गंध वाला एस्टर बनाते हैं ($CH_3COOH + C_2H_5OH \\rightarrow CH_3COOC_2H_5 + H_2O$)।<br>• साबुनीकरण: एस्टर की $NaOH$ से क्रिया द्वारा साबुन बनने की प्रक्रिया ($CH_3COOC_2H_5 + NaOH \\rightarrow C_2H_5OH + CH_3COONa$)।"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "समजातीय श्रेणी (Homologous Series) क्या है?", "a": "समान प्रकार्यात्मक समूह वाले यौगिकों की ऐसी श्रेणी जिनमें दो क्रमागत सदस्यों के बीच $-CH_2-$ इकाई तथा $14\\text{ u}$ आणविक द्रव्यमान का अंतर होता है।"}, {"cat": "🏆 RBSE Board Exam 2024 (1 अंक)", "isPYQ": true, "q": "एथेन ($C_2H_6$) के एक अणु में सहसंयोजक आबंधों की संख्या कितनी होती है?", "a": "7 सहसंयोजक आबंध।"}, {"cat": "🏆 RBSE Board Exam 2025 (1 अंक)", "isPYQ": true, "q": "प्रोपेन ($C_3H_8$) में सहसंयोजक आबंधों की संख्या तथा कीटोन का प्रकार्यात्मक समूह लिखिए।", "a": "• प्रोपेन में आबंध = 10 सहसंयोजक आबंध<br>• कीटोन समूह = $>C=O$ (अनुलग्न: -ओन)"}, {"cat": "🏆 RBSE Board Exam 2026 (1 अंक)", "isPYQ": true, "q": "मेथेन ($CH_4$) में सहसंयोजक आबंधों की संख्या तथा यौगिक $CH_3-C\\equiv CH$ का नाम लिखिए।", "a": "• मेथेन में आबंध = 4 सहसंयोजक आबंध<br>• $CH_3-C\\equiv CH$ का नाम = प्रोपाइन (Propyne)"}, {"cat": "🏆 RBSE Board Exam 2025 (2 अंक)", "isPYQ": true, "q": "कार्बन के दो विशिष्ट गुणधर्म कौन-से हैं जिनके कारण कार्बन यौगिकों की विशाल संख्या पाई जाती है?", "a": "1. शृंखलन (Catenation): कार्बन परमाणुओं का आपस में जुड़कर लंबी शृंखला बनाने का गुण।<br>2. चतुःसंयोजकता (Tetravalency): कार्बन की संयोजकता 4 होना।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2026 (2 अंक)", "isPYQ": true, "q": "संकलन (हाइड्रोजनीकरण) अभिक्रिया क्या है? इसका औद्योगिक अनुप्रयोग लिखिए।", "a": "निकैल ($Ni$) उत्प्रेरक की उपस्थिति में असंतृप्त हाइड्रोकार्बन (वनस्पति तेल) में हाइड्रोजन जोड़कर संतृप्त हाइड्रोकार्बन (वनस्पति घी) बनाने की क्रिया संकलन अभिक्रिया कहलाती है।"}, {"cat": "🏆 RBSE Board Exam 2024 & 2025 (3 अंक)", "isPYQ": true, "q": "साबुन की मिसेल (Micelle) निर्माण तथा सफाई प्रक्रिया की क्रियाविधि समझाइए।", "a": "साबुन के अणु के दो सिरे होते हैं—जलरागी (आयनिक सिरा) जो जल में घुलता है तथा जलविरागी (हाइड्रोकार्बन पूँछ) जो तैलीय मैल से जुड़ता है। ये मैल के चारों ओर गोलाकार 'मिसेल' बनाते हैं जिससे मैल पानी के साथ बाहर निकल जाता है।"}, {"cat": "🏆 RBSE Board Exam 2026 (3 अंक)", "isPYQ": true, "q": "नाइट्रोजन अणु ($N_2$) में आबंध का प्रकार बताइए तथा कार्बन द्वारा $C^{4-}$ ऋणायन बनाना क्यों कठिन है?", "a": "• $N_2$ में प्रत्येक नाइट्रोजन परमाणु 3-3 इलेक्ट्रॉनों की साझेदारी कर त्रि-आबंध ($:N\\equiv N:$) बनाता है।<br>• कार्बन के नाभिक में केवल 6 प्रोटॉन होते हैं जिनके लिए 10 इलेक्ट्रॉनों ($C^{4-}$) को धारण करना अत्यंत कठिन होता है।"}], "5": [{"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "स्वपोषी पोषण तथा विषमपोषी पोषण में क्या अंतर है? तथा आमाशय में अम्ल ($HCl$) की क्या भूमिका है?", "a": "• स्वपोषी: $CO_2$ व जल से सूर्य के प्रकाश व क्लोरोफिल द्वारा स्वयं भोजन बनाना (हरे पौधे)। विषमपोषी: दूसरों पर निर्भर रहना (जंतु)।<br>• $HCl$ की भूमिका: माध्यम को अम्लीय बनाकर पेप्सिन एंजाइम को सक्रिय करना तथा भोजन के जीवाणुओं को नष्ट करना।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "पचे हुए भोजन को अवशोषित करने के लिए क्षुद्रांत्र को कैसे अभिकल्पित किया गया है?", "a": "क्षुद्रांत्र (छोटी आँत) की आंतरिक भित्ति पर लाखों अंगुलीनुमा प्रवर्ध 'दीर्घरोम' (Villi) होते हैं जो अवशोषण का पृष्ठीय क्षेत्रफल बढ़ा देते हैं और इनमें रुधिर वाहिकाओं का सघन जाल होता है।"}, {"cat": "📘 पाठ के आंतरिक प्रश्न (In-Text)", "isPYQ": false, "q": "ग्लूकोज़ के ऑक्सीकरण से भिन्न जीवों में ऊर्जा प्राप्त करने के तीन पथ लिखिए।", "a": "कोशिकाद्रव्य में ग्लूकोज़ (6C) पायरुवेट (3C) में टूटता है, फिर:<br>1. ऑक्सीजन की अनुपस्थिति में (यीस्ट): इथेनॉल + $CO_2$ + ऊर्जा<br>2. ऑक्सीजन के अभाव में (पेशी कोशिका): लैक्टिक अम्ल + ऊर्जा<br>3. ऑक्सीजन की उपस्थिति में (माइटोकॉन्ड्रिया): $CO_2$ + जल + 38 ATP ऊर्जा"}, {"cat": "📗 पाठ्यपुस्तक अभ्यास (Exercises)", "isPYQ": false, "q": "वायवीय तथा अवायवीय श्वसन में अंतर तथा दोहरा परिसंचरण का महत्व बताइए।", "a": "• वायवीय श्वसन $O_2$ की उपस्थिति में होता है और ग्लूकोज का पूर्ण विखंडन करता है; अवायवीय $O_2$ के बिना होता है।<br>• दोहरा परिसंचरण ऑक्सीजनित व विऑक्सीजनित रक्त को मिलने से रोकता है जिससे उच्च ऊर्जा मिलती है।"}, {"cat": "🏆 RBSE Board Exam 2024 (1 अंक)", "isPYQ": true, "q": "कृत्रिम वृक्क द्वारा नाइट्रोजनी अपशिष्ट उत्पादों को रुधिर से निकालने की युक्ति को क्या कहते हैं?", "a": "अपोहन (Dialysis)।"}, {"cat": "🏆 RBSE Board Exam 2025 (1 अंक)", "isPYQ": true, "q": "अमीबा में भोजन का अंतर्ग्रहण किस अंगक द्वारा होता है तथा अग्न्याशय से स्रावित प्रोटीन पाचक एंजाइम का नाम लिखिए।", "a": "• अमीबा में अंतर्ग्रहण: पादाभ / कूटपाद (Pseudopodia)<br>• प्रोटीन पाचक एंजाइम: ट्रिप्सिन (Trypsin)"}, {"cat": "🏆 RBSE Board Exam 2026 (1 अंक)", "isPYQ": true, "q": "मनुष्य में वृक्क एक तंत्र का भाग है जो संबंधित है — तथा पायरुवेट के विखंडन से $CO_2$, जल तथा ऊर्जा किस कोशिकांग में बनती है?", "a": "• वृक्क संबंधित है: उत्सर्जन तंत्र से (नेफ्रॉन इकाई)<br>• पायरुवेट का पूर्ण विखंडन: माइटोकॉन्ड्रिया में"}, {"cat": "🏆 RBSE Board Exam 2025 (2 अंक)", "isPYQ": true, "q": "पादपों में जाइलम एवं फ्लोएम द्वारा पदार्थों के वहन में क्या अंतर है?", "a": "• जाइलम: जड़ों से जल एवं खनिज लवणों का ऊपर की ओर एकदिशीय वहन करता है।<br>• फ्लोएम: पत्तियों में निर्मित भोजन का पौधे के सभी भागों में दोनों दिशाओं में स्थानांतरण करता है।"}, {"cat": "🏆 RBSE Board Exam 2024 (4 अंक)", "isPYQ": true, "q": "प्रकाश-संश्लेषण प्रक्रम के दौरान होने वाली तीन मुख्य घटनाएँ लिखिए तथा रंध्र के खुलने व बंद होने का नियंत्रण कौन करता है?", "a": "घटनाएँ: (i) क्लोरोफिल द्वारा प्रकाश ऊर्जा का अवशोषण (ii) प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलना तथा जल का $H_2$ व $O_2$ में अपघटन (iii) $CO_2$ का कार्बोहाइड्रेट में अपचयन।<br>रंध्रों का खुलना व बंद होना 'द्वार कोशिकाएँ' (Guard cells) नियंत्रित करती हैं।"}]};
+
+    const INTRO_SCRIPT_TEXT = "नमस्ते विद्यार्थियों! ज्ञानू एआई बाय ऋषि सर के आरबीएसई कक्षा 10 विज्ञान स्मार्ट 3डी फ्लैश कार्ड्स और बोर्ड पीवाईक्यू स्टूडियो में आपका स्वागत है। यहाँ आपको हर अध्याय के लिए दो शक्तिशाली अभ्यास मोड एक ही जगह मिलते हैं, ताकि परिभाषाएँ, रासायनिक सूत्र और बोर्ड प्रश्न बिना रट्टा मारे आसानी से पक्के हो जाएँ। पहले टैब में 3डी फ्लैश कार्ड्स पर प्रश्न पढ़ें, ज़रूरत हो तो ऋषि सर की हिंट देखें और टैप करके सही उत्तर पलटें। कठिन कार्ड्स को फिर से पढ़ें में चिह्नित करें ताकि परीक्षा के समय तेज़ रिवीजन हो सके। दूसरे टैब में पिछले वर्षों के बोर्ड प्रश्न और पाठ्यपुस्तक उत्तर पढ़ें, और सेल्फ़-टेस्ट मोड चालू करके अपनी तैयारी खुद जाँचें। अगर आपको गणित, सामाजिक विज्ञान या किसी अन्य विषय के लिए भी ऐसा ही पोर्टल चाहिए, तो ऊपर दिए गए फीडबैक बटन से सीधे ऋषि सर को व्हाट्सऐप पर जुड़ें। आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!";
+
+    /* Shared & Local Storage Keys (Synced with Video & Audio Portals) */
+    const DEMO_MAX_CHAPTER = 5;
+    const STORAGE_KEY_STATUS = "gyanu_rbse10_demo_fc_status_v1";
+    const STORAGE_KEY_LAST_CH = "gyanu_sci10_demo_fc_last_ch_v1";
+    const STORAGE_KEY_POS_MAP = "gyanu_sci10_demo_fc_pos_v1";
+    const KEY_DARK = "gyanu_rbse10_dark_v1";
+    const KEY_NAME = "gyanu_rbse10_student_name_v1";
+    const KEY_DEMO_USER = "gyanu_rbse10_demo_user_2026_v1";
+
+    function getDemoUser() {
+      try {
+        const raw = localStorage.getItem(KEY_DEMO_USER);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) { return null; }
+    }
+
+    function openUnlockModal(chNum, chLabel) {
+      stopAllSpeech();
+      const user = getDemoUser();
+      const nm = (user && user.name) ? user.name : (safeGetStorage(KEY_NAME) || "विद्यार्थी");
+      const sch = (user && user.school) ? user.school : "______";
+      const cty = (user && user.city) ? user.city : "______";
+
+      const cleanTitle = (chLabel || `अध्याय ${chNum}`).replace(/^🔒\s*/, "").replace(/\s*\(Full Access Only\)$/, "");
+      document.getElementById("unlockModalTitle").textContent = `🔒 ${cleanTitle}`;
+      const waText = `नमस्ते ऋषि सर! मैंने Gyanu AI के RBSE कक्षा 10 विज्ञान फ्री डेमो 3D फ्लैश कार्ड्स में अध्याय 1–5 देखे। मुझे ${cleanTitle} सहित सभी 13 अध्यायों के फुल एक्सेस के लिए अपना पर्सनल एक्सेस कोड चाहिए।\n\nनाम: ${nm}\nस्कूल: ${sch}\nशहर/गाँव: ${cty}`;
+      document.getElementById("unlockWaLink").href = `https://wa.me/919251477188?text=${encodeURIComponent(waText)}`;
+      document.getElementById("unlockModal").classList.add("open");
+    }
+
+    function closeUnlockModal() {
+      document.getElementById("unlockModal").classList.remove("open");
+    }
+
+    let currentMode = "fc";
+    let currentChapter = 1;
+    let currentDeck = [];
+    let currentIndex = 0;
+    let statusFilter = "all";
+    let qaFilter = "all";
+    let selfTestMode = false;
+    let soundEnabled = true;
+    let activeSpeechId = null;
+    let toastTimer = null;
+
+    function safeSetStorage(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) {}
+    }
+
+    function safeGetStorage(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+
+    function safeRemoveStorage(key) {
+      try { localStorage.removeItem(key); } catch (e) {}
+    }
+
+    let cardStatusMap = {};
+    let savedCardPositions = {};
+    try {
+      const parsed = JSON.parse(safeGetStorage(STORAGE_KEY_STATUS) || "{}");
+      if (parsed && typeof parsed === "object") cardStatusMap = parsed;
+    } catch (e) { cardStatusMap = {}; }
+
+    try {
+      const parsedPos = JSON.parse(safeGetStorage(STORAGE_KEY_POS_MAP) || "{}");
+      if (parsedPos && typeof parsedPos === "object") savedCardPositions = parsedPos;
+    } catch (e) { savedCardPositions = {}; }
+
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    let audioCtx = null;
+
+    function playSound(type) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) audioCtx = new AudioCtx();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        const now = audioCtx.currentTime;
+        if (type === "flip") {
+          osc.frequency.setValueAtTime(330, now);
+          osc.frequency.exponentialRampToValueAtTime(540, now + 0.08);
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.09);
+        } else if (type === "known") {
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.setValueAtTime(659.25, now + 0.07);
+          gain.gain.setValueAtTime(0.11, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+        }
+        osc.start(now);
+        osc.stop(now + 0.25);
+      } catch (e) {}
+    }
+
+    /* ================= 4. CLEAN MATH & CHEMISTRY RENDERER ================= */
+    function formatMathAndChem(str) {
+      if (!str) return "";
+      return str.replace(/\$([^$]+)\$/g, (_, math) => {
+        let cleaned = math
+          .replace(/\\text\{([^}]+)\}/g, "$1")
+          .replace(/\\mathbf\{([^}]+)\}/g, "$1")
+          .replace(/\\frac\{1\}\{2\}/g, "½")
+          .replace(/\\frac\{([^}]+)\}\{([^}]+)\}/g, "($1/$2)")
+          .replace(/\\xrightarrow\{\\Delta\}/g, "→(Δ)")
+          .replace(/\\xrightarrow\{([^}]*)\}/g, "→($1)")
+          .replace(/\\rightarrow/g, "→")
+          .replace(/\\downarrow/g, "↓")
+          .replace(/\\times/g, "×")
+          .replace(/\\propto/g, "∝")
+          .replace(/\\Omega/g, "Ω")
+          .replace(/\\mu/g, "μ")
+          .replace(/\\angle/g, "∠")
+          .replace(/\\cdot/g, "·")
+          .replace(/\\equiv\s*/g, "≡")
+          .replace(/\\sin/g, "sin")
+          .replace(/\\Delta/g, "Δ")
+          .replace(/\^\{\\circ\}\s*C|\^\\circ\s*C/g, "°C")
+          .replace(/\^\{\\circ\}|\^\\circ/g, "°")
+          .replace(/\\circ/g, "°")
+          .replace(/\\infty/g, "∞")
+          .replace(/\\implies/g, "⇒")
+          .replace(/\\dots/g, "...")
+          .replace(/\\%/g, "%")
+          .replace(/\\ /g, " ")
+          .replace(/\\_/g, "_")
+          .replace(/_\{([^}]+)\}/g, "<sub>$1</sub>")
+          .replace(/_([0-9a-zA-Z])/g, "<sub>$1</sub>")
+          .replace(/\^\{([^}]+)\}/g, "<sup>$1</sup>")
+          .replace(/\^([0-9a-zA-Z+-])/g, "<sup>$1</sup>");
+        return `<span class="formula-pill">${cleaned}</span>`;
+      });
+    }
+
+    function cleanSpeechText(str) {
+      if (!str) return "";
+      return str
+        .replace(/<[^>]+>/g, " ")
+        .replace(/\\rightarrow|\\xrightarrow\{[^}]*\}/g, " से बनता है ")
+        .replace(/\\frac\{1\}\{2\}/g, " आधा ")
+        .replace(/\$/g, "")
+        .replace(/\\[a-zA-Z]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    /* ================= 5. SPEECH / AUDIO MANAGER (ZERO OVERLAP) ================= */
+    function stopAllSpeech() {
+      const mp3 = document.getElementById("customIntroAudio");
+      if (mp3) { mp3.pause(); mp3.currentTime = 0; }
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      activeSpeechId = null;
+      document.querySelectorAll(".icon-action-btn.speaking").forEach(btn => {
+        btn.classList.remove("speaking");
+        btn.innerText = "🔊";
+      });
+    }
+
+    function speakWithToggle(id, text, btnEl) {
+      if (!("speechSynthesis" in window)) {
+        showToast("⚠️ इस ब्राउज़र में वॉइस सुविधा उपलब्ध नहीं है।");
+        return;
+      }
+      if (activeSpeechId === id) {
+        stopAllSpeech();
+        return;
+      }
+      stopAllSpeech();
+      activeSpeechId = id;
+      if (btnEl) {
+        btnEl.classList.add("speaking");
+        btnEl.innerText = "⏹️";
+      }
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "hi-IN";
+      utter.rate = 0.94;
+      utter.onend = () => stopAllSpeech();
+      utter.onerror = () => stopAllSpeech();
+      window.speechSynthesis.speak(utter);
+    }
+
+    /* ================= 6. MODE & CHAPTER NAVIGATION ================= */
+    function switchMode(mode) {
+      stopAllSpeech();
+      currentMode = mode;
+      document.getElementById("tabFlashcards").classList.toggle("active", mode === "fc");
+      document.getElementById("tabQA").classList.toggle("active", mode === "qa");
+      document.getElementById("flashcardSection").style.display = (mode === "fc") ? "flex" : "none";
+      document.getElementById("fcStatsContainer").style.display = (mode === "fc") ? "block" : "none";
+      document.getElementById("qaControlsWrap").style.display = (mode === "qa") ? "flex" : "none";
+      document.getElementById("qaSection").style.display = (mode === "qa") ? "grid" : "none";
+      document.getElementById("gridBtn").style.display = (mode === "fc") ? "inline-flex" : "none";
+      document.getElementById("resetOpenBtn").style.display = (mode === "fc") ? "inline-flex" : "none";
+      applyFilters(true);
+    }
+
+    function changeChapter() {
+      stopAllSpeech();
+      const sel = document.getElementById("chapterSelect");
+      const chosen = parseInt(sel.value, 10);
+      if (chosen > DEMO_MAX_CHAPTER) {
+        const chosenText = sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : `अध्याय ${chosen}`;
+        sel.value = String(currentChapter);
+        openUnlockModal(chosen, chosenText);
+        return;
+      }
+      currentChapter = chosen;
+      safeSetStorage(STORAGE_KEY_LAST_CH, String(currentChapter));
+      applyFilters(true);
+    }
+
+    function setQAFilter(f) {
+      stopAllSpeech();
+      qaFilter = f;
+      document.getElementById("qaBtnAll").classList.toggle("active", f === "all");
+      document.getElementById("qaBtnPYQ").classList.toggle("active", f === "pyq");
+      document.getElementById("qaBtnBook").classList.toggle("active", f === "book");
+      applyFilters(false);
+    }
+
+    function toggleSelfTestMode() {
+      selfTestMode = !selfTestMode;
+      const btn = document.getElementById("selfTestBtn");
+      btn.classList.toggle("active", selfTestMode);
+      btn.innerText = selfTestMode ? "👀 सभी उत्तर दिखाएँ: ON" : "🙈 उत्तर छिपाएँ: OFF";
+      renderQAList(document.getElementById("searchBox").value.toLowerCase().trim());
+      showToast(selfTestMode ? "🙈 सेल्फ़-टेस्ट चालू! उत्तर देखने के लिए कार्ड पर टैप करें।" : "👀 सभी उत्तर दिखाई दे रहे हैं।");
+    }
+
+    function updateStatsUI() {
+      const chCards = masterFlashcards[currentChapter] || [];
+      let knownCount = 0, reviewCount = 0, boardCount = 0;
+      chCards.forEach((c, idx) => {
+        const key = `${currentChapter}_${idx}`;
+        if (cardStatusMap[key] === "known") knownCount++;
+        if (cardStatusMap[key] === "review") reviewCount++;
+        if (c.badge && c.badge.includes("Board Exam")) boardCount++;
+      });
+
+      document.getElementById("countTotal").innerText = chCards.length;
+      document.getElementById("countBoard").innerText = boardCount;
+      document.getElementById("countKnown").innerText = knownCount;
+      document.getElementById("countReview").innerText = reviewCount;
+
+      document.getElementById("pillAll").classList.toggle("active-filter", statusFilter === "all");
+      document.getElementById("pillBoard").classList.toggle("active-filter", statusFilter === "board");
+      document.getElementById("pillKnown").classList.toggle("active-filter", statusFilter === "known");
+      document.getElementById("pillReview").classList.toggle("active-filter", statusFilter === "review");
+    }
+
+    function saveCurrentCardPos() {
+      if (statusFilter === "all" && !document.getElementById("searchBox").value.trim() && currentDeck[currentIndex]) {
+        savedCardPositions[`ch_${currentChapter}`] = currentDeck[currentIndex].originalIdx;
+        safeSetStorage(STORAGE_KEY_POS_MAP, JSON.stringify(savedCardPositions));
+      }
+    }
+
+    function applyFilters(restoreSavedPos = false) {
+      const query = document.getElementById("searchBox").value.toLowerCase().trim();
+      if (currentMode === "fc") {
+        const chCards = masterFlashcards[currentChapter] || [];
+        currentDeck = [];
+        chCards.forEach((card, originalIdx) => {
+          const key = `${currentChapter}_${originalIdx}`;
+          const st = cardStatusMap[key];
+          const isBoard = card.badge && card.badge.includes("Board Exam");
+          const matchesStatus =
+            (statusFilter === "all") ||
+            (statusFilter === "board" && isBoard) ||
+            (statusFilter === "known" && st === "known") ||
+            (statusFilter === "review" && st === "review");
+          const matchesSearch = !query || card.q.toLowerCase().includes(query) || card.a.toLowerCase().includes(query) || (card.badge && card.badge.toLowerCase().includes(query));
+          if (matchesStatus && matchesSearch) {
+            currentDeck.push({ ...card, originalIdx });
+          }
+        });
+        const labelMap = {
+          all: `अध्याय ${currentChapter} • सभी फ्लैश कार्ड्स`,
+          board: `🏆 अध्याय ${currentChapter} • बोर्ड परीक्षा प्रश्न`,
+          known: `✅ अध्याय ${currentChapter} • याद किए गए`,
+          review: `⏳ अध्याय ${currentChapter} • रिवीजन कार्ड्स`
+        };
+        document.getElementById("subTopicLabel").innerText = labelMap[statusFilter] || `अध्याय ${currentChapter}`;
+
+        currentIndex = 0;
+        if (restoreSavedPos && statusFilter === "all" && !query) {
+          const savedOrig = savedCardPositions[`ch_${currentChapter}`];
+          if (typeof savedOrig === "number") {
+            const idx = currentDeck.findIndex(c => c.originalIdx === savedOrig);
+            if (idx !== -1) currentIndex = idx;
+          }
+        }
+        renderCard();
+      } else {
+        renderQAList(query);
+      }
+    }
+
+    function renderCard() {
+      stopAllSpeech();
+      const cardEl = document.getElementById("flashcard");
+      const frontFace = document.getElementById("cardFrontFace");
+      cardEl.classList.remove("is-flipped");
+      document.getElementById("hintBox").classList.remove("show");
+      updateStatsUI();
+
+      if (currentDeck.length === 0) {
+        document.getElementById("cardNumberBadge").innerText = "#0";
+        document.getElementById("vipBadge").style.display = "none";
+        frontFace.classList.remove("board-special-card");
+        document.getElementById("statusIndicator").innerHTML = "";
+        document.getElementById("questionDisplay").innerText =
+          statusFilter === "review"
+            ? "🎉 इस अध्याय में कोई भी कार्ड 'फिर से पढ़ें' में नहीं है! ऊपर 'इस अध्याय के कार्ड्स' पर टैप करें।"
+            : "खोज या फ़िल्टर से मेल खाता कोई कार्ड नहीं मिला।";
+        document.getElementById("answerDisplay").innerText = "कृपया ऊपर सभी कार्ड्स चुनें या खोज शब्द बदलें।";
+        document.getElementById("cardCounterText").innerText = "0 / 0";
+        document.getElementById("progressBar").style.width = "0%";
+        return;
+      }
+
+      if (currentIndex >= currentDeck.length) currentIndex = 0;
+      const current = currentDeck[currentIndex];
+      const key = `${currentChapter}_${current.originalIdx}`;
+      saveCurrentCardPos();
+
+      setTimeout(() => {
+        document.getElementById("cardNumberBadge").innerText = `कार्ड #${current.originalIdx + 1}`;
+        document.getElementById("cardNumberBadgeBack").innerText = `कार्ड #${current.originalIdx + 1}`;
+
+        const vipEl = document.getElementById("vipBadge");
+        if (current.badge && current.badge.trim() !== "") {
+          vipEl.innerText = current.badge;
+          vipEl.style.display = "inline-block";
+          if (current.badge.includes("Board Exam")) {
+            frontFace.classList.add("board-special-card");
+            document.getElementById("vipBadgeBack").innerText = `✓ ${current.badge} उत्तर`;
+          } else {
+            frontFace.classList.remove("board-special-card");
+            document.getElementById("vipBadgeBack").innerText = "✓ सटीक बोर्ड उत्तर";
+          }
+        } else {
+          vipEl.style.display = "none";
+          frontFace.classList.remove("board-special-card");
+          document.getElementById("vipBadgeBack").innerText = "✓ सटीक उत्तर";
+        }
+
+        const qEl = document.getElementById("questionDisplay");
+        qEl.className = "q-text";
+        if (current.q.length > 90) qEl.classList.add("long-q");
+        else if (current.q.length > 55) qEl.classList.add("medium-q");
+        qEl.innerHTML = formatMathAndChem(current.q);
+
+        const aEl = document.getElementById("answerDisplay");
+        aEl.className = "a-text";
+        if (current.a.length > 45) aEl.classList.add("medium-a");
+        aEl.innerHTML = formatMathAndChem(current.a);
+
+        const plainAns = cleanSpeechText(current.a);
+        const hintPreview = plainAns.length > 6
+          ? `उत्तर के शुरुआती अक्षर: "${plainAns.substring(0, Math.min(9, plainAns.length))}..."`
+          : `संकेत: इसका उत्तर लगभग ${plainAns.length} अक्षरों/अंकों का है!`;
+        document.getElementById("hintBox").innerHTML = `<strong>💡 ऋषि सर की हिंट:</strong> ${hintPreview}`;
+
+        const statusEl = document.getElementById("statusIndicator");
+        const st = cardStatusMap[key];
+        if (st === "known") statusEl.innerHTML = `<span style="background:rgba(22,163,74,0.16);color:#15803d;padding:3px 9px;border-radius:999px;font-size:0.72rem;font-weight:800;">✅ याद है</span>`;
+        else if (st === "review") statusEl.innerHTML = `<span style="background:rgba(249,115,22,0.16);color:#c2410c;padding:3px 9px;border-radius:999px;font-size:0.72rem;font-weight:800;">⏳ रिवीजन</span>`;
+        else statusEl.innerHTML = "";
+
+        document.getElementById("cardCounterText").innerText = `कार्ड ${currentIndex + 1} / ${currentDeck.length}`;
+        const pct = ((currentIndex + 1) / currentDeck.length) * 100;
+        document.getElementById("progressBar").style.width = `${pct}%`;
+      }, 60);
+    }
+
+    function renderQAList(query) {
+      const container = document.getElementById("qaSection");
+      container.innerHTML = "";
+      const list = masterQAData[currentChapter] || [];
+      const filtered = list.filter(item => {
+        const matchesType =
+          (qaFilter === "all") ||
+          (qaFilter === "pyq" && item.isPYQ) ||
+          (qaFilter === "book" && !item.isPYQ);
+        const matchesQuery = !query || item.q.toLowerCase().includes(query) || item.a.toLowerCase().includes(query) || item.cat.toLowerCase().includes(query);
+        return matchesType && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="qa-card" style="grid-column:1/-1;text-align:center;"><div class="qa-question" style="justify-content:center;">कोई प्रश्न नहीं मिला। कृपया खोज शब्द या फ़िल्टर बदलें।</div></div>`;
+        return;
+      }
+
+      filtered.forEach((item, idx) => {
+        const card = document.createElement("article");
+        card.className = "qa-card" + (item.isPYQ ? " pyq-highlight" : "");
+        const speechId = `qa_${currentChapter}_${idx}`;
+        const speechPayload = cleanSpeechText(item.q + "। उत्तर: " + item.a);
+
+        card.innerHTML = `
+          <div>
+            <span class="qa-cat-badge">${item.cat}</span>
+            <div class="qa-question">
+              <span>प्र.${idx + 1}: ${formatMathAndChem(item.q)}</span>
+              <button class="icon-action-btn" type="button" title="प्रश्न व उत्तर सुनें / रोकें">🔊</button>
+            </div>
+          </div>
+          <div class="qa-answer-box ${selfTestMode ? "masked" : ""}">
+            <div class="qa-answer-inner"><strong>उत्तर:</strong> ${formatMathAndChem(item.a)}</div>
+            <div class="qa-reveal-overlay"><span class="reveal-pill">👀 उत्तर देखने के लिए टैप करें</span></div>
+          </div>
+        `;
+
+        const spBtn = card.querySelector(".icon-action-btn");
+        spBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          speakWithToggle(speechId, speechPayload, spBtn);
+        });
+
+        const ansBox = card.querySelector(".qa-answer-box");
+        ansBox.addEventListener("click", () => {
+          if (selfTestMode) {
+            ansBox.classList.toggle("masked");
+          }
+        });
+
+        container.appendChild(card);
+      });
+    }
+
+    /* ================= 7. CARD ACTIONS ================= */
+    function flipCard() {
+      if (currentDeck.length === 0) return;
+      stopAllSpeech();
+      playSound("flip");
+      document.getElementById("flashcard").classList.toggle("is-flipped");
+    }
+
+    function nextCard() {
+      if (currentDeck.length === 0) return;
+      playSound("flip");
+      currentIndex = (currentIndex + 1) % currentDeck.length;
+      renderCard();
+    }
+
+    function prevCard() {
+      if (currentDeck.length === 0) return;
+      playSound("flip");
+      currentIndex = (currentIndex - 1 + currentDeck.length) % currentDeck.length;
+      renderCard();
+    }
+
+    function shuffleDeck() {
+      if (currentDeck.length <= 1) return;
+      for (let i = currentDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [currentDeck[i], currentDeck[j]] = [currentDeck[j], currentDeck[i]];
+      }
+      currentIndex = 0;
+      showToast("🔀 इस अध्याय के कार्ड्स शफल कर दिए गए हैं!");
+      renderCard();
+    }
+
+    function toggleHint(e) {
+      if (e) e.stopPropagation();
+      if (currentDeck.length === 0) return;
+      document.getElementById("hintBox").classList.toggle("show");
+    }
+
+    function markCardStatus(status) {
+      if (currentDeck.length === 0) return;
+      const current = currentDeck[currentIndex];
+      const key = `${currentChapter}_${current.originalIdx}`;
+      cardStatusMap[key] = status;
+      safeSetStorage(STORAGE_KEY_STATUS, JSON.stringify(cardStatusMap));
+
+      if (status === "known") {
+        playSound("known");
+        const totalKnown = Object.values(cardStatusMap).filter(v => v === "known").length;
+        if (totalKnown % 10 === 0) {
+          launchConfetti();
+          showToast(`🎉 शाबाश! आपने अब तक ${totalKnown} कार्ड्स पक्के कर लिए हैं!`);
+        }
+      } else {
+        playSound("flip");
+      }
+
+      setTimeout(() => {
+        if (statusFilter !== "all" && statusFilter !== "board" && statusFilter !== status) {
+          applyFilters(false);
+        } else {
+          nextCard();
+        }
+      }, 170);
+    }
+
+    function setStatusFilter(f) {
+      statusFilter = f;
+      applyFilters(false);
+    }
+
+    function speakCard(e, side) {
+      e.stopPropagation();
+      if (currentDeck.length === 0) return;
+      const current = currentDeck[currentIndex];
+      const text = cleanSpeechText(side === "q" ? current.q : current.a);
+      const btn = side === "q" ? document.getElementById("speakQBtn") : document.getElementById("speakABtn");
+      speakWithToggle(`fc_${side}`, text, btn);
+    }
+
+    function shareOnWhatsApp(e) {
+      e.stopPropagation();
+      if (currentDeck.length === 0) return;
+      const current = currentDeck[currentIndex];
+      const badgeTxt = current.badge ? ` (${current.badge})` : "";
+      const msg = `🧠 *ज्ञानू AI विज्ञान चैलेंज (By Rishi Sir)*\n📘 *RBSE कक्षा 10 विज्ञान — अध्याय ${currentChapter}${badgeTxt}*\n\n❓ *प्रश्न:* ${cleanSpeechText(current.q)}\n\nक्या आपको इसका सही उत्तर पता है? यहाँ जाँचें:\nhttps://10thrbsesciencedemo.vercel.app\n\nसंपूर्ण स्टडी पोर्टल:\nhttps://10thrbsesciencedemo.vercel.app`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    /* ================= 8. MODALS, THEME & RESET ================= */
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+      const isDark = document.body.classList.contains("dark-mode");
+      safeSetStorage(KEY_DARK, isDark ? "true" : "false");
+      document.getElementById("themeBtn").innerHTML = isDark ? "☀️ लाइट" : "🌙 नाइट";
+    }
+
+    function toggleSound() {
+      soundEnabled = !soundEnabled;
+      document.getElementById("soundBtn").innerText = soundEnabled ? "🔊 साउंड: ON" : "🔇 साउंड: OFF";
+    }
+
+    function openNameModal() {
+      stopAllSpeech();
+      document.getElementById("studentNameInput").value = safeGetStorage(KEY_NAME) || "";
+      document.getElementById("nameModal").classList.add("open");
+    }
+
+    function closeNameModal() {
+      document.getElementById("nameModal").classList.remove("open");
+    }
+
+    function saveStudentName() {
+      const val = (document.getElementById("studentNameInput").value || "").trim();
+      if (val) {
+        safeSetStorage(KEY_NAME, val);
+        document.getElementById("studentGreeting").textContent = `स्वागत है, ${val}! आज किस अध्याय का अभ्यास करें?`;
+      }
+      closeNameModal();
+    }
+
+    function openIntroModal() {
+      stopAllSpeech();
+      document.getElementById("introModal").classList.add("open");
+    }
+
+    function closeIntroModal() {
+      stopIntroAudio();
+      document.getElementById("introModal").classList.remove("open");
+    }
+
+    function playIntroAudio() {
+      stopAllSpeech();
+      const mp3 = document.getElementById("customIntroAudio");
+      const playPromise = mp3.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => speakIntroFallback());
+      } else {
+        speakIntroFallback();
+      }
+    }
+
+    function speakIntroFallback() {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+      u.lang = "hi-IN";
+      u.rate = 0.94;
+      window.speechSynthesis.speak(u);
+    }
+
+    function stopIntroAudio() {
+      stopAllSpeech();
+    }
+
+    function openResetModal() {
+      stopAllSpeech();
+      document.getElementById("resetChBtn").innerText = `📌 केवल अध्याय ${currentChapter} रीसेट करें`;
+      document.getElementById("resetModal").classList.add("open");
+    }
+
+    function closeResetModal() {
+      document.getElementById("resetModal").classList.remove("open");
+    }
+
+    function confirmReset(scope) {
+      if (scope === "chapter") {
+        const prefix = `${currentChapter}_`;
+        Object.keys(cardStatusMap).forEach(k => {
+          if (k.startsWith(prefix)) delete cardStatusMap[k];
+        });
+        delete savedCardPositions[`ch_${currentChapter}`];
+        safeSetStorage(STORAGE_KEY_STATUS, JSON.stringify(cardStatusMap));
+        safeSetStorage(STORAGE_KEY_POS_MAP, JSON.stringify(savedCardPositions));
+        statusFilter = "all";
+        applyFilters(false);
+        showToast(`🔄 अध्याय ${currentChapter} की प्रगति रीसेट हो गई!`);
+      } else {
+        cardStatusMap = {};
+        savedCardPositions = {};
+        safeRemoveStorage(STORAGE_KEY_STATUS);
+        safeRemoveStorage(STORAGE_KEY_POS_MAP);
+        statusFilter = "all";
+        applyFilters(false);
+        showToast("🔄 सभी 5 डेमो अध्यायों की प्रगति रीसेट हो गई!");
+      }
+      closeResetModal();
+    }
+
+    function openGridModal() {
+      stopAllSpeech();
+      const container = document.getElementById("gridNumbersContainer");
+      container.innerHTML = "";
+      const chCards = masterFlashcards[currentChapter] || [];
+      document.getElementById("modalTitleText").innerText = `🔢 अध्याय ${currentChapter} — कार्ड सूची (🏆 = बोर्ड प्रश्न)`;
+      chCards.forEach((card, idx) => {
+        const key = `${currentChapter}_${idx}`;
+        const div = document.createElement("div");
+        div.className = "num-cell";
+        if (cardStatusMap[key] === "known") div.classList.add("cell-known");
+        if (cardStatusMap[key] === "review") div.classList.add("cell-review");
+        const isBoard = card.badge && card.badge.includes("Board Exam");
+        if (isBoard) div.classList.add("cell-board");
+        if (currentDeck[currentIndex] && currentDeck[currentIndex].originalIdx === idx) {
+          div.classList.add("cell-current");
+        }
+        div.innerText = isBoard ? `#${idx + 1}🏆` : `#${idx + 1}`;
+        div.onclick = () => {
+          statusFilter = "all";
+          document.getElementById("searchBox").value = "";
+          applyFilters(false);
+          const found = currentDeck.findIndex(d => d.originalIdx === idx);
+          if (found !== -1) currentIndex = found;
+          closeGridModal();
+          renderCard();
+        };
+        container.appendChild(div);
+      });
+      document.getElementById("gridModal").classList.add("open");
+    }
+
+    function closeGridModal() {
+      document.getElementById("gridModal").classList.remove("open");
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById("milestoneToast");
+      toast.innerText = text;
+      toast.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2900);
+    }
+
+    function launchConfetti() {
+      const canvas = document.getElementById("confettiCanvas");
+      const ctx = canvas.getContext("2d");
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      const pieces = Array.from({ length: 65 }, () => ({
+        x: Math.random() * canvas.width,
+        y: Math.random() * -canvas.height * 0.45,
+        size: Math.random() * 6 + 4,
+        speedY: Math.random() * 3.5 + 2.5,
+        color: ["#f97316", "#2563eb", "#16a34a", "#eab308", "#ec4899"][Math.floor(Math.random() * 5)]
+      }));
+      let frames = 0;
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.y += p.speedY;
+          ctx.fillStyle = p.color;
+          ctx.fillRect(p.x, p.y, p.size, p.size);
+        });
+        frames++;
+        if (frames < 85) requestAnimationFrame(draw);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      draw();
+    }
+
+    /* ================= 9. TOUCH SWIPE & KEYBOARD SHORTCUTS ================= */
+    let touchStartX = 0;
+    const touchArea = document.getElementById("touchArea");
+    touchArea.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    touchArea.addEventListener("touchend", e => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 50) {
+        if (diff < 0) nextCard();
+        else prevCard();
+      }
+    }, { passive: true });
+
+    document.addEventListener("keydown", e => {
+      if (currentMode !== "fc") return;
+      const tag = (e.target && e.target.tagName || "").toLowerCase();
+      if (tag === "input" || tag === "select" || tag === "textarea") return;
+      if (document.querySelector(".modal-backdrop.open")) return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        flipCard();
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        nextCard();
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        prevCard();
+      } else if (e.key.toLowerCase() === "h") {
+        e.preventDefault();
+        toggleHint();
+      }
+    });
+
+    /* ================= 10. INITIALIZE ================= */
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeIntroModal();
+        closeNameModal();
+        closeResetModal();
+        closeGridModal();
+        closeUnlockModal();
+      }
+    });
+
+    (function init() {
+      const demoUser = getDemoUser();
+      const host = window.location.hostname.toLowerCase();
+      if (!demoUser && (host === "10thrbsesciencedemo.vercel.app" || host === "www.10thrbsesciencedemo.vercel.app")) {
+        window.location.replace("index.html");
+        return;
+      }
+
+      if (safeGetStorage(KEY_DARK) === "true") {
+        document.body.classList.add("dark-mode");
+        document.getElementById("themeBtn").innerHTML = "☀️ लाइट";
+      }
+      if (demoUser && demoUser.name) {
+        document.getElementById("studentGreeting").textContent = `स्वागत है, ${demoUser.name} (${demoUser.city})! आज किस अध्याय का अभ्यास करें?`;
+      } else {
+        const savedName = safeGetStorage(KEY_NAME);
+        if (savedName) {
+          document.getElementById("studentGreeting").textContent = `स्वागत है, ${savedName}! आज किस अध्याय का अभ्यास करें?`;
+        }
+      }
+      const lastCh = parseInt(safeGetStorage(STORAGE_KEY_LAST_CH) || "1", 10);
+      if (lastCh >= 1 && lastCh <= DEMO_MAX_CHAPTER) {
+        currentChapter = lastCh;
+        document.getElementById("chapterSelect").value = String(lastCh);
+      } else {
+        currentChapter = 1;
+        document.getElementById("chapterSelect").value = "1";
+      }
+      applyFilters(true);
+    })();
+  </script>
+</body>
+</html>
